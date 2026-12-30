@@ -7,444 +7,506 @@
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
       gtag('config', 'G-WBZH2BVR73');
     </script>
 
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
-    <title>مفردات الوصف والصفات بالإنجليزية | Descriptions & Qualities Vocabulary</title>
+    <title>مفردات الوصف والصفات بالإنجليزية | Descriptions &amp; Qualities Vocabulary</title>
     <meta name="description" content="تعلم مفردات الوصف والصفات باللغة الإنجليزية مقسمة حسب المستويات من المبتدئ إلى المتقدم مع المرادفات والجمل المترجمة.">
-    <meta name="keywords" content=" تعلم اللغة الانجليزية, مفردات انجليزية, صفات بالانجليزي, كلمات للوصف بالانجليزي , مرادفات انجليزية, تطوير المستوى بالانجليزي, My Language Journal">
+    <meta name="keywords" content="تعلم اللغة الانجليزية, مفردات انجليزية, صفات بالانجليزي, كلمات للوصف بالانجليزي, مرادفات انجليزية, تطوير المستوى بالانجليزي, My Language Journal">
     <meta name="author" content="My Language Journal">
 
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
-    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+
     <style>
+        :root {
+            --bg-top: #FFF5FA;
+            --bg-bottom: #FFFFFF;
+            --surface: #FFFFFF;
+            --surface-soft: #FDF8FB;
+            --border-soft: #F0DAE6;
+            --pink-1: #F168BC;
+            --pink-2: #EF8BC8;
+            --pink-3: #FDBBE3;
+            --pink-4: #F4CFE5;
+            --accent-text: #A83E7D;
+            --text-main: #2E2A2D;
+            --text-muted: #6C6268;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
         body, html {
             margin: 0;
             padding: 0;
             width: 100%;
             min-height: 100vh;
+            min-height: 100svh;
+            min-height: 100dvh;
+        }
+
+        body {
             display: flex;
-            justify-content: center;
+            flex-direction: column;
             align-items: center;
-            background: linear-gradient(135deg, #fff0f5, #ffe4e9);
-            font-family: 'Tajawal', 'Playfair Display', serif;
-            color: #333333;
+            background: linear-gradient(160deg, var(--bg-top) 0%, #FFFBFD 55%, var(--bg-bottom) 100%);
+            color: var(--text-main);
+            font-family: 'Tajawal', sans-serif;
+            padding: 34px 20px max(34px, env(safe-area-inset-bottom));
+            overflow-x: hidden;
         }
 
-        .main-wrapper {
-            width: 95%;
-            max-width: 500px;
-            padding: 20px 0;
-            display: flex;
-            justify-content: center;
-        }
-
-        .card-container {
+        main.container {
             width: 100%;
-            background-color: #ffffff;
-            border: 1.5px solid #545454;
-            border-radius: 24px;
-            padding: 22px 14px;
-            box-sizing: border-box;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.04);
-            text-align: center;
-            max-height: 88vh;
-            overflow-y: auto;
-            scrollbar-width: none;
+            max-width: 480px;
         }
 
-        .card-container::-webkit-scrollbar {
-            display: none;
+        header.page-header {
+            text-align: center;
+            margin-bottom: 22px;
+        }
+
+        .kicker {
+            display: inline-block;
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: var(--accent-text);
+            background-color: #FCECF5;
+            padding: 4px 12px;
+            border-radius: 99px;
+            margin-bottom: 10px;
         }
 
         h1 {
             font-family: 'Tajawal', sans-serif;
-            font-size: 1.4rem;
-            color: #545454;
-            margin-top: 5px;
-            margin-bottom: 2px;
+            font-size: clamp(1.6rem, 6.5vw, 1.95rem);
             font-weight: 700;
+            color: var(--text-main);
+            margin: 0;
         }
 
         .subtitle {
             font-family: 'Playfair Display', serif;
             font-style: italic;
-            font-size: 1rem;
-            color: #EE69B8;
-            margin-top: 0;
-            margin-bottom: 20px;
+            font-size: 0.96rem;
+            color: var(--text-muted);
+            margin: 5px 0 0;
             direction: ltr;
-            font-weight: 600;
         }
 
-        /* عنوان القسم */
-        .section-header {
-            background: linear-gradient(135deg, #EE69B8, #d81b60);
-            color: #ffffff;
-            padding: 10px 16px;
-            border-radius: 14px;
-            margin: 22px 0 14px 0;
+        .divider {
+            width: 48px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--pink-3), var(--pink-1), var(--pink-3));
+            border-radius: 99px;
+            margin: 14px auto 0;
+        }
+
+        .legend {
             display: flex;
-            justify-content: space-between;
-            align-items: center;
-            box-shadow: 0 3px 8px rgba(216, 27, 96, 0.15);
+            justify-content: center;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin: 0 0 22px;
         }
 
-        .section-title-ar {
-            font-family: 'Tajawal', sans-serif;
+        .legend-pill {
+            font-size: 0.75rem;
             font-weight: 700;
-            font-size: 1.05rem;
+            padding: 4px 10px;
+            border-radius: 99px;
         }
 
-        .section-title-en {
-            font-family: 'Playfair Display', serif;
-            font-size: 0.95rem;
-            font-style: italic;
-            direction: ltr;
-            opacity: 0.9;
-        }
+        .badge-a { background-color: #FBEFF6; color: #7C586D; }
+        .badge-b { background-color: #F4CFE5; color: #6B2D52; }
+        .badge-c { background-color: #EF8BC8; color: #2B1221; }
 
-        /* كارت المفردة الشامل */
-        .vocab-card {
-            background-color: #fff9fc;
-            border: 1.5px solid #f8abe4;
+        article.vocab-card {
+            background-color: var(--surface);
+            border: 1px solid var(--border-soft);
             border-radius: 18px;
+            padding: 16px;
             margin-bottom: 18px;
-            padding: 14px;
-            text-align: right;
+            box-shadow: 0 4px 16px rgba(168, 62, 125, 0.06);
         }
 
-        .card-header-title {
+        .card-title {
             display: flex;
-            justify-content: space-between;
             align-items: center;
-            background-color: #fce4ec;
-            padding: 8px 14px;
+            gap: 10px;
+            margin: 0 0 12px;
+            padding: 9px 12px;
+            background-color: #FBEBF4;
+            border: 1px solid var(--pink-3);
             border-radius: 12px;
-            margin-bottom: 14px;
-            border: 1px solid #f8abe4;
+        }
+
+        .card-num {
+            width: 24px;
+            height: 24px;
+            border-radius: 7px;
+            background-color: var(--pink-1);
+            color: #FFFFFF;
+            font-size: 0.8rem;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
         }
 
         .main-ar {
-            font-weight: bold;
-            font-size: 1rem;
-            color: #333;
+            font-size: 1.06rem;
+            font-weight: 700;
+            color: var(--text-main);
         }
 
-        /* بلوك المستوى والمرادف */
-        .level-block {
-            background: #ffffff;
-            border: 1px solid #f3c2e7;
-            padding: 10px 12px;
-            border-radius: 12px;
-            margin-bottom: 10px;
+        .level-row {
+            padding: 11px 2px;
+            border-bottom: 1px dashed #F1E1EA;
         }
 
-        .level-block:last-child {
-            margin-bottom: 0;
+        .level-row:first-of-type {
+            padding-top: 4px;
         }
 
-        .level-header {
+        .level-row:last-of-type {
+            border-bottom: none;
+            padding-bottom: 2px;
+        }
+
+        .level-top {
             display: flex;
-            justify-content: space-between;
             align-items: center;
-            margin-bottom: 6px;
-            border-bottom: 1px dashed #ffe4e9;
-            padding-bottom: 4px;
+            justify-content: space-between;
+            gap: 10px;
+            margin-bottom: 7px;
         }
 
         .level-word {
             font-family: 'Playfair Display', serif;
-            font-weight: bold;
-            font-size: 0.98rem;
-            color: #8e24aa;
+            font-weight: 600;
+            font-size: 0.99rem;
+            color: var(--text-main);
             direction: ltr;
+            unicode-bidi: isolate;
+            text-align: left;
         }
 
-        .level-tag {
-            font-size: 0.78rem;
-            color: #ffffff;
-            background-color: #EE69B8;
-            padding: 2px 8px;
-            border-radius: 6px;
-            font-family: 'Playfair Display', serif;
-            font-weight: bold;
+        .level-badge {
+            font-size: 0.72rem;
+            font-weight: 700;
+            padding: 3px 9px;
+            border-radius: 99px;
             direction: ltr;
+            flex-shrink: 0;
         }
 
-        .example-box {
-            margin-top: 6px;
+        .example-block {
+            background-color: var(--surface-soft);
+            border-left: 3px solid var(--pink-3);
+            border-radius: 10px;
+            padding: 8px 12px;
+            direction: ltr;
+            text-align: left;
         }
 
         .example-en {
-            font-family: 'Playfair Display', serif;
-            color: #d81b60;
-            direction: ltr;
             display: block;
-            font-size: 0.9rem;
-            font-weight: 600;
+            font-family: 'Playfair Display', serif;
+            font-size: 0.91rem;
+            line-height: 1.5;
+            color: var(--text-main);
         }
 
         .example-ar {
-            color: #444;
-            font-size: 0.82rem;
             display: block;
-            margin-top: 2px;
+            direction: rtl;
+            text-align: right;
+            font-family: 'Tajawal', sans-serif;
+            font-size: 0.84rem;
+            line-height: 1.55;
+            color: var(--text-muted);
+            margin-top: 3px;
         }
 
-        /* أزرار التنقل */
-        .btn-container {
-            text-align: center;
-            margin-top: 22px;
+        .back-container {
             display: flex;
             flex-direction: column;
+            gap: 10px;
+            margin-top: 26px;
+        }
+
+        .btn-nav {
+            display: flex;
+            align-items: center;
+            justify-content: center;
             gap: 8px;
-        }
-
-        .back-btn {
-            display: inline-block;
-            padding: 9px 20px;
-            background-color: #EE69B8;
-            border: 1.5px solid #545454;
-            border-radius: 20px;
-            color: #000000;
+            width: 100%;
+            padding: 12px 16px;
+            border-radius: 16px;
             text-decoration: none;
-            font-size: 0.9rem;
-            font-weight: bold;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.08);
-            transition: 0.2s;
+            font-size: 0.95rem;
+            font-weight: 700;
+            background-color: rgba(255, 255, 255, 0.9);
+            border: 1px solid var(--pink-3);
+            color: var(--accent-text);
+            box-shadow: 0 2px 8px rgba(241, 104, 188, 0.08);
+            transition: transform 0.16s ease, border-color 0.16s ease;
         }
 
-        .back-btn-secondary {
-            background-color: #FDBBE3;
+        .btn-nav:hover {
+            transform: translateY(-2px);
+            border-color: var(--pink-1);
+        }
+
+        .btn-nav-primary {
+            background: linear-gradient(135deg, var(--pink-1), var(--pink-2));
+            color: #1F1F1F;
+            border: 1.5px solid #545454;
+            box-shadow: 0 3px 0 rgba(84, 84, 84, 0.14);
         }
     </style>
 </head>
 <body>
 
-    <div class="main-wrapper">
-        <div class="card-container">
-            
+    <main class="container">
+        <header class="page-header">
+            <span class="kicker">تدرج المفردات · A1 – C2</span>
             <h1>الوصف والصفات</h1>
-            <div class="subtitle">Descriptions & Qualities | Vocabulary Builder</div>
+            <p class="subtitle">Descriptions &amp; Qualities</p>
+            <div class="divider" aria-hidden="true"></div>
+        </header>
 
-            <div class="section-header">
-                <span class="section-title-ar">🗓️ تطوير المفردات حسب المستويات</span>
-                <span class="section-title-en">A1 to C2 Progression</span>
-            </div>
-
-            <!-- 1. كريم / سخي -->
-            <div class="vocab-card">
-                <div class="card-header-title">
-                    <span class="main-ar">كريم / سخي</span>
-                </div>
-
-                <div class="level-block">
-                    <div class="level-header">
-                        <span class="level-word">Kind / Nice</span>
-                        <span class="level-tag">A1 / A2</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-en">He is a very kind person.</span>
-                        <span class="example-ar">(هو شخص لطيف جداً.)</span>
-                    </div>
-                </div>
-
-                <div class="level-block">
-                    <div class="level-header">
-                        <span class="level-word">Generous</span>
-                        <span class="level-tag">B1 / B2</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-en">She is generous with her time and money.</span>
-                        <span class="example-ar">(هي كريمة بوقتها ومالها.)</span>
-                    </div>
-                </div>
-
-                <div class="level-block">
-                    <div class="level-header">
-                        <span class="level-word">Altruistic / Benevolent</span>
-                        <span class="level-tag">C1 / C2</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-en">Her altruistic nature drives her to support community service initiatives.</span>
-                        <span class="example-ar">(طبيعتها الإيثارية والسخية تدفعها لدعم مبادرات خدمة المجتمع.)</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 2. ممتن / شاكر -->
-            <div class="vocab-card">
-                <div class="card-header-title">
-                    <span class="main-ar">ممتن / شاكر</span>
-                </div>
-
-                <div class="level-block">
-                    <div class="level-header">
-                        <span class="level-word">Happy for / Glad</span>
-                        <span class="level-tag">A1 / A2</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-en">I am glad you are here to help me.</span>
-                        <span class="example-ar">(أنا سعيد لأنك هنا لمساعدتي.)</span>
-                    </div>
-                </div>
-
-                <div class="level-block">
-                    <div class="level-header">
-                        <span class="level-word">Grateful / Thankful</span>
-                        <span class="level-tag">B1 / B2</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-en">I am grateful for all your support.</span>
-                        <span class="example-ar">(أنا شاكر وممتن لكل دعمك.)</span>
-                    </div>
-                </div>
-
-                <div class="level-block">
-                    <div class="level-header">
-                        <span class="level-word">Appreciative / Indebted</span>
-                        <span class="level-tag">C1 / C2</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-en">She expressed how appreciative she was of her mentor’s guidance during her studies.</span>
-                        <span class="example-ar">(عبرت عن مدى امتنانها وتقديرها لتوجيهات مرشدها أثناء دراستها.)</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 3. فريد / مميز -->
-            <div class="vocab-card">
-                <div class="card-header-title">
-                    <span class="main-ar">فريد / مميز</span>
-                </div>
-
-                <div class="level-block">
-                    <div class="level-header">
-                        <span class="level-word">Different / Special</span>
-                        <span class="level-tag">A1 / A2</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-en">This place has a special design.</span>
-                        <span class="example-ar">(هذا المكان له تصميم خاص.)</span>
-                    </div>
-                </div>
-
-                <div class="level-block">
-                    <div class="level-header">
-                        <span class="level-word">Unique / Rare</span>
-                        <span class="level-tag">B1 / B2</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-en">Each person has a unique personality.</span>
-                        <span class="example-ar">(لكل شخص شخصية فريدة.)</span>
-                    </div>
-                </div>
-
-                <div class="level-block">
-                    <div class="level-header">
-                        <span class="level-word">Distinctive / Exceptional</span>
-                        <span class="level-tag">C1 / C2</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-en">The novel stands out due to its distinctive storytelling style.</span>
-                        <span class="example-ar">(تتميز الرواية وتبرز بسبب أسلوبها المميز والفريد في السرد.)</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 4. معقد / صعب -->
-            <div class="vocab-card">
-                <div class="card-header-title">
-                    <span class="main-ar">معقد / صعب</span>
-                </div>
-
-                <div class="level-block">
-                    <div class="level-header">
-                        <span class="level-word">Hard / Difficult</span>
-                        <span class="level-tag">A1 / A2</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-en">Math is a difficult subject for many students.</span>
-                        <span class="example-ar">(الرياضيات مادة صعبة للعديد من الطلاب.)</span>
-                    </div>
-                </div>
-
-                <div class="level-block">
-                    <div class="level-header">
-                        <span class="level-word">Complex / Complicated</span>
-                        <span class="level-tag">B1 / B2</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-en">The rules of the game are too complicated.</span>
-                        <span class="example-ar">(قواعد اللعبة معقدة للغاية.)</span>
-                    </div>
-                </div>
-
-                <div class="level-block">
-                    <div class="level-header">
-                        <span class="level-word">Intricate / Elaborate</span>
-                        <span class="level-tag">C1 / C2</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-en">Solving intricate analytical problems requires patience and deep focus.</span>
-                        <span class="example-ar">(حل المشكلات التحليلية المعقدة يتطلب الصبر والتركيز العميق.)</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 5. موثوق / أمين -->
-            <div class="vocab-card">
-                <div class="card-header-title">
-                    <span class="main-ar">موثوق / أمين</span>
-                </div>
-
-                <div class="level-block">
-                    <div class="level-header">
-                        <span class="level-word">Good / Honest</span>
-                        <span class="level-tag">A1 / A2</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-en">He is an honest worker.</span>
-                        <span class="example-ar">(هو عامل أمين.)</span>
-                    </div>
-                </div>
-
-                <div class="level-block">
-                    <div class="level-header">
-                        <span class="level-word">Reliable / Trustworthy</span>
-                        <span class="level-tag">B1 / B2</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-en">She is a reliable friend who always helps.</span>
-                        <span class="example-ar">(هي صديقة موثوقة تساعد دائمًا.)</span>
-                    </div>
-                </div>
-
-                <div class="level-block">
-                    <div class="level-header">
-                        <span class="level-word">Dependable / Credible</span>
-                        <span class="level-tag">C1 / C2</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-en">Having credible sources is vital when writing academic research papers.</span>
-                        <span class="example-ar">(إن امتلاك مصادر موثوقة أمر حيوي عند كتابة الأوراق البحثية الأكاديمية.)</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- أزرار التنقل -->
-            <div class="btn-container">
-                <a href="vocabulary.html" class="back-btn">🔄 العودة لصفحة المفردات</a>
-                <a href="index.html" class="back-btn back-btn-secondary">🏠 الصفحة الرئيسية</a>
-            </div>
-
+        <div class="legend" aria-label="دليل المستويات">
+            <span class="legend-pill badge-a">A1/A2 مبتدئ</span>
+            <span class="legend-pill badge-b">B1/B2 متوسط</span>
+            <span class="legend-pill badge-c">C1/C2 متقدم</span>
         </div>
-    </div>
+
+        <!-- 1. كريم / سخي -->
+        <article class="vocab-card">
+            <div class="card-title">
+                <span class="card-num">1</span>
+                <span class="main-ar">كريم / سخي</span>
+            </div>
+
+            <div class="level-row">
+                <div class="level-top">
+                    <span class="level-word">Kind / Nice</span>
+                    <span class="level-badge badge-a">A1 / A2</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-en">He is a very kind person.</span>
+                    <span class="example-ar">هو شخص لطيف جداً.</span>
+                </div>
+            </div>
+
+            <div class="level-row">
+                <div class="level-top">
+                    <span class="level-word">Generous</span>
+                    <span class="level-badge badge-b">B1 / B2</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-en">She is generous with her time and money.</span>
+                    <span class="example-ar">هي كريمة بوقتها ومالها.</span>
+                </div>
+            </div>
+
+            <div class="level-row">
+                <div class="level-top">
+                    <span class="level-word">Altruistic / Benevolent</span>
+                    <span class="level-badge badge-c">C1 / C2</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-en">Her altruistic nature drives her to support community service initiatives.</span>
+                    <span class="example-ar">طبيعتها الإيثارية والسخية تدفعها لدعم مبادرات خدمة المجتمع.</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- 2. ممتن / شاكر -->
+        <article class="vocab-card">
+            <div class="card-title">
+                <span class="card-num">2</span>
+                <span class="main-ar">ممتن / شاكر</span>
+            </div>
+
+            <div class="level-row">
+                <div class="level-top">
+                    <span class="level-word">Happy for / Glad</span>
+                    <span class="level-badge badge-a">A1 / A2</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-en">I am glad you are here to help me.</span>
+                    <span class="example-ar">أنا سعيد لأنك هنا لمساعدتي.</span>
+                </div>
+            </div>
+
+            <div class="level-row">
+                <div class="level-top">
+                    <span class="level-word">Grateful / Thankful</span>
+                    <span class="level-badge badge-b">B1 / B2</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-en">I am grateful for all your support.</span>
+                    <span class="example-ar">أنا شاكر وممتن لكل دعمك.</span>
+                </div>
+            </div>
+
+            <div class="level-row">
+                <div class="level-top">
+                    <span class="level-word">Appreciative / Indebted</span>
+                    <span class="level-badge badge-c">C1 / C2</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-en">She expressed how appreciative she was of her mentor’s guidance during her studies.</span>
+                    <span class="example-ar">عبرت عن مدى امتنانها وتقديرها لتوجيهات مرشدها أثناء دراستها.</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- 3. فريد / مميز -->
+        <article class="vocab-card">
+            <div class="card-title">
+                <span class="card-num">3</span>
+                <span class="main-ar">فريد / مميز</span>
+            </div>
+
+            <div class="level-row">
+                <div class="level-top">
+                    <span class="level-word">Different / Special</span>
+                    <span class="level-badge badge-a">A1 / A2</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-en">This place has a special design.</span>
+                    <span class="example-ar">هذا المكان له تصميم خاص.</span>
+                </div>
+            </div>
+
+            <div class="level-row">
+                <div class="level-top">
+                    <span class="level-word">Unique / Rare</span>
+                    <span class="level-badge badge-b">B1 / B2</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-en">Each person has a unique personality.</span>
+                    <span class="example-ar">لكل شخص شخصية فريدة.</span>
+                </div>
+            </div>
+
+            <div class="level-row">
+                <div class="level-top">
+                    <span class="level-word">Distinctive / Exceptional</span>
+                    <span class="level-badge badge-c">C1 / C2</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-en">The novel stands out due to its distinctive storytelling style.</span>
+                    <span class="example-ar">تتميز الرواية وتبرز بسبب أسلوبها المميز والفريد في السرد.</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- 4. معقد / صعب -->
+        <article class="vocab-card">
+            <div class="card-title">
+                <span class="card-num">4</span>
+                <span class="main-ar">معقد / صعب</span>
+            </div>
+
+            <div class="level-row">
+                <div class="level-top">
+                    <span class="level-word">Hard / Difficult</span>
+                    <span class="level-badge badge-a">A1 / A2</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-en">Math is a difficult subject for many students.</span>
+                    <span class="example-ar">الرياضيات مادة صعبة للعديد من الطلاب.</span>
+                </div>
+            </div>
+
+            <div class="level-row">
+                <div class="level-top">
+                    <span class="level-word">Complex / Complicated</span>
+                    <span class="level-badge badge-b">B1 / B2</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-en">The rules of the game are too complicated.</span>
+                    <span class="example-ar">قواعد اللعبة معقدة للغاية.</span>
+                </div>
+            </div>
+
+            <div class="level-row">
+                <div class="level-top">
+                    <span class="level-word">Intricate / Elaborate</span>
+                    <span class="level-badge badge-c">C1 / C2</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-en">Solving intricate analytical problems requires patience and deep focus.</span>
+                    <span class="example-ar">حل المشكلات التحليلية المعقدة يتطلب الصبر والتركيز العميق.</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- 5. موثوق / أمين -->
+        <article class="vocab-card">
+            <div class="card-title">
+                <span class="card-num">5</span>
+                <span class="main-ar">موثوق / أمين</span>
+            </div>
+
+            <div class="level-row">
+                <div class="level-top">
+                    <span class="level-word">Good / Honest</span>
+                    <span class="level-badge badge-a">A1 / A2</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-en">He is an honest worker.</span>
+                    <span class="example-ar">هو عامل أمين.</span>
+                </div>
+            </div>
+
+            <div class="level-row">
+                <div class="level-top">
+                    <span class="level-word">Reliable / Trustworthy</span>
+                    <span class="level-badge badge-b">B1 / B2</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-en">She is a reliable friend who always helps.</span>
+                    <span class="example-ar">هي صديقة موثوقة تساعد دائمًا.</span>
+                </div>
+            </div>
+
+            <div class="level-row">
+                <div class="level-top">
+                    <span class="level-word">Dependable / Credible</span>
+                    <span class="level-badge badge-c">C1 / C2</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-en">Having credible sources is vital when writing academic research papers.</span>
+                    <span class="example-ar">إن امتلاك مصادر موثوقة أمر حيوي عند كتابة الأوراق البحثية الأكاديمية.</span>
+                </div>
+            </div>
+        </article>
+
+        <nav class="back-container" aria-label="التنقل">
+            <a href="english-vocabulary.html" class="btn-nav btn-nav-primary">
+                <span aria-hidden="true">→</span>
+                <span>العودة لصفحة المفردات</span>
+            </a>
+            <a href="index.html" class="btn-nav">
+                <span aria-hidden="true">→</span>
+                <span>الصفحة الرئيسية</span>
+            </a>
+        </nav>
+    </main>
 
 </body>
 </html>
