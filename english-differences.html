@@ -7,12 +7,11 @@
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
       gtag('config', 'G-WBZH2BVR73');
     </script>
 
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
     <!-- تحسينات SEO لصفحة الفروقات اللغوية -->
     <title>الفروقات اللغوية والدقيقة بين المفردات | My Language Journal</title>
@@ -20,269 +19,328 @@
     <meta name="keywords" content="الفروقات اللغوية, Resign vs Quit, Tedious vs Bored, Predominant vs Dominant, مفردات الإنجليزية, تعلم الإنجليزية, My Language Journal">
     <meta name="author" content="My Language Journal">
 
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
     
     <style>
+        :root {
+            --bg-top: #FFF2F9;
+            --bg-bottom: #FFFFFF;
+            --pink-1: #F168BC;
+            --pink-2: #EF8BC8;
+            --pink-3: #FDBBE3;
+            --pink-4: #F4CFE5;
+            --accent-text: #B83A85;
+            --text-main: #3D3D3D;
+            --text-muted: #6E6E6E;
+            --border-color: #545454;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
         body, html {
             margin: 0;
             padding: 0;
             width: 100%;
             min-height: 100vh;
+            min-height: 100svh;
+            min-height: 100dvh;
+        }
+
+        body {
             display: flex;
-            justify-content: center;
+            flex-direction: column;
             align-items: center;
-            background: linear-gradient(135deg, #FFF5FB, #FFF0F9);
+            background: linear-gradient(155deg, var(--bg-top) 0%, #FFF9FC 55%, var(--bg-bottom) 100%);
+            color: var(--text-main);
             font-family: 'Tajawal', sans-serif;
+            padding: 34px 20px max(30px, env(safe-area-inset-bottom));
+            overflow-x: hidden;
         }
 
-        .container {
-            width: 88%;
-            max-width: 440px;
-            padding: 20px 10px;
-            box-sizing: border-box;
-            text-align: center;
-        }
-
-        .content-box {
-            background-color: #ffffff;
-            border: 1.5px solid #545454;
-            border-radius: 18px;
-            padding: 22px 16px;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
-            max-height: 85vh;
-            overflow-y: auto;
+        main.container {
+            width: 100%;
+            max-width: 520px;
             text-align: right;
-            scrollbar-width: none;
-        }
-
-        .content-box::-webkit-scrollbar {
-            display: none;
         }
 
         h1 {
-            color: #545454;
-            text-align: center;
             font-family: 'Playfair Display', serif;
             font-style: italic;
-            margin-top: 0;
-            margin-bottom: 5px;
-            font-size: 1.8rem;
+            font-weight: 600;
+            font-size: clamp(1.85rem, 7vw, 2.25rem);
+            color: var(--text-main);
+            text-align: center;
+            margin: 0;
         }
 
         .subtitle {
             text-align: center;
-            color: #545454;
-            font-size: 0.9rem;
-            margin-bottom: 20px;
-            font-style: italic;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin: 6px 0 0;
+        }
+
+        .divider {
+            width: 56px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--pink-3), var(--pink-1), var(--pink-3));
+            border-radius: 99px;
+            margin: 12px auto 24px;
         }
 
         .section-header {
-            background-color: #F4CFE5;
-            color: #000000;
+            background-color: var(--pink-4);
+            color: #1F1F1F;
             font-weight: 700;
-            font-size: 0.95rem;
-            padding: 8px 12px;
-            border-radius: 12px;
-            border: 1.5px solid #545454;
-            margin: 18px 0 10px 0;
-            display: block;
+            font-size: 1rem;
+            padding: 10px 14px;
+            border-radius: 14px;
+            border: 1.5px solid var(--border-color);
+            margin: 28px 0 12px;
             text-align: right;
+            box-shadow: 0 2px 0 rgba(84, 84, 84, 0.1);
         }
 
-        .rule-box {
-            background-color: #FFF5FB;
-            border: 1px dashed #F168BC;
-            border-radius: 12px;
-            padding: 10px 12px;
-            margin: 8px 0;
-            font-size: 0.9rem;
-            line-height: 1.6;
-            color: #333;
+        .section-header:first-of-type {
+            margin-top: 8px;
+        }
+
+        .rule-card {
+            background-color: rgba(255, 255, 255, 0.9);
+            border: 1px solid var(--pink-3);
+            border-radius: 14px;
+            padding: 14px 16px;
+            margin-bottom: 10px;
+            font-size: 0.94rem;
+            line-height: 1.75;
+            color: var(--text-main);
+            box-shadow: 0 2px 8px rgba(241, 104, 188, 0.07);
         }
 
         .rule-title {
             font-weight: 700;
-            color: #d13f98;
+            color: var(--accent-text);
+            margin-bottom: 6px;
+            font-size: 0.98rem;
+        }
+
+        ul {
+            margin: 6px 0 8px;
+            padding-right: 20px;
+            padding-left: 0;
+            font-size: 0.92rem;
+            line-height: 1.7;
+        }
+
+        li {
             margin-bottom: 4px;
+        }
+
+        .en-label {
+            font-weight: 700;
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            margin-top: 8px;
+            display: block;
         }
 
         .en-text {
             font-family: 'Playfair Display', serif;
             direction: ltr;
+            unicode-bidi: isolate;
             display: block;
             text-align: left;
-            background: #fff;
-            padding: 6px 10px;
-            border-radius: 8px;
-            border: 1px solid #e0e0e0;
+            background: #FFF9FC;
+            padding: 8px 12px;
+            border-radius: 10px;
+            border: 1px solid var(--pink-3);
             margin-top: 6px;
-            font-size: 0.92rem;
-            color: #222;
+            font-size: 0.95rem;
+            color: #262626;
         }
 
-        ul {
-            margin: 6px 0;
-            padding-right: 20px;
-            font-size: 0.88rem;
-            line-height: 1.6;
+        .en-translation {
+            color: var(--text-muted);
+            font-size: 0.84rem;
+            display: block;
+            margin-top: 5px;
         }
 
-        .note-highlight {
-            margin-top: 6px;
-            font-size: 0.85rem;
-            color: #d13f98;
+        .summary-box {
+            background-color: #FFF2F9;
+            border: 1px dashed var(--pink-1);
+            border-radius: 14px;
+            padding: 12px 15px;
+            margin-bottom: 10px;
+            font-size: 0.9rem;
+            line-height: 1.75;
+            color: var(--accent-text);
         }
 
         .back-container {
-            margin-top: 20px;
             display: flex;
             flex-direction: column;
             gap: 10px;
+            margin-top: 30px;
         }
 
-        .action-btn {
-            display: block;
+        .btn-nav {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
             width: 100%;
-            padding: 12px 15px;
-            border-radius: 18px;
+            padding: 12px 16px;
+            border-radius: 16px;
             text-decoration: none;
-            font-weight: bold;
-            border: 1.5px solid #545454;
             font-size: 0.95rem;
-            box-sizing: border-box;
-            text-align: center;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            font-weight: 700;
+            background-color: rgba(255, 255, 255, 0.85);
+            border: 1px solid var(--pink-3);
+            color: var(--accent-text);
+            box-shadow: 0 2px 8px rgba(241, 104, 188, 0.08);
+            transition: transform 0.16s ease, border-color 0.16s ease, background-color 0.16s ease;
         }
 
-        .btn-grammar {
-            background-color: #f168bc;
-            color: #ffffff;
+        .btn-nav:hover {
+            transform: translateY(-2px);
+            border-color: var(--pink-1);
+            background-color: #FFFFFF;
         }
 
-        .btn-home {
-            background-color: #fce4f3;
-            color: #000000;
+        .btn-nav-primary {
+            background: linear-gradient(135deg, var(--pink-1), var(--pink-2));
+            color: #1F1F1F;
+            border: 1.5px solid var(--border-color);
+            box-shadow: 0 3px 0 rgba(84, 84, 84, 0.14);
         }
     </style>
 </head>
 <body>
 
-    <div class="container">
-        <div class="content-box">
-            
-            <h1>Language Differences</h1>
-            <div class="subtitle">الفروقات اللغوية والدقيقة بين المفردات</div>
+    <main class="container">
+        <h1 dir="ltr">Language Differences</h1>
+        <p class="subtitle">الفروقات اللغوية والدقيقة بين المفردات</p>
+        <div class="divider" aria-hidden="true"></div>
 
-            <!-- 1. الفرق بين Resign و Quit -->
-            <div class="section-header">1. الفرق بين Resign و Quit</div>
+        <!-- 1. الفرق بين Resign و Quit -->
+        <section>
+            <h2 class="section-header">1. الفرق بين <span dir="ltr">Resign</span> و <span dir="ltr">Quit</span></h2>
 
-            <div class="rule-box">
-                <div class="rule-title">أ) Resign (يستقيل - رسمية):</div>
-                تُستخدم عند ترك وظيفة أو منصب بشكل <b>رسمي وبإشعار مسجل</b>.
+            <div class="rule-card">
+                <div class="rule-title">أ) <span dir="ltr">Resign</span> (يستقيل — رسمية)</div>
+                تُستخدم عند ترك وظيفة أو منصب بشكل <strong>رسمي وبإشعار مسجل</strong>.
                 <ul>
-                    <li><b>السياق:</b> الشركات، المناصب، والوظائف الدائمة.</li>
-                    <li><b>النبرة:</b> رسمية ومحترفة (Formal).</li>
+                    <li><strong>السياق:</strong> الشركات، المناصب، والوظائف الدائمة.</li>
+                    <li><strong>النبرة:</strong> رسمية ومحترفة (<span dir="ltr">Formal</span>).</li>
                 </ul>
-                <div style="margin-top: 6px;"><b>مثال:</b></div>
+                <span class="en-label">مثال:</span>
                 <span class="en-text">He decided to resign from his position as manager.</span>
             </div>
 
-            <div class="rule-box">
-                <div class="rule-title">ب) Quit (يترك / يقلع - غير رسمية):</div>
-                تُستخدم لترك وظيفة أو عادة بشكل <b>مفاجئ أو غير رسمي</b>.
+            <div class="rule-card">
+                <div class="rule-title">ب) <span dir="ltr">Quit</span> (يترك / يقلع — غير رسمية)</div>
+                تُستخدم لترك وظيفة أو عادة بشكل <strong>مفاجئ أو غير رسمي</strong>.
                 <ul>
-                    <li><b>السياق:</b> ترك العمل غاضباً، أو الإقلاع عن عادة (مثل التدخين).</li>
-                    <li><b>النبرة:</b> عامية وغير رسمية (Informal).</li>
+                    <li><strong>السياق:</strong> ترك العمل غاضباً، أو الإقلاع عن عادة (مثل التدخين).</li>
+                    <li><strong>النبرة:</strong> عامية وغير رسمية (<span dir="ltr">Informal</span>).</li>
                 </ul>
-                <div style="margin-top: 6px;"><b>الأمثلة:</b></div>
+                <span class="en-label">الأمثلة:</span>
                 <span class="en-text">She quit her job yesterday after an argument.</span>
                 <span class="en-text">He finally decided to quit smoking.</span>
             </div>
 
-            <div class="rule-box">
-                <div class="note-highlight">
-                    <b>💡 ملخص سريع:</b><br>
-                    • <b>Resign:</b> رسمية + تقديم استقالة.<br>
-                    • <b>Quit:</b> غير رسمية + ترك مفاجئ أو إقلاع عن عادة.
-                </div>
+            <div class="summary-box">
+                <strong>ملخص سريع:</strong><br>
+                • <strong dir="ltr">Resign:</strong> رسمية + تقديم استقالة.<br>
+                • <strong dir="ltr">Quit:</strong> غير رسمية + ترك مفاجئ أو إقلاع عن عادة.
             </div>
+        </section>
 
-            <!-- 2. الفرق بين Tedious و Bored -->
-            <div class="section-header">2. الفرق بين Tedious و Bored</div>
+        <!-- 2. الفرق بين Tedious و Bored -->
+        <section>
+            <h2 class="section-header">2. الفرق بين <span dir="ltr">Tedious</span> و <span dir="ltr">Bored</span></h2>
 
-            <div class="rule-box">
-                <div class="rule-title">أ) Tedious (مُمِل ومُرهِق - وصف الشيء):</div>
-                صفة تُستخدم لوصف <b>العمل أو النشاط</b> المُمِل والشرط أن يكون طويلاً ومُكَرَّراً.
+            <div class="rule-card">
+                <div class="rule-title">أ) <span dir="ltr">Tedious</span> (مُمِل ومُرهِق — وصف الشيء)</div>
+                صفة تُستخدم لوصف <strong>العمل أو النشاط</strong> المُمِل وبشرط أن يكون طويلاً ومُكرّراً.
                 <ul>
-                    <li><b>الاستخدام:</b> توصف بها الأعمال والمهام الروتينية (مثل إدخال البيانات).</li>
+                    <li><strong>الاستخدام:</strong> توصف بها الأعمال والمهام الروتينية (مثل إدخال البيانات).</li>
                 </ul>
-                <div style="margin-top: 6px;"><b>مثال:</b></div>
+                <span class="en-label">مثال:</span>
                 <span class="en-text">Entering data into the spreadsheet is a tedious task.</span>
             </div>
 
-            <div class="rule-box">
-                <div class="rule-title">ب) Bored (يشعر بالملل - وصف الإنسان):</div>
-                صفة تُستخدم لوصف <b>شعور الشخص نفسه</b> بالملل والضجر.
+            <div class="rule-card">
+                <div class="rule-title">ب) <span dir="ltr">Bored</span> (يشعر بالملل — وصف الإنسان)</div>
+                صفة تُستخدم لوصف <strong>شعور الشخص نفسه</strong> بالملل والضجر.
                 <ul>
-                    <li><b>الاستخدام:</b> توصف بها مشاعر الكائنات الحية فقط.</li>
+                    <li><strong>الاستخدام:</strong> توصف بها مشاعر الكائنات الحية فقط.</li>
                 </ul>
-                <div style="margin-top: 6px;"><b>مثال:</b></div>
+                <span class="en-label">مثال:</span>
                 <span class="en-text">I am so bored during this lecture.</span>
             </div>
 
-            <div class="rule-box">
-                <div class="note-highlight">
-                    <b>💡 قاعدة ذهبية:</b><br>
-                    • <b>Tedious:</b> تصف الشيء أو العمل نفسه.<br>
-                    • <b>Bored:</b> تصف شعور الإنسان المتلقي.<br>
-                    <i>(The task is <b>tedious</b>, so I am <b>bored</b>!)</i>
-                </div>
+            <div class="summary-box">
+                <strong>قاعدة ذهبية:</strong><br>
+                • <strong dir="ltr">Tedious:</strong> تصف الشيء أو العمل نفسه.<br>
+                • <strong dir="ltr">Bored:</strong> تصف شعور الإنسان المتلقي.<br>
+                <em dir="ltr" style="display:inline-block; margin-top:4px;">(The task is <strong>tedious</strong>, so I am <strong>bored</strong>!)</em>
             </div>
+        </section>
 
-            <!-- 3. الفرق بين Predominant و Dominant -->
-            <div class="section-header">3. الفرق بين Predominant و Dominant</div>
+        <!-- 3. الفرق بين Predominant و Dominant -->
+        <section>
+            <h2 class="section-header">3. الفرق بين <span dir="ltr">Predominant</span> و <span dir="ltr">Dominant</span></h2>
 
-            <div class="rule-box">
-                <div class="rule-title">أ) Predominant (السائد / الطاغي عدداً أو انتشارًا):</div>
-                صفة تعني أن الشيء هو <b>الأكثر شيوعاً، الأغلب عدداً، أو الأكثر تأثيراً في مكان معين</b> دون بالضرورة أن يحكم أو يسيطر بالقوة.
+            <div class="rule-card">
+                <div class="rule-title">أ) <span dir="ltr">Predominant</span> (السائد / الطاغي عدداً أو انتشاراً)</div>
+                صفة تعني أن الشيء هو <strong>الأكثر شيوعاً، الأغلب عدداً، أو الأكثر تأثيراً في مكان معين</strong> دون بالضرورة أن يحكم أو يسيطر بالقوة.
                 <ul>
-                    <li><b>التركيز:</b> الكثرة، الانتشار، أو الغلبة العددية والظاهرية.</li>
-                    <li><b>الأمثلة الشائعة:</b> اللون السائد، اللغة الشائعة، أو الثقافة الطاغية.</li>
+                    <li><strong>التركيز:</strong> الكثرة، الانتشار، أو الغلبة العددية والظاهرية.</li>
+                    <li><strong>الأمثلة الشائعة:</strong> اللون السائد، اللغة الشائعة، أو الثقافة الطاغية.</li>
                 </ul>
-                <div style="margin-top: 6px;"><b>مثال:</b></div>
+                <span class="en-label">مثال:</span>
                 <span class="en-text">English is the predominant language in global business.</span>
-                <small style="color: #666; display: block; margin-top: 4px;">(الإنجليزية هي اللغة الأكثر انتشاراً وسيادةً في الأعمال)</small>
+                <span class="en-translation">(الإنجليزية هي اللغة الأكثر انتشاراً وسيادةً في الأعمال)</span>
             </div>
 
-            <div class="rule-box">
-                <div class="rule-title">ب) Dominant (المسيطر / المهيمن قوةً أو سلطةً):</div>
-                صفة تعني امتلاك <b>القوة، السلطة، النفوذ، أو التفوق المباشر</b> للتحكم والسيطرة على الآخرين.
+            <div class="rule-card">
+                <div class="rule-title">ب) <span dir="ltr">Dominant</span> (المسيطر / المهيمن قوةً أو سلطةً)</div>
+                صفة تعني امتلاك <strong>القوة، السلطة، النفوذ، أو التفوق المباشر</strong> للتحكم والسيطرة على الآخرين.
                 <ul>
-                    <li><b>التركيز:</b> السيطرة الفعلية، النفوذ، القوة العسكرية، أو الجينات السائدة.</li>
-                    <li><b>الأمثلة الشائعة:</b> الشركة المحتكرة، الدولة القوية، أو الجين السائد (Dominant gene).</li>
+                    <li><strong>التركيز:</strong> السيطرة الفعلية، النفوذ، القوة العسكرية، أو الجينات السائدة.</li>
+                    <li><strong>الأمثلة الشائعة:</strong> الشركة المحتكرة، الدولة القوية، أو الجين السائد (<span dir="ltr">Dominant gene</span>).</li>
                 </ul>
-                <div style="margin-top: 6px;"><b>مثال:</b></div>
+                <span class="en-label">مثال:</span>
                 <span class="en-text">The company holds a dominant position in the tech market.</span>
-                <small style="color: #666; display: block; margin-top: 4px;">(تمتلك الشركة موقعاً مسيطراً ومهيمناً في سوق التكنولوجيا)</small>
+                <span class="en-translation">(تمتلك الشركة موقعاً مسيطراً ومهيمناً في سوق التكنولوجيا)</span>
             </div>
 
-            <div class="rule-box">
-                <div class="note-highlight">
-                    <b>💡 ملخص الفارق الجوهري:</b><br>
-                    • <b>Predominant:</b> الغلبة بالكثرة والانتشار (Noticeable / Most common).<br>
-                    • <b>Dominant:</b> السيطرة بالقوة والنفوذ والسلطة (Powerful / Controlling).
-                </div>
+            <div class="summary-box">
+                <strong>ملخص الفارق الجوهري:</strong><br>
+                • <strong dir="ltr">Predominant:</strong> الغلبة بالكثرة والانتشار (<span dir="ltr">Most common</span>).<br>
+                • <strong dir="ltr">Dominant:</strong> السيطرة بالقوة والنفوذ والسلطة (<span dir="ltr">Controlling</span>).
             </div>
+        </section>
 
-            <!-- أزرار التوجيه والعودة -->
-            <div class="back-container">
-                <a href="english-lessons.html" class="action-btn btn-grammar">🔄 العودة لقسم المفردات</a>
-                <a href="index.html" class="action-btn btn-home">🏠 الصفحة الرئيسية</a>
-            </div>
-
+        <!-- أزرار العودة -->
+        <div class="back-container">
+            <a href="english.html" class="btn-nav btn-nav-primary">
+                <span aria-hidden="true">→</span>
+                <span>العودة لقسم الإنجليزية</span>
+            </a>
+            <a href="index.html" class="btn-nav">
+                <span aria-hidden="true">→</span>
+                <span>الصفحة الرئيسية</span>
+            </a>
         </div>
-    </div>
+    </main>
 
 </body>
 </html>
