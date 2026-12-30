@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://languagejourney.github.io/language--Learning-site/sitemap.xml
