@@ -7,12 +7,11 @@
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
       gtag('config', 'G-WBZH2BVR73');
     </script>
 
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     
     <!-- تحسينات SEO لصفحة المفردات الإسبانية -->
     <title>بنك المفردات الإسبانية مترجمة للعربية | Vocabulario Español</title>
@@ -20,76 +19,140 @@
     <meta name="keywords" content="مفردات اسباني, كلمات اسبانية مترجمة, vocabulario español, تعلم اللغة الاسبانية, My Language Journal">
     <meta name="author" content="My Language Journal">
 
-    <!-- استدعاء الخطوط الأصلية مع خط Tajawal العربي -->
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
     
     <style>
+        :root {
+            --bg-top: #FFF2F9;
+            --bg-bottom: #FFFFFF;
+            --pink-1: #F168BC;
+            --pink-2: #EF8BC8;
+            --pink-3: #FDBBE3;
+            --accent-text: #B83A85;
+            --text-main: #3D3D3D;
+            --text-muted: #6E6E6E;
+            --border-color: #545454;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
         body, html {
             margin: 0;
             padding: 0;
             width: 100%;
             min-height: 100vh;
+            min-height: 100svh;
+            min-height: 100dvh;
+        }
+
+        body {
             display: flex;
-            justify-content: center;
+            flex-direction: column;
             align-items: center;
-            background: linear-gradient(135deg, #FFF5FB, #FFF0F9);
-            font-family: 'Playfair Display', 'Tajawal', serif;
-        }
-
-        .container {
-            width: 88%;
-            max-width: 420px;
-            padding: 20px 10px;
-            box-sizing: border-box;
-            text-align: center;
-        }
-
-        /* صندوق المحتوى بالإطار الرصاصي المعتمد */
-        .content-box {
-            background-color: #ffffff;
-            border: 1.5px solid #545454;
-            border-radius: 18px;
-            padding: 20px;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
-            max-height: 80vh;
-            overflow-y: auto;
-            scrollbar-width: none;
-        }
-
-        .content-box::-webkit-scrollbar {
-            display: none;
-        }
-
-        h2 {
-            color: #545454;
-            text-align: center;
-            font-family: 'Playfair Display', serif;
-            margin-bottom: 5px;
-            font-size: 1.8rem;
-        }
-
-        .vocab-btn {
-            display: block;
-            width: 100%;
-            padding: 13px 10px;
-            margin: 10px 0;
-            color: #000000;
-            text-decoration: none;
-            border-radius: 16px;
-            font-weight: bold;
-            border: 1.5px solid #545454;
-            box-sizing: border-box;
+            background: linear-gradient(155deg, var(--bg-top) 0%, #FFF9FC 55%, var(--bg-bottom) 100%);
+            color: var(--text-main);
             font-family: 'Tajawal', sans-serif;
-            font-size: 0.95rem;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
-            transition: transform 0.2s ease;
+            padding: 34px 20px max(30px, env(safe-area-inset-bottom));
+            overflow-x: hidden;
         }
 
-        .vocab-btn:active {
-            transform: scale(0.98);
+        main.container {
+            width: 100%;
+            max-width: 420px;
+            text-align: center;
         }
 
-        /* التدرجات الثابتة من الأغمق إلى الأفتح للخانات العشرة */
+        h1 {
+            font-family: 'Tajawal', sans-serif;
+            font-weight: 700;
+            font-size: clamp(1.7rem, 7vw, 2.05rem);
+            color: var(--text-main);
+            margin: 0;
+        }
+
+        .subtitle {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 1rem;
+            color: var(--text-muted);
+            margin: 4px 0 0;
+        }
+
+        .divider {
+            width: 56px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--pink-3), var(--pink-1), var(--pink-3));
+            border-radius: 99px;
+            margin: 12px auto 22px;
+        }
+
+        .vocab-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            width: 100%;
+        }
+
+        a.vocab-btn {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            width: 100%;
+            padding: 12px 16px;
+            color: #1F1F1F;
+            text-decoration: none;
+            border-radius: 15px;
+            border: 1.5px solid var(--border-color);
+            text-align: right;
+            box-shadow: 0 2px 0 rgba(84, 84, 84, 0.12);
+            transition: transform 0.16s ease, box-shadow 0.16s ease;
+        }
+
+        a.vocab-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 12px rgba(241, 104, 188, 0.2);
+        }
+
+        a.vocab-btn:active {
+            transform: translateY(1px);
+            box-shadow: 0 1px 0 rgba(84, 84, 84, 0.12);
+        }
+
+        .vocab-text {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .vocab-ar {
+            font-size: 0.98rem;
+            font-weight: 700;
+            line-height: 1.35;
+        }
+
+        .vocab-en {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 0.82rem;
+            color: rgba(31, 31, 31, 0.72);
+            direction: ltr;
+            unicode-bidi: isolate;
+            text-align: right;
+        }
+
+        .arrow {
+            font-size: 1rem;
+            color: rgba(31, 31, 31, 0.65);
+            flex-shrink: 0;
+        }
+
+        /* التدرجات الثابتة من الأغمق إلى الأفتح */
         .btn-v1 { background-color: #F168BC; }
         .btn-v2 { background-color: #EF8BC8; }
         .btn-v3 { background-color: #FDBBE3; }
@@ -98,66 +161,140 @@
         .btn-v6 { background-color: #FFEBF7; }
         .btn-v7 { background-color: #FFF0F9; }
         .btn-v8 { background-color: #FFF5FB; }
-        .btn-v9 { background-color: #FFF6FB; }
+        .btn-v9 { background-color: #FFF9FC; }
         .btn-v10 { background-color: #FFFFFF; }
 
-        /* أزرار العودة والتنقل */
+        /* أزرار العودة */
         .back-container {
-            text-align: center;
-            margin-top: 22px;
             display: flex;
             flex-direction: column;
-            gap: 8px;
+            gap: 10px;
+            margin-top: 26px;
         }
 
-        .back-btn {
-            display: block;
+        .btn-nav {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
             width: 100%;
-            background-color: #FFF0F9;
-            color: #000000;
-            padding: 10px 15px;
+            padding: 11px 16px;
             border-radius: 16px;
             text-decoration: none;
-            font-weight: bold;
-            border: 1.5px solid #545454;
-            box-shadow: 0 3px 6px rgba(0,0,0,0.05);
-            font-family: 'Tajawal', sans-serif;
             font-size: 0.95rem;
-            box-sizing: border-box;
+            font-weight: 700;
+            background-color: rgba(255, 255, 255, 0.85);
+            border: 1px solid var(--pink-3);
+            color: var(--accent-text);
+            box-shadow: 0 2px 8px rgba(241, 104, 188, 0.08);
+            transition: transform 0.16s ease, border-color 0.16s ease, background-color 0.16s ease;
         }
 
-        .back-btn-home {
-            background-color: #FFF6FB;
+        .btn-nav:hover {
+            transform: translateY(-2px);
+            border-color: var(--pink-1);
+            background-color: #FFFFFF;
+        }
+
+        .btn-nav-primary {
+            background: linear-gradient(135deg, var(--pink-1), var(--pink-2));
+            color: #1F1F1F;
+            border: 1.5px solid var(--border-color);
+            box-shadow: 0 3px 0 rgba(84, 84, 84, 0.14);
         }
     </style>
 </head>
 <body>
 
-    <div class="container">
-        <div class="content-box">
-            
-            <h2>المفردات</h2>
-            <h3 style="text-align: center; color: #545454; font-style: italic; font-size: 14px; margin-bottom: 20px;">Vocabulario Español</h3>
+    <main class="container">
+        <h1>المفردات</h1>
+        <p class="subtitle" dir="ltr">Vocabulario Español</p>
+        <div class="divider" aria-hidden="true"></div>
 
-            <a href="es-vocab-life-routine.html" class="vocab-btn btn-v1">Life & Routine | الحياة اليومية والروتين</a>
-            <a href="es-vocab-travel-places.html" class="vocab-btn btn-v2">Travel & Places | السفر والمواصلات والأماكن</a>
-            <a href="es-vocab-shopping-dining.html" class="vocab-btn btn-v3">Shopping & Dining | التسوق والمطاعم والمعاملات</a>
-            <a href="es-vocab-work-education.html" class="vocab-btn btn-v4">Work & Education | العمل والتعليم والمهن</a>
-            <a href="es-vocab-descriptions-traits.html" class="vocab-btn btn-v5">Descriptions & Traits | وصف الأشخاص والصفات</a>
-            <a href="es-vocab-health-socializing.html" class="vocab-btn btn-v6">Health & Socializing | الصحة والجسم والتواصل الاجتماعي</a>
-            <a href="es-vocab-connectors-phrases.html" class="vocab-btn btn-v7">Connectors & Phrases | روابط الكلام والعبارات الشائعة</a>
-            <a href="es-vocab-opinions-feelings.html" class="vocab-btn btn-v8">Opinions & Feelings | التعبير عن الرأي والمشاعر</a>
-            <a href="es-vocab-hobbies-culture.html" class="vocab-btn btn-v9">Hobbies & Culture | الهوايات والاهتمامات والثقافة</a>
-            <a href="es-vocab-time-storytelling.html" class="vocab-btn btn-v10">Time & Storytelling | الأحداث الزمنية والحكايات</a>
+        <nav class="vocab-list" aria-label="أقسام المفردات الإسبانية">
+            <a href="es-vocab-life-routine.html" class="vocab-btn btn-v1">
+                <span class="vocab-text">
+                    <span class="vocab-ar">الحياة اليومية والروتين</span>
+                    <span class="vocab-en">Life &amp; Routine</span>
+                </span>
+                <span class="arrow" aria-hidden="true">←</span>
+            </a>
+            <a href="es-vocab-travel-places.html" class="vocab-btn btn-v2">
+                <span class="vocab-text">
+                    <span class="vocab-ar">السفر والمواصلات والأماكن</span>
+                    <span class="vocab-en">Travel &amp; Places</span>
+                </span>
+                <span class="arrow" aria-hidden="true">←</span>
+            </a>
+            <a href="es-vocab-shopping-dining.html" class="vocab-btn btn-v3">
+                <span class="vocab-text">
+                    <span class="vocab-ar">التسوق والمطاعم والمعاملات</span>
+                    <span class="vocab-en">Shopping &amp; Dining</span>
+                </span>
+                <span class="arrow" aria-hidden="true">←</span>
+            </a>
+            <a href="es-vocab-work-education.html" class="vocab-btn btn-v4">
+                <span class="vocab-text">
+                    <span class="vocab-ar">العمل والتعليم والمهن</span>
+                    <span class="vocab-en">Work &amp; Education</span>
+                </span>
+                <span class="arrow" aria-hidden="true">←</span>
+            </a>
+            <a href="es-vocab-descriptions-traits.html" class="vocab-btn btn-v5">
+                <span class="vocab-text">
+                    <span class="vocab-ar">وصف الأشخاص والصفات</span>
+                    <span class="vocab-en">Descriptions &amp; Traits</span>
+                </span>
+                <span class="arrow" aria-hidden="true">←</span>
+            </a>
+            <a href="es-vocab-health-socializing.html" class="vocab-btn btn-v6">
+                <span class="vocab-text">
+                    <span class="vocab-ar">الصحة والجسم والتواصل الاجتماعي</span>
+                    <span class="vocab-en">Health &amp; Socializing</span>
+                </span>
+                <span class="arrow" aria-hidden="true">←</span>
+            </a>
+            <a href="es-vocab-connectors-phrases.html" class="vocab-btn btn-v7">
+                <span class="vocab-text">
+                    <span class="vocab-ar">روابط الكلام والعبارات الشائعة</span>
+                    <span class="vocab-en">Connectors &amp; Phrases</span>
+                </span>
+                <span class="arrow" aria-hidden="true">←</span>
+            </a>
+            <a href="es-vocab-opinions-feelings.html" class="vocab-btn btn-v8">
+                <span class="vocab-text">
+                    <span class="vocab-ar">التعبير عن الرأي والمشاعر</span>
+                    <span class="vocab-en">Opinions &amp; Feelings</span>
+                </span>
+                <span class="arrow" aria-hidden="true">←</span>
+            </a>
+            <a href="es-vocab-hobbies-culture.html" class="vocab-btn btn-v9">
+                <span class="vocab-text">
+                    <span class="vocab-ar">الهوايات والاهتمامات والثقافة</span>
+                    <span class="vocab-en">Hobbies &amp; Culture</span>
+                </span>
+                <span class="arrow" aria-hidden="true">←</span>
+            </a>
+            <a href="es-vocab-time-storytelling.html" class="vocab-btn btn-v10">
+                <span class="vocab-text">
+                    <span class="vocab-ar">الأحداث الزمنية والحكايات</span>
+                    <span class="vocab-en">Time &amp; Storytelling</span>
+                </span>
+                <span class="arrow" aria-hidden="true">←</span>
+            </a>
+        </nav>
 
-            <!-- أزرار العودة والتنقل السلس -->
-            <div class="back-container">
-                <a href="espanol.html" class="back-btn">🔄 العودة لقسم الإسبانية</a>
-                <a href="index.html" class="back-btn back-btn-home">🏠 الصفحة الرئيسية</a>
-            </div>
-
+        <div class="back-container">
+            <a href="espanol.html" class="btn-nav btn-nav-primary">
+                <span aria-hidden="true">→</span>
+                <span>العودة لقسم الإسبانية</span>
+            </a>
+            <a href="index.html" class="btn-nav">
+                <span aria-hidden="true">→</span>
+                <span>الصفحة الرئيسية</span>
+            </a>
         </div>
-    </div>
+    </main>
 
 </body>
 </html>
