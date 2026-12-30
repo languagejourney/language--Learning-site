@@ -14,7 +14,7 @@
     </script>
 
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     
     <!-- تحسينات SEO الشاملة -->
     <title>My Language Journey | خطتك الشاملة لتعلم الإسبانية والإنجليزية ذاتياً</title>
@@ -49,7 +49,9 @@
             margin: 0;
             padding: 0;
             width: 100%;
-            min-height: 100vh;
+            min-height: 100vh;   /* للمتصفحات القديمة */
+            min-height: 100svh;  /* ثبات الطول على الموبايل */
+            min-height: 100dvh;  /* الطول الفعلي الظاهر بكل الأجهزة الحديثة */
         }
 
         body {
@@ -71,14 +73,14 @@
             justify-content: center;
             align-items: center;
             text-align: center;
-            padding: 40px 24px 24px;
+            padding: 18px 24px 10px;
         }
 
         /* منطقة الترحيب والعنوان - نصوص فقط بدون إطارات */
         .welcome-kicker {
             font-family: 'Playfair Display', serif;
             font-style: italic;
-            font-size: 1.05rem;
+            font-size: 1rem;
             color: var(--text-muted);
             letter-spacing: 0.5px;
             margin: 0 0 6px;
@@ -88,7 +90,7 @@
             font-family: 'Playfair Display', serif;
             font-style: italic;
             font-weight: 600;
-            font-size: 2.35rem;
+            font-size: clamp(1.95rem, 8vw, 2.35rem);
             line-height: 1.2;
             color: var(--text-main);
             margin: 0;
@@ -99,26 +101,26 @@
             height: 3px;
             background: linear-gradient(90deg, var(--pink-light), var(--pink-dark), var(--pink-light));
             border-radius: 99px;
-            margin: 18px auto;
+            margin: 14px auto;
         }
 
         .tagline {
             font-family: 'Amiri', serif;
             font-style: italic;
             font-weight: 700;
-            font-size: 1.55rem;
+            font-size: 1.5rem;
             color: var(--accent-text);
-            margin: 0 0 12px;
-            line-height: 1.5;
+            margin: 0 0 10px;
+            line-height: 1.45;
         }
 
         .intro-text {
             font-family: 'Tajawal', sans-serif;
-            font-size: 0.98rem;
-            line-height: 1.75;
+            font-size: 0.95rem;
+            line-height: 1.7;
             color: var(--text-muted);
             max-width: 310px;
-            margin: 0 0 32px;
+            margin: 0 0 26px;
         }
 
         /* منطقة الأزرار الفعلية فقط */
@@ -126,7 +128,7 @@
             width: 100%;
             display: flex;
             flex-direction: column;
-            gap: 12px;
+            gap: 11px;
         }
 
         .lang-buttons {
@@ -162,7 +164,7 @@
 
         .btn-lang {
             flex: 1;
-            padding: 15px 10px;
+            padding: 14px 10px;
             font-size: 1.15rem;
         }
 
@@ -183,16 +185,16 @@
 
         .mini-note {
             font-family: 'Tajawal', sans-serif;
-            font-size: 0.85rem;
+            font-size: 0.84rem;
             color: var(--text-muted);
-            margin: 18px 0 0;
+            margin: 16px 0 0;
         }
 
-        /* الفوتر بدون تداخل على الشاشات الصغيرة */
+        /* الفوتر ثابت بأسفل الشاشة لكل الأجهزة */
         footer {
             width: 100%;
             text-align: center;
-            padding: 18px 12px 24px;
+            padding: 10px 12px max(16px, env(safe-area-inset-bottom));
             margin-top: auto;
         }
 
