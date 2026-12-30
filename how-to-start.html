@@ -1,128 +1,233 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WBZH2BVR73"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-WBZH2BVR73');
+    </script>
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
     <!-- تحسينات SEO لصفحة كيف أبدأ في اللغة الإسبانية -->
     <title>كيف أبدأ تعلم اللغة الإسبانية؟ | خطة المبتدئين - My Language Journal</title>
-    <meta name="description" content="خطة عمليّة وشاملة لتبدأ تعلم اللغة الإسبانية من الصفر: مصادر القواعد والمفردات، تطبيقات التكرار والممارسة، ورابط قناة التليغرام.">
+    <meta name="description" content="خطة عملية وشاملة لتبدأ تعلم اللغة الإسبانية من الصفر: مصادر القواعد والمفردات، تطبيقات التكرار والممارسة، ورابط قناة التليغرام.">
     <meta name="keywords" content="كيف أبدأ تعلم الإسبانية, تعلم اللغة الإسبانية من الصفر, مصادر تعلم الإسبانية, Español journey, My Language Journal">
     <meta name="author" content="My Language Journal">
 
-    <!-- استدعاء نفس الخطوط الأصلية -->
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&family=Amiri&display=swap" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
     
     <style>
+        :root {
+            --bg-top: #FFF2F9;
+            --bg-bottom: #FFFFFF;
+            --pink-1: #F168BC;
+            --pink-2: #EF8BC8;
+            --pink-3: #FDBBE3;
+            --accent-text: #B83A85;
+            --text-main: #3D3D3D;
+            --text-muted: #6E6E6E;
+            --border-color: #545454;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
         body, html {
             margin: 0;
             padding: 0;
             width: 100%;
             min-height: 100vh;
+            min-height: 100svh;
+            min-height: 100dvh;
+        }
+
+        body {
             display: flex;
-            justify-content: center;
+            flex-direction: column;
             align-items: center;
-            background: linear-gradient(135deg, #fff0f5, #ffe4e9);
-            font-family: 'Playfair Display', serif;
+            justify-content: center;
+            background: linear-gradient(155deg, var(--bg-top) 0%, #FFF9FC 55%, var(--bg-bottom) 100%);
+            color: var(--text-main);
+            font-family: 'Tajawal', sans-serif;
+            padding: 36px 24px max(30px, env(safe-area-inset-bottom));
+            overflow-x: hidden;
         }
 
-        .container {
-            width: 88%;
-            max-width: 420px;
-            padding: 20px;
-            box-sizing: border-box;
-        }
-
-        /* صندوق المحتوى بالإطار الرصاصي المعتمد */
-        .content-box {
-            background-color: #ffffff;
-            border: 1.5px solid #545454;
-            border-radius: 18px;
-            padding: 20px;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        main.container {
+            width: 100%;
+            max-width: 440px;
             text-align: right;
-            max-height: 75vh;
-            overflow-y: auto;
         }
 
-        h2 {
-            color: #545454;
+        h1 {
+            font-family: 'Tajawal', sans-serif;
+            font-weight: 700;
+            font-size: clamp(1.75rem, 7vw, 2.1rem);
+            color: var(--text-main);
             text-align: center;
+            margin: 0;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: var(--text-muted);
             font-family: 'Playfair Display', serif;
-            margin-bottom: 5px;
+            font-style: italic;
+            font-size: 0.98rem;
+            margin: 4px 0 0;
         }
 
-        p, li {
-            color: #000000;
-            font-size: 15px;
-            line-height: 1.6;
+        .divider {
+            width: 56px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--pink-3), var(--pink-1), var(--pink-3));
+            border-radius: 99px;
+            margin: 12px auto 24px;
         }
 
-        /* تنسيق الروابط بالألوان الوردية المتدرجة */
+        p {
+            color: var(--text-main);
+            font-size: 0.96rem;
+            line-height: 1.85;
+            margin: 0 0 14px;
+        }
+
+        .greeting {
+            font-weight: 700;
+            color: var(--accent-text);
+            font-size: 1.03rem;
+        }
+
+        ul.source-list {
+            margin: 8px 0 18px;
+            padding-right: 20px;
+            padding-left: 0;
+        }
+
+        ul.source-list li {
+            font-size: 0.95rem;
+            line-height: 1.8;
+            margin-bottom: 8px;
+            color: var(--text-main);
+        }
+
+        .tag {
+            color: var(--accent-text);
+            font-weight: 700;
+        }
+
         a.resource-link {
-            color: #F168BC;
+            color: var(--accent-text);
             text-decoration: none;
-            font-weight: bold;
+            font-weight: 700;
+            border-bottom: 1px dotted var(--pink-1);
+            transition: color 0.15s ease;
         }
+
         a.resource-link:hover {
-            text-decoration: underline;
-            color: #EF8BC8;
+            color: var(--pink-1);
         }
 
-        /* زر العودة */
+        .note-box {
+            background-color: #FFF2F9;
+            border: 1px dashed var(--pink-1);
+            border-radius: 14px;
+            padding: 12px 16px;
+            margin: 18px 0 0;
+            font-size: 0.92rem;
+            line-height: 1.75;
+            color: var(--accent-text);
+        }
+
         .back-container {
-            text-align: center;
-            margin-top: 25px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 28px;
         }
 
-        .back-btn {
-            display: inline-block;
-            background-color: #F168BC;
-            color: #000000;
-            padding: 10px 20px;
-            border-radius: 20px;
+        .btn-nav {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+            padding: 11px 16px;
+            border-radius: 16px;
             text-decoration: none;
-            font-weight: bold;
-            border: 1.5px solid #545454;
-            box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+            font-size: 0.95rem;
+            font-weight: 700;
+            background-color: rgba(255, 255, 255, 0.85);
+            border: 1px solid var(--pink-3);
+            color: var(--accent-text);
+            box-shadow: 0 2px 8px rgba(241, 104, 188, 0.08);
+            transition: transform 0.16s ease, border-color 0.16s ease, background-color 0.16s ease;
+        }
+
+        .btn-nav:hover {
+            transform: translateY(-2px);
+            border-color: var(--pink-1);
+            background-color: #FFFFFF;
+        }
+
+        .btn-nav-primary {
+            background: linear-gradient(135deg, var(--pink-1), var(--pink-2));
+            color: #1F1F1F;
+            border: 1.5px solid var(--border-color);
+            box-shadow: 0 3px 0 rgba(84, 84, 84, 0.14);
         }
     </style>
 </head>
 <body>
 
-    <div class="container">
-        <div class="content-box">
-            
-            <h2>كيف أبدأ؟</h2>
-            <h3 style="text-align: center; color: #545454; font-style: italic; font-size: 14px;">My language journal</h3>
-            
-            <hr style="border: 0; border-top: 1px solid #FDBBE3; margin: 15px 0;">
+    <main class="container">
+        <h1>كيف أبدأ؟</h1>
+        <p class="subtitle" dir="ltr">My language journal</p>
+        <div class="divider" aria-hidden="true"></div>
 
-            <p>مرحبا! كوني أول مرة اتعلم اللغة ولا أعرف اي شي عنها تهت بين الفيديوهات والكتب وغيرها لذا قررت أن اتعلم من خلال:</p>
-            <ul>
-                <li>- اليوتيوب <strong style="color: #545454;">"للقواعد"</strong></li>
-                <li>- تطبيق Duolingo <strong style="color: #545454;">"للمُفردات"</strong></li>
-                <li>- تطبيق Busuu <strong style="color: #545454;">"لتعلم القواعد والمفردات سويًا"</strong></li>
-                <li>- قناة <a href="https://youtube.com/@lola_learns_spanish?si=TtG2tVIkUVlOFWf9" target="_blank" class="resource-link">"قناة مفيدة"</a> <strong style="color: #545454;">"لمُمارسة اللغة الإسبانية الـ Shadowing"</strong></li>
-            </ul>
+        <p class="greeting">مرحباً!</p>
+        <p>كوني أول مرة أتعلم اللغة ولا أعرف أي شيء عنها، تهت بين الفيديوهات والكتب وغيرها، لذا قررت أن أتعلم من خلال:</p>
 
-            <p>ثم أجمع كُل هذا في كتاب يخصني مُرتب كالموقع واجمل، كوني استطيع التحكم بكل تفاصيله بنفسي  <strong style="color: #545454;">"سأنشره لاحقًا في <a href="https://t.me/espanoljourney" target="_blank" class="resource-link">قناتي في التليغرام</a> "</strong>!</p>
+        <ul class="source-list">
+            <li>اليوتيوب <span class="tag">«للقواعد»</span></li>
+            <li>تطبيق <span dir="ltr">Duolingo</span> <span class="tag">«للمُفردات»</span></li>
+            <li>تطبيق <span dir="ltr">Busuu</span> <span class="tag">«لتعلم القواعد والمفردات سويًا»</span></li>
+            <li>قناة <a href="https://youtube.com/@lola_learns_spanish?si=TtG2tVIkUVlOFWf9" target="_blank" rel="noopener noreferrer" class="resource-link">«قناة مفيدة»</a> <span class="tag">«لمُمارسة اللغة الإسبانية الـ <span dir="ltr">Shadowing</span>»</span></li>
+        </ul>
 
-            <p>يمكنكم البدء من خلال القسم الأول الذي سيضم الأساسيات الدرس الأول والثاني وهكذا ....</p>
+        <p>ثم أجمع كُل هذا في كتاب يخصني مُرتب كالموقع وأجمل، كوني أستطيع التحكم بكل تفاصيله بنفسي — سأنشره لاحقًا في <a href="https://t.me/espanoljourney" target="_blank" rel="noopener noreferrer" class="resource-link">قناتي في التليغرام</a>!</p>
 
-            <p>تستطيع أن تقرأ على الموقع ثم تذهب لأي برنامج ذكاء أصطناعي Ai او قناة يوتيوب تقرأ الدرس ويوضحه لك لكنك استفدت بأنك عرفت الخطوة الأولى ومحتوى الدرس وكيف تبدأ</p>
+        <p>يمكنكم البدء من خلال القسم الأول الذي سيضم الأساسيات: الدرس الأول والثاني وهكذا...</p>
 
-            <p>ثم القسم الثاني وهكذا بالطريقة نفسها .</p>
+        <p>تستطيع أن تقرأ على الموقع ثم تذهب لأي برنامج ذكاء اصطناعي (<span dir="ltr">AI</span>) أو قناة يوتيوب ليوضّح لك الدرس أكثر، لكنك استفدت بأنك عرفت الخطوة الأولى ومحتوى الدرس وكيف تبدأ.</p>
 
-            <p style="background-color: #fff0f5; padding: 10px; border-radius: 10px; border-right: 3px solid #F168BC;">* مع كُل قسم سأحاول إرفاق أي مصدر أو معلومة تساعدكم في التعلم !</p>
+        <p>ثم القسم الثاني، وهكذا بالطريقة نفسها.</p>
 
-            <!-- زر العودة -->
-            <div class="back-container">
-                <a href="espanol.html" class="back-btn">العودة للقسم ↩️</a>
-            </div>
-
+        <div class="note-box">
+            مع كُل قسم سأحاول إرفاق أي مصدر أو معلومة تساعدكم في التعلم!
         </div>
-    </div>
+
+        <!-- أزرار العودة -->
+        <div class="back-container">
+            <a href="espanol.html" class="btn-nav btn-nav-primary">
+                <span aria-hidden="true">→</span>
+                <span>العودة لقسم الإسبانية</span>
+            </a>
+            <a href="index.html" class="btn-nav">
+                <span aria-hidden="true">→</span>
+                <span>الصفحة الرئيسية</span>
+            </a>
+        </div>
+    </main>
 
 </body>
 </html>
