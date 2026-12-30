@@ -7,12 +7,11 @@
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
       gtag('config', 'G-WBZH2BVR73');
     </script>
 
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
     <!-- تحسينات SEO لصفحة الأساسيات في اللغة الإسبانية -->
     <title>أساسيات اللغة الإسبانية - القسم الأول | My Language Journal</title>
@@ -20,92 +19,124 @@
     <meta name="keywords" content="أساسيات اللغة الإسبانية, تعلم أساسيات الإسبانية, الأرقام بالإسبانية, التواريخ والأيام بالإسبانية, Los Números Las Fechas y Los Días, دروس إسباني للمبتدئين, قواعد الإسبانية الأساسية, My Language Journal">
     <meta name="author" content="My Language Journal">
 
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&family=Amiri:ital@1&display=swap" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
     
     <style>
+        :root {
+            --bg-top: #FFF2F9;
+            --bg-bottom: #FFFFFF;
+            --pink-1: #F168BC;
+            --pink-2: #EF8BC8;
+            --pink-3: #FDBBE3;
+            --accent-text: #B83A85;
+            --text-main: #3D3D3D;
+            --text-muted: #6E6E6E;
+            --border-color: #545454;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
         body, html {
             margin: 0;
             padding: 0;
             width: 100%;
             min-height: 100vh;
+            min-height: 100svh;
+            min-height: 100dvh;
+        }
+
+        body {
             display: flex;
-            justify-content: center;
+            flex-direction: column;
             align-items: center;
-            background: linear-gradient(135deg, #fff0f5, #ffe4e9);
-            font-family: 'Playfair Display', serif;
+            background: linear-gradient(155deg, var(--bg-top) 0%, #FFF9FC 55%, var(--bg-bottom) 100%);
+            color: var(--text-main);
+            font-family: 'Tajawal', sans-serif;
+            padding: 34px 20px max(30px, env(safe-area-inset-bottom));
+            overflow-x: hidden;
         }
 
-        .main-wrapper {
-            width: 90%;
-            max-width: 360px;
-            padding: 20px 0;
-            display: flex;
-            justify-content: center;
-        }
-
-        /* الكارت الأبيض المحيط بالأزرار مثل الصورة */
-        .card-container {
+        main.container {
             width: 100%;
-            background-color: #ffffff;
-            border: 1.5px solid #545454;
-            border-radius: 24px;
-            padding: 25px 18px;
-            box-sizing: border-box;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+            max-width: 420px;
             text-align: center;
-            max-height: 88vh;
-            overflow-y: auto;
-            scrollbar-width: none;
         }
 
-        .card-container::-webkit-scrollbar {
-            display: none;
+        .kicker {
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: var(--accent-text);
+            margin: 0 0 4px;
         }
 
-        /* عنوان الصفحة */
         h1 {
-            font-family: 'Playfair Display', cursive, serif;
+            font-family: 'Tajawal', sans-serif;
+            font-weight: 700;
+            font-size: clamp(1.75rem, 7vw, 2.1rem);
+            color: var(--text-main);
+            margin: 0;
+        }
+
+        .subtitle {
+            font-family: 'Playfair Display', serif;
             font-style: italic;
-            font-size: 2.2rem;
-            color: #545454;
-            margin-top: 5px;
-            margin-bottom: 25px;
-            font-weight: 600;
-            line-height: 1.3;
+            font-size: 1rem;
+            color: var(--text-muted);
+            margin: 4px 0 0;
         }
 
-        /* زر العودة التفاعلي */
-        .back-btn {
-            margin-top: 20px;
-            margin-bottom: 5px;
-            display: inline-block;
-            padding: 10px 24px;
-            background-color: #f77bbe;
-            border: 1.5px solid #545454;
-            border-radius: 20px;
-            color: #000000;
-            text-decoration: none;
-            font-size: 0.95rem;
-            font-weight: bold;
-            font-family: 'Playfair Display', serif;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+        .divider {
+            width: 56px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--pink-3), var(--pink-1), var(--pink-3));
+            border-radius: 99px;
+            margin: 12px auto 22px;
         }
 
-        /* التنسيق العام للأزرار */
-        .btn {
-            display: block;
+        .lesson-list {
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
             width: 100%;
-            padding: 13px 10px;
-            margin: 11px 0;
-            color: #000000;
+        }
+
+        a.lesson-btn {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            width: 100%;
+            padding: 12px 15px;
+            color: #1F1F1F;
             text-decoration: none;
-            border-radius: 16px;
-            font-weight: bold;
-            border: 1.5px solid #545454;
-            box-sizing: border-box;
-            font-family: 'Playfair Display', serif;
-            font-size: 0.98rem;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.04);
+            border-radius: 15px;
+            border: 1.5px solid var(--border-color);
+            font-size: 0.95rem;
+            font-weight: 700;
+            text-align: right;
+            box-shadow: 0 2px 0 rgba(84, 84, 84, 0.12);
+            transition: transform 0.16s ease, box-shadow 0.16s ease;
+        }
+
+        a.lesson-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 12px rgba(241, 104, 188, 0.2);
+        }
+
+        a.lesson-btn:active {
+            transform: translateY(1px);
+            box-shadow: 0 1px 0 rgba(84, 84, 84, 0.12);
+        }
+
+        .arrow {
+            font-size: 0.95rem;
+            color: rgba(31, 31, 31, 0.65);
+            flex-shrink: 0;
         }
 
         /* تدرج الألوان المتسلسل من الأغمق إلى الأفتح تدريجياً */
@@ -123,33 +154,126 @@
         .btn-12 { background-color: #FEE2FE; }
         .btn-13 { background-color: #FFEDFE; }
         .btn-14 { background-color: #FFF5FF; }
+
+        .back-container {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 26px;
+        }
+
+        .btn-nav {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+            padding: 11px 16px;
+            border-radius: 16px;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 700;
+            background-color: rgba(255, 255, 255, 0.85);
+            border: 1px solid var(--pink-3);
+            color: var(--accent-text);
+            box-shadow: 0 2px 8px rgba(241, 104, 188, 0.08);
+            transition: transform 0.16s ease, border-color 0.16s ease, background-color 0.16s ease;
+        }
+
+        .btn-nav:hover {
+            transform: translateY(-2px);
+            border-color: var(--pink-1);
+            background-color: #FFFFFF;
+        }
+
+        .btn-nav-primary {
+            background: linear-gradient(135deg, var(--pink-1), var(--pink-2));
+            color: #1F1F1F;
+            border: 1.5px solid var(--border-color);
+            box-shadow: 0 3px 0 rgba(84, 84, 84, 0.14);
+        }
     </style>
 </head>
 <body>
 
-    <div class="main-wrapper">
-        <div class="card-container">
-            <h1>القسم الأول:<br>الأساسيات</h1>
+    <main class="container">
+        <p class="kicker">القسم الأول</p>
+        <h1>الأساسيات</h1>
+        <p class="subtitle" dir="ltr">Fundamentos</p>
+        <div class="divider" aria-hidden="true"></div>
 
-            <!-- قائمة الدروس بالتدرج من الأغمق للأفتح -->
-            <a href="lesson1.html" class="btn btn-1">الدرس الأول: الأبجدية والنطق الصحيح</a>
-            <a href="lesson2.html" class="btn btn-2">الدرس الثاني: الضمائر الشخصية</a>
-            <a href="lesson3.html" class="btn btn-3">الدرس الثالث: أدوات التعريف والتنكير</a>
-            <a href="lesson4.html" class="btn btn-4">الدرس الرابع: أفعال الكينونة</a>
-            <a href="lesson5.html" class="btn btn-5">الدرس الخامس: الأفعال المنتظمة</a>
-            <a href="lesson6.html" class="btn btn-6">الدرس السادس: أفعال التغيير الحركي</a>
-            <a href="lesson7.html" class="btn btn-7">الدرس السابع: أفعال الضمير الأول فقط</a>
-            <a href="lesson8.html" class="btn btn-8">الدرس الثامن: الأفعال الشاذة بالكامل</a>
-            <a href="lesson9.html" class="btn btn-9">الدرس التاسع: صفات الملكية</a>
-            <a href="lesson10.html" class="btn btn-10">الدرس العاشر: التعبير عن الأذواق والرغبات</a>
-            <a href="lesson11.html" class="btn btn-11">الدرس الحادي عشر: أدوات الإشارة</a>
-            <a href="lesson12.html" class="btn btn-12">الدرس الثاني عشر: حروف الجر الأساسية</a>
-            <a href="lesson13.html" class="btn btn-13">الدرس الثالث عشر: أدوات الاستفهام</a>
-            <a href="lesson14.html" class="btn btn-14">الدرس الرابع عشر: الأرقام، التواريخ، والأيام</a>
+        <!-- قائمة الدروس بالتدرج من الأغمق للأفتح -->
+        <nav class="lesson-list" aria-label="دروس أساسيات اللغة الإسبانية">
+            <a href="lesson1.html" class="lesson-btn btn-1">
+                <span>الدرس الأول: الأبجدية والنطق الصحيح</span>
+                <span class="arrow" aria-hidden="true">←</span>
+            </a>
+            <a href="lesson2.html" class="lesson-btn btn-2">
+                <span>الدرس الثاني: الضمائر الشخصية</span>
+                <span class="arrow" aria-hidden="true">←</span>
+            </a>
+            <a href="lesson3.html" class="lesson-btn btn-3">
+                <span>الدرس الثالث: أدوات التعريف والتنكير</span>
+                <span class="arrow" aria-hidden="true">←</span>
+            </a>
+            <a href="lesson4.html" class="lesson-btn btn-4">
+                <span>الدرس الرابع: أفعال الكينونة</span>
+                <span class="arrow" aria-hidden="true">←</span>
+            </a>
+            <a href="lesson5.html" class="lesson-btn btn-5">
+                <span>الدرس الخامس: الأفعال المنتظمة</span>
+                <span class="arrow" aria-hidden="true">←</span>
+            </a>
+            <a href="lesson6.html" class="lesson-btn btn-6">
+                <span>الدرس السادس: أفعال التغيير الحركي</span>
+                <span class="arrow" aria-hidden="true">←</span>
+            </a>
+            <a href="lesson7.html" class="lesson-btn btn-7">
+                <span>الدرس السابع: أفعال الضمير الأول فقط</span>
+                <span class="arrow" aria-hidden="true">←</span>
+            </a>
+            <a href="lesson8.html" class="lesson-btn btn-8">
+                <span>الدرس الثامن: الأفعال الشاذة بالكامل</span>
+                <span class="arrow" aria-hidden="true">←</span>
+            </a>
+            <a href="lesson9.html" class="lesson-btn btn-9">
+                <span>الدرس التاسع: صفات الملكية</span>
+                <span class="arrow" aria-hidden="true">←</span>
+            </a>
+            <a href="lesson10.html" class="lesson-btn btn-10">
+                <span>الدرس العاشر: التعبير عن الأذواق والرغبات</span>
+                <span class="arrow" aria-hidden="true">←</span>
+            </a>
+            <a href="lesson11.html" class="lesson-btn btn-11">
+                <span>الدرس الحادي عشر: أدوات الإشارة</span>
+                <span class="arrow" aria-hidden="true">←</span>
+            </a>
+            <a href="lesson12.html" class="lesson-btn btn-12">
+                <span>الدرس الثاني عشر: حروف الجر الأساسية</span>
+                <span class="arrow" aria-hidden="true">←</span>
+            </a>
+            <a href="lesson13.html" class="lesson-btn btn-13">
+                <span>الدرس الثالث عشر: أدوات الاستفهام</span>
+                <span class="arrow" aria-hidden="true">←</span>
+            </a>
+            <a href="lesson14.html" class="lesson-btn btn-14">
+                <span>الدرس الرابع عشر: الأرقام، التواريخ، والأيام</span>
+                <span class="arrow" aria-hidden="true">←</span>
+            </a>
+        </nav>
 
-            <a href="espanol.html" class="back-btn">🔄 العودة</a>
+        <!-- أزرار العودة -->
+        <div class="back-container">
+            <a href="espanol.html" class="btn-nav btn-nav-primary">
+                <span aria-hidden="true">→</span>
+                <span>العودة لقسم الإسبانية</span>
+            </a>
+            <a href="index.html" class="btn-nav">
+                <span aria-hidden="true">→</span>
+                <span>الصفحة الرئيسية</span>
+            </a>
         </div>
-    </div>
+    </main>
 
 </body>
 </html>
