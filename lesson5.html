@@ -12,461 +12,735 @@
     </script>
 
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
     <!-- تحسينات SEO لصفحة الدرس الخامس -->
     <title>الدرس الخامس: الأفعال المنتظمة (Los Verbos Regulares) | My Language Journal</title>
     <meta name="description" content="شرح كامل لتصريف الأفعال المنتظمة في اللغة الإسبانية لجميع المجموعات (AR, ER, IR) في زمن المضارع البسيط، مع أمثلة عملية وقواعد الجذر والنهايات.">
     <meta name="keywords" content="الأفعال المنتظمة بالإسبانية, Los Verbos Regulares, تصريف الأفعال الإسبانية, قواعد الإسبانية, تعلم الإسبانية للمبتدئين, My Language Journal">
     <meta name="author" content="My Language Journal">
+    <link rel="canonical" href="https://languagejourney.github.io/lesson5.html">
 
     <!-- استدعاء الخطوط الموحدة -->
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
-    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400;1,600&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+
     <style>
-        body, html {
+        :root {
+            --bg-top: #FFF5FA;
+            --bg-bottom: #FFFFFF;
+            --surface: #FFFFFF;
+            --surface-soft: #FDF8FB;
+            --highlight-bg: #FBEBF4;
+            --border-soft: #F0DAE6;
+            --pink-1: #F168BC;
+            --pink-2: #EF8BC8;
+            --pink-3: #FDBBE3;
+            --pink-4: #F4CFE5;
+            --accent-text: #A83E7D;
+            --text-main: #2E2A2D;
+            --text-muted: #6C6268;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html, body {
             margin: 0;
             padding: 0;
             width: 100%;
             min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            /* خلفية بتدرجات الوردي الأفتح والمتناغمة */
-            background: linear-gradient(135deg, #FFF6FB, #FFFFFF);
+            min-height: 100svh;
+            min-height: 100dvh;
+            background: linear-gradient(180deg, var(--bg-top) 0%, #FFFBFD 48%, var(--bg-bottom) 100%);
             font-family: 'Tajawal', sans-serif;
-            color: #333333;
+            color: var(--text-main);
+            -webkit-font-smoothing: antialiased;
         }
 
-        .main-wrapper {
-            width: 90%;
-            max-width: 420px;
-            padding: 20px 0;
+        body {
             display: flex;
             justify-content: center;
+            padding: 28px 16px calc(40px + env(safe-area-inset-bottom));
         }
 
-        /* الإطار الخارجي الموحد للموقع */
-        .card-container {
+        .page {
             width: 100%;
-            background-color: #ffffff;
-            border: 1.5px solid #545454;
-            border-radius: 24px;
-            padding: 25px 18px;
-            box-sizing: border-box;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+            max-width: 560px;
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        /* ترويسة الدرس */
+        .lesson-header {
             text-align: center;
-            max-height: 88vh;
-            overflow-y: auto;
-            scrollbar-width: none;
+            padding: 10px 8px 6px;
         }
 
-        .card-container::-webkit-scrollbar {
-            display: none;
-        }
-
-        /* عنوان الدرس الرئيسي */
-        h1 {
+        .chapter-pill {
+            display: inline-block;
+            background-color: var(--highlight-bg);
+            color: var(--accent-text);
+            border: 1px solid var(--pink-3);
+            border-radius: 999px;
+            padding: 5px 16px;
             font-family: 'Playfair Display', serif;
-            font-size: 1.8rem;
-            color: #545454;
-            margin-top: 5px;
-            margin-bottom: 5px;
-            font-weight: 700;
-            line-height: 1.3;
+            font-style: italic;
+            font-weight: 600;
+            font-size: 0.92rem;
+            margin-bottom: 12px;
+            direction: ltr;
+            unicode-bidi: isolate;
         }
 
-        .subtitle {
-            font-family: 'Tajawal', sans-serif;
-            font-size: 1.1rem;
-            color: #F168BC;
-            margin-top: 0;
-            margin-bottom: 20px;
+        h1 {
+            margin: 0;
+            font-size: 1.9rem;
+            font-weight: 700;
+            line-height: 1.35;
+            color: var(--text-main);
+        }
+
+        .header-subtitle {
+            margin: 6px 0 0;
+            font-size: 1rem;
+            color: var(--accent-text);
             font-weight: 500;
         }
 
-        /* مقدمة الدرس والملاحظات */
+        /* بطاقة المقدمة والملاحظات */
         .info-card {
-            background-color: #FFF5FB;
-            border: 1.5px solid #FDBBE3;
+            background-color: var(--surface);
+            border: 1px solid var(--border-soft);
+            border-right: 4px solid var(--pink-1);
             border-radius: 16px;
-            padding: 14px 16px;
-            margin-bottom: 20px;
-            text-align: right;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+            padding: 16px 18px;
+            box-shadow: 0 4px 16px rgba(241, 104, 188, 0.06);
         }
 
         .info-card p {
             margin: 0;
-            color: #444444;
-            font-size: 0.95rem;
+            font-size: 0.96rem;
+            line-height: 1.8;
+            color: var(--text-main);
+        }
+
+        .gold-note {
+            background-color: var(--surface-soft);
+            border: 1px dashed var(--pink-2);
+            border-radius: 16px;
+            padding: 15px 18px;
+            font-size: 0.94rem;
+            line-height: 1.8;
+            color: var(--text-main);
+        }
+
+        .gold-note strong {
+            color: var(--accent-text);
+        }
+
+        .clean-list {
+            margin: 10px 0 0;
+            padding-right: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            font-size: 0.94rem;
             line-height: 1.7;
+            color: var(--text-main);
         }
 
-        /* شارات العناوين بالمستطيل الوردي */
-        .section-badge {
-            display: inline-block;
-            background-color: #F168BC;
-            color: #ffffff;
-            padding: 8px 22px;
-            border-radius: 12px;
-            font-size: 1.02rem;
-            font-weight: bold;
-            border: 1.5px solid #545454;
-            margin-top: 15px;
-            margin-bottom: 15px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        .es-inline {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            color: var(--accent-text);
+            direction: ltr;
+            unicode-bidi: isolate;
         }
 
-        /* بطاقات القواعد */
-        .rule-item {
-            background-color: #FFF5FB;
-            border-right: 4px solid #EF8BC8;
-            border-top: 1px solid #FFEBF7;
-            border-left: 1px solid #FFEBF7;
-            border-bottom: 1px solid #FFEBF7;
+        /* أقسام القواعد */
+        .rule-section {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-top: 6px;
+        }
+
+        .rule-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background-color: var(--highlight-bg);
+            border: 1px solid var(--pink-3);
+            border-radius: 16px;
+            padding: 12px 16px;
+        }
+
+        .rule-num {
+            flex-shrink: 0;
+            width: 32px;
+            height: 32px;
             border-radius: 10px;
-            padding: 12px 14px;
-            margin-bottom: 14px;
-            text-align: right;
-            font-size: 0.92rem;
-            line-height: 1.7;
-            color: #444444;
+            background-color: var(--pink-1);
+            color: #FFFFFF;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 0.95rem;
+        }
+
+        .rule-num.tag {
+            width: auto;
+            min-width: 44px;
+            padding: 0 10px;
+            font-family: 'Playfair Display', serif;
+            direction: ltr;
+            unicode-bidi: isolate;
+        }
+
+        .rule-title-wrap {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
         }
 
         .rule-title {
-            color: #F168BC;
-            font-weight: bold;
-            font-size: 1rem;
-            margin-bottom: 6px;
+            margin: 0;
+            font-size: 1.12rem;
+            font-weight: 700;
+            color: var(--text-main);
         }
 
-        /* تنسيق ربط الضمير مع الإضافة */
+        .rule-desc {
+            margin: 0;
+            font-size: 0.89rem;
+            color: var(--text-muted);
+        }
+
+        /* بطاقة المحتوى داخل القسم */
+        .content-card {
+            background-color: var(--surface);
+            border: 1px solid var(--border-soft);
+            border-radius: 18px;
+            padding: 16px;
+            box-shadow: 0 4px 16px rgba(241, 104, 188, 0.05);
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .content-lead {
+            margin: 0;
+            font-size: 0.94rem;
+            line-height: 1.7;
+            color: var(--text-main);
+        }
+
+        .sub-title {
+            margin: 6px 0 0;
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: var(--accent-text);
+        }
+
+        /* صفوف الضمائر والنهايات */
+        .endings-list {
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+        }
+
         .pronoun-row {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            background-color: #ffffff;
-            border: 1px solid #FDBBE3;
-            border-radius: 8px;
-            padding: 6px 12px;
-            margin-bottom: 6px;
-            font-size: 0.9rem;
+            gap: 10px;
+            background-color: var(--surface-soft);
+            border: 1px solid var(--border-soft);
+            border-radius: 12px;
+            padding: 9px 14px;
+            font-size: 0.92rem;
         }
 
         .pronoun-text {
-            color: #333;
-            font-weight: bold;
+            color: var(--text-main);
+            font-weight: 500;
+            direction: rtl;
+        }
+
+        .pronoun-text .es-inline {
+            color: var(--text-main);
+            font-weight: 600;
+            margin-left: 4px;
         }
 
         .ending-tag {
-            background-color: #F4CFE5;
-            color: #545454;
-            padding: 2px 10px;
-            border-radius: 6px;
-            font-weight: bold;
+            flex-shrink: 0;
+            background-color: var(--highlight-bg);
+            color: var(--accent-text);
+            border: 1px solid var(--pink-3);
+            padding: 3px 12px;
+            border-radius: 999px;
+            font-weight: 600;
             direction: ltr;
+            unicode-bidi: isolate;
             font-family: 'Playfair Display', serif;
+            font-size: 0.96rem;
         }
 
-        .es-example {
+        /* أمثلة التطبيق العملي */
+        .examples-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 8px;
+        }
+
+        .example-pill {
+            background-color: var(--surface-soft);
+            border: 1px solid var(--border-soft);
+            border-radius: 12px;
+            padding: 9px 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+            text-align: center;
+        }
+
+        .example-es {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            color: var(--accent-text);
+            font-size: 1rem;
             direction: ltr;
-            text-align: left;
-            font-family: 'Playfair Display', serif;
-            color: #F168BC;
-            font-weight: bold;
-            background-color: #FFF0F9;
-            border: 1px solid #FDBBE3;
-            padding: 6px 12px;
-            border-radius: 8px;
-            display: block;
-            margin: 6px 0;
-            font-size: 0.95rem;
+            unicode-bidi: isolate;
         }
 
-        /* قائمة التنسيق */
-        .list-style {
-            padding-right: 18px;
-            margin: 5px 0;
+        .example-ar {
+            font-size: 0.85rem;
+            color: var(--text-muted);
         }
 
-        .list-style li {
-            margin-bottom: 8px;
-            color: #333;
-            font-size: 0.92rem;
+        /* شرائح الأفعال للتدريب */
+        .practice-verbs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .verb-chip {
+            background-color: var(--highlight-bg);
+            border: 1px solid var(--pink-3);
+            border-radius: 999px;
+            padding: 6px 14px;
+            font-size: 0.9rem;
+            color: var(--text-main);
+        }
+
+        .verb-chip .es-inline {
+            margin-left: 4px;
+        }
+
+        .tiny-tip {
+            font-size: 0.86rem;
+            color: var(--text-muted);
+            background-color: var(--surface-soft);
+            border-right: 3px solid var(--pink-2);
+            border-radius: 10px;
+            padding: 8px 12px;
+            line-height: 1.65;
         }
 
         /* صندوق رابط PDF والتليجرام */
         .pdf-box {
             text-align: center;
-            margin: 20px 0 10px 0;
-            padding: 14px;
-            border: 1.5px dashed #FDBBE3;
-            border-radius: 16px;
-            background-color: #FFF0F9;
-            transition: 0.2s;
+            padding: 16px;
+            border: 1px dashed var(--pink-3);
+            border-radius: 18px;
+            background-color: var(--surface);
         }
 
-        .pdf-box:hover {
-            background-color: #FFEBF7;
-            border-color: #F168BC;
+        .pdf-box p {
+            margin: 0 0 8px;
+            font-size: 0.94rem;
+            color: var(--text-muted);
         }
 
-        .pdf-box a {
-            color: #F168BC;
-            font-weight: bold;
+        .telegram-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 18px;
+            background-color: var(--highlight-bg);
+            border: 1px solid var(--pink-3);
+            border-radius: 999px;
+            color: var(--accent-text);
+            font-weight: 700;
             text-decoration: none;
-            display: inline-block;
-            margin-top: 4px;
             font-size: 0.95rem;
+            direction: ltr;
+            unicode-bidi: isolate;
+            transition: background-color 0.2s ease, transform 0.2s ease;
         }
 
-        /* أزرار العودة والتنقل */
-        .btn-container {
-            text-align: center;
-            margin-top: 15px;
+        .telegram-link:hover {
+            background-color: var(--pink-4);
+            transform: translateY(-1px);
+        }
+
+        /* أزرار التنقل */
+        .nav-buttons {
             display: flex;
             flex-direction: column;
+            gap: 10px;
+            margin-top: 4px;
+        }
+
+        .nav-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
             gap: 8px;
-        }
-
-        .back-btn {
-            display: inline-block;
-            padding: 9px 20px;
-            background-color: #F168BC;
-            border: 1.5px solid #545454;
-            border-radius: 20px;
-            color: #ffffff;
+            padding: 13px 20px;
+            border-radius: 999px;
             text-decoration: none;
-            font-size: 0.95rem;
-            font-weight: bold;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.06);
-            transition: 0.2s;
+            font-weight: 700;
+            font-size: 0.98rem;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
         }
 
-        .back-btn:hover {
-            opacity: 0.9;
+        .nav-btn:hover {
+            transform: translateY(-1px);
         }
 
-        .back-btn-secondary {
-            background-color: #FDBBE3;
-            color: #545454;
+        .nav-btn-primary {
+            background-color: var(--pink-1);
+            color: #FFFFFF;
+            box-shadow: 0 6px 18px rgba(241, 104, 188, 0.25);
+        }
+
+        .nav-btn-secondary {
+            background-color: var(--surface);
+            color: var(--accent-text);
+            border: 1px solid var(--pink-3);
+        }
+
+        @media (max-width: 420px) {
+            body {
+                padding: 20px 12px calc(32px + env(safe-area-inset-bottom));
+            }
+            h1 {
+                font-size: 1.65rem;
+            }
+            .examples-grid {
+                grid-template-columns: 1fr;
+            }
         }
     </style>
 </head>
 <body>
 
-    <div class="main-wrapper">
-        <div class="card-container">
-            
-            <h1>الدرس الخامس</h1>
-            <div class="subtitle">الأفعال المنتظمة - Los Verbos Regulares</div>
-            
-            <!-- المقدمة -->
-            <div class="info-card">
-                <p>في الإسبانية، أي فعل عادي في اللغة (مثل: يتكلم، يأكل، يعيش) يجب أن ينتهي بواحدة من ثلاث نهايات، ولهذا تُقسم الأفعال إلى 3 مجموعات:</p>
-                <ul class="list-style" style="margin-top: 10px;">
-                    <li><strong>1. المجموعة الأولى:</strong> الأفعال التي تنتهي بـ <strong>AR</strong> (مثل: Hablar - يتكلم).</li>
-                    <li><strong>2. المجموعة الثانية:</strong> الأفعال التي تنتهي بـ <strong>ER</strong> (مثل: Comer - يأكل).</li>
-                    <li><strong>3. المجموعة الثالثة:</strong> الأفعال التي تنتهي بـ <strong>IR</strong> (مثل: Vivir - يعيش).</li>
-                </ul>
+    <main class="page">
+
+        <header class="lesson-header">
+            <div class="chapter-pill">Capítulo 5: Los Verbos Regulares</div>
+            <h1>الدرس الخامس: الأفعال المنتظمة</h1>
+            <p class="header-subtitle">تصريف المجموعات الثلاث في زمن الحاضر</p>
+        </header>
+
+        <!-- المقدمة -->
+        <section class="info-card">
+            <p>في الإسبانية، أي فعل عادي في اللغة (مثل: يتكلم، يأكل، يعيش) يجب أن ينتهي بواحدة من ثلاث نهايات، ولهذا تُقسم الأفعال إلى 3 مجموعات:</p>
+            <ul class="clean-list">
+                <li><strong>المجموعة الأولى:</strong> الأفعال التي تنتهي بـ <span class="es-inline">-AR</span> (مثل: <span class="es-inline">Hablar</span> - يتكلم).</li>
+                <li><strong>المجموعة الثانية:</strong> الأفعال التي تنتهي بـ <span class="es-inline">-ER</span> (مثل: <span class="es-inline">Comer</span> - يأكل).</li>
+                <li><strong>المجموعة الثالثة:</strong> الأفعال التي تنتهي بـ <span class="es-inline">-IR</span> (مثل: <span class="es-inline">Vivir</span> - يعيش).</li>
+            </ul>
+        </section>
+
+        <!-- مفاهيم أساسية -->
+        <section class="rule-section">
+            <div class="rule-header">
+                <div class="rule-num">★</div>
+                <div class="rule-title-wrap">
+                    <h2 class="rule-title">مفاهيم أساسية قبل التصريف</h2>
+                    <p class="rule-desc">كيف نفهم تركيب الفعل وخطوات تصريفه</p>
+                </div>
             </div>
 
-            <!-- مفاهيم أساسية -->
-            <div class="section-badge">مفاهيم أساسية قبل التصريف</div>
+            <div class="content-card">
+                <p class="content-lead">حتى نبدأ بتصريف أي فعل، يجب أن نفهم أن الفعل يتكون من جزأين:</p>
+                <ol class="clean-list" style="margin-top:0;">
+                    <li><strong>الجذر (<span class="es-inline">Raíz</span>):</strong> وهو الجزء الذي لا يتغير في الأفعال المنتظمة.</li>
+                    <li><strong>النهاية (<span class="es-inline">Terminación</span>):</strong> وهي النهايات الثلاث (<span class="es-inline">AR, ER, IR</span>) التي نحذفها لنضع مكانها نهايات الزمن.</li>
+                </ol>
 
-            <div class="info-card">
-                <p>حتى نبدأ بتصريف أي فعل، يجب أن نفهم أن الفعل يتكون من جزئين:</p>
-                <ol class="list-style" style="margin-top: 10px;">
-                    <li><strong>1. الجذر (Raíz):</strong> وهو الجزء الذي لا يتغير في الأفعال المنتظمة.</li>
-                    <li><strong>2. النهاية (Terminación):</strong> وهي النهايات الثلاث (AR, ER, IR) التي نحذفها لنضع مكانها نهايات الزمن.</li>
+                <h3 class="sub-title">خطوات تصريف الفعل المنتظم (<span class="es-inline">Pasos para conjugar</span>):</h3>
+                <p class="content-lead">لتحويل الفعل من "المصدر" (مثل: يتكلم) إلى "فعل مصرف" (مثل: أنا أتكلم)، نتبع الخطوات التالية:</p>
+                <ol class="clean-list" style="margin-top:0;">
+                    <li>نحذف النهاية الأصلية للفعل (<span class="es-inline">AR</span> أو <span class="es-inline">ER</span> أو <span class="es-inline">IR</span>).</li>
+                    <li>نأخذ ما تبقى من الفعل (الجذر).</li>
+                    <li>نضيف النهايات الخاصة بكل مجموعة حسب الضمير الشخصي.</li>
                 </ol>
             </div>
 
-            <!-- خطوات تصريف الفعل المنتظم -->
-            <div class="rule-item">
-                <div class="rule-title">خطوات تصريف الفعل المنتظم (Pasos para conjugar):</div>
-                <p style="margin: 4px 0;">لتحويل الفعل من "المصدر" (مثل: يتكلم) إلى "فعل مصرف" (مثل: أنا أتكلم)، نتبع القاعدة التالية:</p>
-                <ol class="list-style">
-                    <li>1. نحذف النهاية الأصلية للفعل (AR أو ER أو IR).</li>
-                    <li>2. نأخذ ما تبقى من الفعل (الجذر).</li>
-                    <li>3. نضيف النهايات الخاصة بكل مجموعة حسب الضمير الشخصي.</li>
-                </ol>
+            <div class="gold-note">
+                <strong>ملاحظة ذهبية (حذف الضمير):</strong><br>
+                يمكننا الاستغناء عن كتابة الضمير الشخصي لأن نهاية الفعل تدل عليه تماماً! مثال: بدلاً من قول <span class="es-inline">Yo hablo</span>، يمكننا قول <span class="es-inline">Hablo</span> فقط، وسيفهم الجميع أنني المتحدث.
+            </div>
+        </section>
+
+        <!-- المجموعة الأولى AR -->
+        <section class="rule-section">
+            <div class="rule-header">
+                <div class="rule-num tag">-AR</div>
+                <div class="rule-title-wrap">
+                    <h2 class="rule-title">المجموعة الأولى: المنتهية بـ <span class="es-inline">AR</span></h2>
+                    <p class="rule-desc">نحذف <span class="es-inline">AR</span> ونضيف نهايات الحاضر</p>
+                </div>
             </div>
 
-            <!-- ملاحظة ذهبية -->
-            <div class="info-card" style="border-color: #FDBBE3; background-color: #FFF5FB;">
-                <p>💡 <strong>ملاحظة ذهبية (حذف الضمير):</strong><br>
-                يمكننا الاستغناء عن كتابة الضمير الشخصي لأن نهاية الفعل تدل عليه تمامًا! مثال: بدلاً من قول <strong>Yo hablo</strong>، يمكننا قول <strong>Hablo</strong> فقط، وسيفهم الجميع أنني المتحدث.</p>
+            <div class="content-card">
+                <div class="endings-list">
+                    <div class="pronoun-row">
+                        <span class="pronoun-text"><span class="es-inline">Yo</span> (أنا)</span>
+                        <span class="ending-tag">-o</span>
+                    </div>
+                    <div class="pronoun-row">
+                        <span class="pronoun-text"><span class="es-inline">Tú</span> (أنتَ / أنتِ)</span>
+                        <span class="ending-tag">-as</span>
+                    </div>
+                    <div class="pronoun-row">
+                        <span class="pronoun-text"><span class="es-inline">Él / Ella / Usted</span> (هو / هي / حضرتك)</span>
+                        <span class="ending-tag">-a</span>
+                    </div>
+                    <div class="pronoun-row">
+                        <span class="pronoun-text"><span class="es-inline">Nosotros / Nosotras</span> (نحن)</span>
+                        <span class="ending-tag">-amos</span>
+                    </div>
+                    <div class="pronoun-row">
+                        <span class="pronoun-text"><span class="es-inline">Vosotros / Vosotras</span> (أنتم / أنتنّ)</span>
+                        <span class="ending-tag">-áis</span>
+                    </div>
+                    <div class="pronoun-row">
+                        <span class="pronoun-text"><span class="es-inline">Ellos / Ellas / Ustedes</span> (هم / هنّ / حضراتكم)</span>
+                        <span class="ending-tag">-an</span>
+                    </div>
+                </div>
+
+                <h3 class="sub-title">تطبيق عملي: <span class="es-inline">Hablar</span> (يتكلم)</h3>
+                <p class="content-lead">بعد حذف (<span class="es-inline">AR</span>)، يبقى لدينا الجذر <strong class="es-inline">Habl-</strong>:</p>
+
+                <div class="examples-grid">
+                    <div class="example-pill">
+                        <span class="example-es">Hablo</span>
+                        <span class="example-ar">أنا أتكلم</span>
+                    </div>
+                    <div class="example-pill">
+                        <span class="example-es">Hablas</span>
+                        <span class="example-ar">أنتَ/أنتِ تتكلم</span>
+                    </div>
+                    <div class="example-pill">
+                        <span class="example-es">Habla</span>
+                        <span class="example-ar">هو/هي يتكلم</span>
+                    </div>
+                    <div class="example-pill">
+                        <span class="example-es">Hablamos</span>
+                        <span class="example-ar">نحن نتكلم</span>
+                    </div>
+                    <div class="example-pill">
+                        <span class="example-es">Habláis</span>
+                        <span class="example-ar">أنتم تتكلمون</span>
+                    </div>
+                    <div class="example-pill">
+                        <span class="example-es">Hablan</span>
+                        <span class="example-ar">هم يتكلمون</span>
+                    </div>
+                </div>
+
+                <h3 class="sub-title">أفعال للتدريب:</h3>
+                <div class="practice-verbs">
+                    <span class="verb-chip"><span class="es-inline">Trabajar</span> يعمل</span>
+                    <span class="verb-chip"><span class="es-inline">Estudiar</span> يدرس</span>
+                    <span class="verb-chip"><span class="es-inline">Bailar</span> يرقص</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- المجموعة الثانية ER -->
+        <section class="rule-section">
+            <div class="rule-header">
+                <div class="rule-num tag">-ER</div>
+                <div class="rule-title-wrap">
+                    <h2 class="rule-title">المجموعة الثانية: المنتهية بـ <span class="es-inline">ER</span></h2>
+                    <p class="rule-desc">نحذف <span class="es-inline">ER</span> ونضيف نهايات الحاضر</p>
+                </div>
             </div>
 
-            <!-- المجموعة الأولى AR -->
-            <div class="section-badge">المجموعة الأولى: المنتهية بـ (AR)</div>
-
-            <div class="rule-item">
-                <p style="margin: 4px 0 10px 0;"><strong>القاعدة الذهبية لتصريف أفعال هذه المجموعة في زمن الحاضر (Presente):</strong><br>
-                نحذف النهاية (AR) من أصل الفعل، ثم نضيف النهايات التالية حسب الضمير:</p>
-                
-                <!-- جدول الضمائر مع النهايات للمجموعة الأولى -->
-                <div class="pronoun-row">
-                    <span class="pronoun-text">Yo (أنا)</span>
-                    <span class="ending-tag">-o</span>
-                </div>
-                <div class="pronoun-row">
-                    <span class="pronoun-text">Tú (أنتَ / أنتِ)</span>
-                    <span class="ending-tag">-as</span>
-                </div>
-                <div class="pronoun-row">
-                    <span class="pronoun-text">Él / Ella / Usted (هو / هي / حضرتك)</span>
-                    <span class="ending-tag">-a</span>
-                </div>
-                <div class="pronoun-row">
-                    <span class="pronoun-text">Nosotros / Nosotras (نحن)</span>
-                    <span class="ending-tag">-amos</span>
-                </div>
-                <div class="pronoun-row">
-                    <span class="pronoun-text">Vosotros / Vosotras (أنتم)</span>
-                    <span class="ending-tag">-áis</span>
-                </div>
-                <div class="pronoun-row">
-                    <span class="pronoun-text">Ellos / Ellas / Ustedes (هم / هنّ / حضراتكم)</span>
-                    <span class="ending-tag">-an</span>
+            <div class="content-card">
+                <div class="endings-list">
+                    <div class="pronoun-row">
+                        <span class="pronoun-text"><span class="es-inline">Yo</span> (أنا)</span>
+                        <span class="ending-tag">-o</span>
+                    </div>
+                    <div class="pronoun-row">
+                        <span class="pronoun-text"><span class="es-inline">Tú</span> (أنتَ / أنتِ)</span>
+                        <span class="ending-tag">-es</span>
+                    </div>
+                    <div class="pronoun-row">
+                        <span class="pronoun-text"><span class="es-inline">Él / Ella / Usted</span> (هو / هي / حضرتك)</span>
+                        <span class="ending-tag">-e</span>
+                    </div>
+                    <div class="pronoun-row">
+                        <span class="pronoun-text"><span class="es-inline">Nosotros / Nosotras</span> (نحن)</span>
+                        <span class="ending-tag">-emos</span>
+                    </div>
+                    <div class="pronoun-row">
+                        <span class="pronoun-text"><span class="es-inline">Vosotros / Vosotras</span> (أنتم / أنتنّ)</span>
+                        <span class="ending-tag">-éis</span>
+                    </div>
+                    <div class="pronoun-row">
+                        <span class="pronoun-text"><span class="es-inline">Ellos / Ellas / Ustedes</span> (هم / هنّ / حضراتكم)</span>
+                        <span class="ending-tag">-en</span>
+                    </div>
                 </div>
 
-                <div class="rule-title" style="margin-top: 15px;">تطبيق عملي على فعل: Hablar (يتكلم)</div>
-                <p style="margin: 4px 0;">بعد حذف (AR)، يبقى لدينا الجذر <strong>(Habl)</strong>:</p>
-                
-                <span class="es-example">• Hablo (أنا أتكلم)</span>
-                <span class="es-example">• Hablas (أنتَ تتكلم)</span>
-                <span class="es-example">• Habla (هو يتكلم)</span>
-                <span class="es-example">• Hablamos (نحن نتكلم)</span>
-                <span class="es-example">• Habláis (أنتم تتكلمون)</span>
-                <span class="es-example">• Hablan (هم يتكلمون)</span>
+                <h3 class="sub-title">تطبيق عملي: <span class="es-inline">Comer</span> (يأكل)</h3>
+                <p class="content-lead">بعد حذف (<span class="es-inline">ER</span>)، يبقى لدينا الجذر <strong class="es-inline">Com-</strong>:</p>
 
-                <div class="rule-title" style="margin-top: 15px;">أفعال للتدريب :</div>
-                <ul class="list-style">
-                    <li><strong>Trabajar:</strong> يعمل</li>
-                    <li><strong>Estudiar:</strong> يدرس</li>
-                    <li><strong>Bailar:</strong> يرقص</li>
-                </ul>
+                <div class="examples-grid">
+                    <div class="example-pill">
+                        <span class="example-es">Como</span>
+                        <span class="example-ar">أنا آكل</span>
+                    </div>
+                    <div class="example-pill">
+                        <span class="example-es">Comes</span>
+                        <span class="example-ar">أنتَ/أنتِ تأكل</span>
+                    </div>
+                    <div class="example-pill">
+                        <span class="example-es">Come</span>
+                        <span class="example-ar">هو/هي يأكل</span>
+                    </div>
+                    <div class="example-pill">
+                        <span class="example-es">Comemos</span>
+                        <span class="example-ar">نحن نأكل</span>
+                    </div>
+                    <div class="example-pill">
+                        <span class="example-es">Coméis</span>
+                        <span class="example-ar">أنتم تأكلون</span>
+                    </div>
+                    <div class="example-pill">
+                        <span class="example-es">Comen</span>
+                        <span class="example-ar">هم يأكلون</span>
+                    </div>
+                </div>
+
+                <h3 class="sub-title">أفعال للتدريب:</h3>
+                <div class="practice-verbs">
+                    <span class="verb-chip"><span class="es-inline">Beber</span> يشرب</span>
+                    <span class="verb-chip"><span class="es-inline">Leer</span> يقرأ</span>
+                    <span class="verb-chip"><span class="es-inline">Correr</span> يركض</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- المجموعة الثالثة IR -->
+        <section class="rule-section">
+            <div class="rule-header">
+                <div class="rule-num tag">-IR</div>
+                <div class="rule-title-wrap">
+                    <h2 class="rule-title">المجموعة الثالثة: المنتهية بـ <span class="es-inline">IR</span></h2>
+                    <p class="rule-desc">نحذف <span class="es-inline">IR</span> ونضيف نهايات الحاضر</p>
+                </div>
             </div>
 
-            <!-- المجموعة الثانية ER -->
-            <div class="section-badge">المجموعة الثانية: المنتهية بـ (ER)</div>
-
-            <div class="rule-item">
-                <p style="margin: 4px 0 10px 0;"><strong>القاعدة الذهبية لتصريف أفعال هذه المجموعة في زمن الحاضر (Presente):</strong><br>
-                نحذف النهاية (ER) من أصل الفعل، ثم نضيف النهايات التالية:</p>
-                
-                <!-- جدول الضمائر مع النهايات للمجموعة الثانية -->
-                <div class="pronoun-row">
-                    <span class="pronoun-text">Yo (أنا)</span>
-                    <span class="ending-tag">-o</span>
-                </div>
-                <div class="pronoun-row">
-                    <span class="pronoun-text">Tú (أنتَ / أنتِ)</span>
-                    <span class="ending-tag">-es</span>
-                </div>
-                <div class="pronoun-row">
-                    <span class="pronoun-text">Él / Ella / Usted (هو / هي / حضرتك)</span>
-                    <span class="ending-tag">-e</span>
-                </div>
-                <div class="pronoun-row">
-                    <span class="pronoun-text">Nosotros / Nosotras (نحن)</span>
-                    <span class="ending-tag">-emos</span>
-                </div>
-                <div class="pronoun-row">
-                    <span class="pronoun-text">Vosotros / Vosotras (أنتم)</span>
-                    <span class="ending-tag">-éis</span>
-                </div>
-                <div class="pronoun-row">
-                    <span class="pronoun-text">Ellos / Ellas / Ustedes (هم / هنّ / حضراتكم)</span>
-                    <span class="ending-tag">-en</span>
+            <div class="content-card">
+                <div class="tiny-tip">
+                    طريقة سريعة للحفظ: نهايات <span class="es-inline">IR</span> مطابقة تماماً لنهايات <span class="es-inline">ER</span>، ما عدا مع <span class="es-inline">Nosotros</span> (<span class="es-inline">-imos</span>) و<span class="es-inline">Vosotros</span> (<span class="es-inline">-ís</span>).
                 </div>
 
-                <div class="rule-title" style="margin-top: 15px;">تطبيق عملي على فعل: Comer (يأكل)</div>
-                <p style="margin: 4px 0;">بعد حذف (ER)، يبقى لدينا الجذر <strong>(Com)</strong>:</p>
-                
-                <span class="es-example">• Como (أنا آكل)</span>
-                <span class="es-example">• Comes (أنتَ تأكل)</span>
-                <span class="es-example">• Come (هو يأكل)</span>
-                <span class="es-example">• Comemos (نحن نأكل)</span>
-                <span class="es-example">• Coméis (أنتم تأكلون)</span>
-                <span class="es-example">• Comen (هم يأكلون)</span>
+                <div class="endings-list">
+                    <div class="pronoun-row">
+                        <span class="pronoun-text"><span class="es-inline">Yo</span> (أنا)</span>
+                        <span class="ending-tag">-o</span>
+                    </div>
+                    <div class="pronoun-row">
+                        <span class="pronoun-text"><span class="es-inline">Tú</span> (أنتَ / أنتِ)</span>
+                        <span class="ending-tag">-es</span>
+                    </div>
+                    <div class="pronoun-row">
+                        <span class="pronoun-text"><span class="es-inline">Él / Ella / Usted</span> (هو / هي / حضرتك)</span>
+                        <span class="ending-tag">-e</span>
+                    </div>
+                    <div class="pronoun-row">
+                        <span class="pronoun-text"><span class="es-inline">Nosotros / Nosotras</span> (نحن)</span>
+                        <span class="ending-tag">-imos</span>
+                    </div>
+                    <div class="pronoun-row">
+                        <span class="pronoun-text"><span class="es-inline">Vosotros / Vosotras</span> (أنتم / أنتنّ)</span>
+                        <span class="ending-tag">-ís</span>
+                    </div>
+                    <div class="pronoun-row">
+                        <span class="pronoun-text"><span class="es-inline">Ellos / Ellas / Ustedes</span> (هم / هنّ / حضراتكم)</span>
+                        <span class="ending-tag">-en</span>
+                    </div>
+                </div>
 
-                <div class="rule-title" style="margin-top: 15px;">أفعال للتدريب :</div>
-                <ul class="list-style">
-                    <li><strong>Beber:</strong> يشرب</li>
-                    <li><strong>Leer:</strong> يقرأ</li>
-                    <li><strong>Correr:</strong> يركض</li>
-                </ul>
+                <h3 class="sub-title">تطبيق عملي: <span class="es-inline">Vivir</span> (يعيش)</h3>
+                <p class="content-lead">بعد حذف (<span class="es-inline">IR</span>)، يبقى لدينا الجذر <strong class="es-inline">Viv-</strong>:</p>
+
+                <div class="examples-grid">
+                    <div class="example-pill">
+                        <span class="example-es">Vivo</span>
+                        <span class="example-ar">أنا أعيش</span>
+                    </div>
+                    <div class="example-pill">
+                        <span class="example-es">Vives</span>
+                        <span class="example-ar">أنتَ/أنتِ تعيش</span>
+                    </div>
+                    <div class="example-pill">
+                        <span class="example-es">Vive</span>
+                        <span class="example-ar">هو/هي يعيش</span>
+                    </div>
+                    <div class="example-pill">
+                        <span class="example-es">Vivimos</span>
+                        <span class="example-ar">نحن نعيش</span>
+                    </div>
+                    <div class="example-pill">
+                        <span class="example-es">Vivís</span>
+                        <span class="example-ar">أنتم تعيشون</span>
+                    </div>
+                    <div class="example-pill">
+                        <span class="example-es">Viven</span>
+                        <span class="example-ar">هم يعيشون</span>
+                    </div>
+                </div>
+
+                <h3 class="sub-title">أفعال للتدريب:</h3>
+                <div class="practice-verbs">
+                    <span class="verb-chip"><span class="es-inline">Escribir</span> يكتب</span>
+                    <span class="verb-chip"><span class="es-inline">Abrir</span> يفتح</span>
+                    <span class="verb-chip"><span class="es-inline">Recibir</span> يستلم / يستقبل</span>
+                </div>
             </div>
+        </section>
 
-            <!-- المجموعة الثالثة IR -->
-            <div class="section-badge">المجموعة الثالثة: المنتهية بـ (IR)</div>
+        <!-- صندوق رابط PDF والتليجرام -->
+        <section class="pdf-box">
+            <p>ملف الدرس على شكل PDF تجدونه في قناتي:</p>
+            <a href="https://t.me/espanoljourney" target="_blank" rel="noopener noreferrer" class="telegram-link">Espanol journey</a>
+        </section>
 
-            <div class="rule-item">
-                <p style="margin: 4px 0 10px 0;"><strong>القاعدة الذهبية لتصريف أفعال هذه المجموعة في زمن الحاضر (Presente):</strong><br>
-                نحذف النهاية (IR) من أصل الفعل، ثم نضيف النهايات التالية:</p>
-                
-                <!-- جدول الضمائر مع النهايات للمجموعة الثالثة -->
-                <div class="pronoun-row">
-                    <span class="pronoun-text">Yo (أنا)</span>
-                    <span class="ending-tag">-o</span>
-                </div>
-                <div class="pronoun-row">
-                    <span class="pronoun-text">Tú (أنتَ / أنتِ)</span>
-                    <span class="ending-tag">-es</span>
-                </div>
-                <div class="pronoun-row">
-                    <span class="pronoun-text">Él / Ella / Usted (هو / هي / حضرتك)</span>
-                    <span class="ending-tag">-e</span>
-                </div>
-                <div class="pronoun-row">
-                    <span class="pronoun-text">Nosotros / Nosotras (نحن)</span>
-                    <span class="ending-tag">-imos</span>
-                </div>
-                <div class="pronoun-row">
-                    <span class="pronoun-text">Vosotros / Vosotras (أنتم)</span>
-                    <span class="ending-tag">-ís</span>
-                </div>
-                <div class="pronoun-row">
-                    <span class="pronoun-text">Ellos / Ellas / Ustedes (هم / هنّ / حضراتكم)</span>
-                    <span class="ending-tag">-en</span>
-                </div>
+        <!-- أزرار التصفح -->
+        <nav class="nav-buttons">
+            <a href="fundamentos.html" class="nav-btn nav-btn-primary">العودة لقسم الأساسيات</a>
+            <a href="index.html" class="nav-btn nav-btn-secondary">الصفحة الرئيسية</a>
+        </nav>
 
-                <div class="rule-title" style="margin-top: 15px;">تطبيق عملي على فعل: Vivir (يعيش)</div>
-                <p style="margin: 4px 0;">بعد حذف (IR)، يبقى لدينا الجذر <strong>(Viv)</strong>:</p>
-                
-                <span class="es-example">• Vivo (أنا أعيش)</span>
-                <span class="es-example">• Vives (أنتَ تعيش)</span>
-                <span class="es-example">• Vive (هو يعيش)</span>
-                <span class="es-example">• Vivimos (نحن نعيش)</span>
-                <span class="es-example">• Vivís (أنتم تعيشون)</span>
-                <span class="es-example">• Viven (هم يعيشون)</span>
-
-                <div class="rule-title" style="margin-top: 15px;">أفعال للتدريب :</div>
-                <ul class="list-style">
-                    <li><strong>Escribir:</strong> يكتب</li>
-                    <li><strong>Abrir:</strong> يفتح</li>
-                    <li><strong>Recibir:</strong> يستلم / يستقبل</li>
-                </ul>
-            </div>
-
-            <!-- رابط PDF والتليجرام -->
-            <div class="pdf-box">
-                <p style="margin:0; font-size:0.9rem; color:#444;">ملف الدرس على شكل PDF تجدوه في قناتي:</p>
-                <a href="https://t.me/espanoljourney" target="_blank">📲 Espanol journey ✨</a>
-            </div>
-
-            <!-- أزرار التصفح -->
-            <div class="btn-container">
-                <a href="fundamentos.html" class="back-btn">🔄 العودة لقسم الأساسيات</a>
-                <a href="index.html" class="back-btn back-btn-secondary">🏠 الصفحة الرئيسية</a>
-            </div>
-
-        </div>
-    </div>
+    </main>
 
 </body>
 </html>
