@@ -12,585 +12,694 @@
     </script>
 
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
-    <title>مفردات التسوق والمطاعم والمعاملات بالإسبانية | Shopping & Dining</title>
+    <title>مفردات التسوق والمطاعم والمعاملات بالإسبانية | Shopping &amp; Dining</title>
     <meta name="description" content="جدول شامل لمفردات المشتريات، الملابس، الأفعال الأساسية، والكميات باللغة الإسبانية مقسم حسب المواضيع مع المعاني، المرادفات، والجمل التطبيقية.">
-    <meta name="keywords" content="كلمات اسبانية، مفردات التسوق بالإسبانية, الملابس بالإسبانية, أفعال الشراء الإسبانية, vocabulario español, تعلم الإسبانية, My Language Journal">
+    <meta name="keywords" content="كلمات اسبانية, مفردات التسوق بالإسبانية, الملابس بالإسبانية, أفعال الشراء الإسبانية, vocabulario español, تعلم الإسبانية, My Language Journal">
     <meta name="author" content="My Language Journal">
 
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
-    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+
     <style>
+        :root {
+            --bg-top: #FFF5FA;
+            --bg-bottom: #FFFFFF;
+            --surface: #FFFFFF;
+            --surface-soft: #FDF8FB;
+            --border-soft: #F0DAE6;
+            --pink-1: #F168BC;
+            --pink-2: #EF8BC8;
+            --pink-3: #FDBBE3;
+            --pink-4: #F4CFE5;
+            --accent-text: #A83E7D;
+            --text-main: #2E2A2D;
+            --text-muted: #6C6268;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
         body, html {
             margin: 0;
             padding: 0;
             width: 100%;
             min-height: 100vh;
+            min-height: 100svh;
+            min-height: 100dvh;
+        }
+
+        body {
             display: flex;
-            justify-content: center;
+            flex-direction: column;
             align-items: center;
-            background: linear-gradient(135deg, #fff0f5, #ffe4e9);
-            font-family: 'Tajawal', 'Playfair Display', serif;
-            color: #333333;
+            background: linear-gradient(160deg, var(--bg-top) 0%, #FFFBFD 55%, var(--bg-bottom) 100%);
+            color: var(--text-main);
+            font-family: 'Tajawal', sans-serif;
+            padding: 34px 20px max(34px, env(safe-area-inset-bottom));
+            overflow-x: hidden;
         }
 
-        .main-wrapper {
-            width: 95%;
-            max-width: 500px;
-            padding: 20px 0;
-            display: flex;
-            justify-content: center;
-        }
-
-        .card-container {
+        main.container {
             width: 100%;
-            background-color: #ffffff;
-            border: 1.5px solid #545454;
-            border-radius: 24px;
-            padding: 22px 14px;
-            box-sizing: border-box;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.04);
-            text-align: center;
-            max-height: 88vh;
-            overflow-y: auto;
-            scrollbar-width: none;
+            max-width: 480px;
         }
 
-        .card-container::-webkit-scrollbar {
-            display: none;
+        /* العنوان */
+        header.page-header {
+            text-align: center;
+            margin-bottom: 22px;
+        }
+
+        .kicker {
+            display: inline-block;
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: var(--accent-text);
+            background-color: #FCECF5;
+            padding: 4px 12px;
+            border-radius: 99px;
+            margin-bottom: 10px;
         }
 
         h1 {
             font-family: 'Tajawal', sans-serif;
-            font-size: 1.4rem;
-            color: #545454;
-            margin-top: 5px;
-            margin-bottom: 2px;
+            font-size: clamp(1.45rem, 5.8vw, 1.85rem);
             font-weight: 700;
+            color: var(--text-main);
+            margin: 0;
         }
 
         .subtitle {
             font-family: 'Playfair Display', serif;
             font-style: italic;
-            font-size: 1rem;
-            color: #EE69B8;
-            margin-top: 0;
-            margin-bottom: 20px;
+            font-size: 0.94rem;
+            color: var(--text-muted);
+            margin: 5px 0 0;
             direction: ltr;
-            font-weight: 600;
         }
 
-        /* عنوان القسم */
-        .section-header {
-            background: linear-gradient(135deg, #EE69B8, #d81b60);
-            color: #ffffff;
-            padding: 10px 16px;
-            border-radius: 14px;
-            margin: 22px 0 14px 0;
+        .divider {
+            width: 48px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--pink-3), var(--pink-1), var(--pink-3));
+            border-radius: 99px;
+            margin: 14px auto 0;
+        }
+
+        /* عنوان القسم - هادي ومتناسق */
+        .section-heading {
             display: flex;
-            justify-content: space-between;
             align-items: center;
-            box-shadow: 0 3px 8px rgba(216, 27, 96, 0.15);
+            justify-content: space-between;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin: 26px 0 14px;
+            padding-bottom: 8px;
+            border-bottom: 1.5px solid var(--pink-3);
         }
 
         .section-title-ar {
-            font-family: 'Tajawal', sans-serif;
+            font-size: 1.02rem;
             font-weight: 700;
-            font-size: 1.05rem;
+            color: var(--text-main);
         }
 
         .section-title-es {
             font-family: 'Playfair Display', serif;
-            font-size: 0.95rem;
             font-style: italic;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--accent-text);
             direction: ltr;
-            opacity: 0.9;
+            unicode-bidi: isolate;
         }
 
-        /* كارت المفردة الشامل */
-        .vocab-card {
-            background-color: #fff9fc;
-            border: 1.5px solid #f8abe4;
+        /* كارت المفردة - هادي بدون زحمة */
+        article.vocab-card {
+            background-color: var(--surface);
+            border: 1px solid var(--border-soft);
             border-radius: 18px;
+            padding: 16px;
             margin-bottom: 18px;
-            padding: 14px;
-            text-align: right;
+            box-shadow: 0 4px 16px rgba(168, 62, 125, 0.06);
         }
 
-        .card-header-title {
+        /* الكلمة الرئيسية فقط عليها مربع/هايلايت ناعم */
+        .card-title {
             display: flex;
-            justify-content: space-between;
             align-items: center;
-            background-color: #fce4ec;
-            padding: 8px 14px;
+            justify-content: space-between;
+            gap: 8px 12px;
+            flex-wrap: wrap;
+            margin: 0 0 12px;
+            padding: 9px 12px;
+            background-color: #FBEBF4;
+            border: 1px solid var(--pink-3);
             border-radius: 12px;
-            margin-bottom: 14px;
-            border: 1px solid #f8abe4;
+        }
+
+        .card-title-right {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            min-width: 0;
+        }
+
+        .card-num {
+            width: 24px;
+            height: 24px;
+            border-radius: 7px;
+            background-color: var(--pink-1);
+            color: #FFFFFF;
+            font-size: 0.8rem;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
         }
 
         .main-ar {
-            font-weight: bold;
-            font-size: 1rem;
-            color: #333;
+            font-size: 1.02rem;
+            font-weight: 700;
+            color: var(--text-main);
         }
 
         .main-es {
             font-family: 'Playfair Display', serif;
-            font-weight: bold;
-            font-size: 1.1rem;
-            color: #d81b60;
+            font-weight: 600;
+            font-size: 0.96rem;
+            color: var(--accent-text);
             direction: ltr;
+            unicode-bidi: isolate;
         }
 
-        /* قسم المرادف والجملة الخاص به */
-        .synonym-block {
-            background: #ffffff;
-            border: 1px solid #f3c2e7;
-            padding: 10px 12px;
-            border-radius: 12px;
-            margin-bottom: 10px;
+        /* المرادفات الفرعية هادية وبدون هايلايت */
+        .syn-row {
+            padding: 11px 2px;
+            border-bottom: 1px dashed #F1E1EA;
         }
 
-        .synonym-block:last-child {
-            margin-bottom: 0;
+        .syn-row:first-of-type {
+            padding-top: 4px;
         }
 
-        .syn-header {
+        .syn-row:last-of-type {
+            border-bottom: none;
+            padding-bottom: 2px;
+        }
+
+        .syn-top {
             display: flex;
-            justify-content: space-between;
             align-items: center;
-            margin-bottom: 6px;
-            border-bottom: 1px dashed #ffe4e9;
-            padding-bottom: 4px;
+            justify-content: space-between;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 7px;
         }
 
         .syn-word {
             font-family: 'Playfair Display', serif;
-            font-weight: bold;
-            font-size: 0.98rem;
-            color: #8e24aa;
+            font-weight: 600;
+            font-size: 0.99rem;
+            color: var(--text-main);
             direction: ltr;
+            unicode-bidi: isolate;
+            text-align: left;
         }
 
         .syn-desc {
-            font-size: 0.8rem;
-            color: #666;
-            background-color: #fff0f5;
-            padding: 2px 8px;
-            border-radius: 6px;
+            font-size: 0.74rem;
+            font-weight: 700;
+            color: #7C586D;
+            background-color: #FBEFF6;
+            padding: 3px 9px;
+            border-radius: 99px;
         }
 
-        .example-box {
-            margin-top: 6px;
+        .example-block {
+            background-color: var(--surface-soft);
+            border-left: 3px solid var(--pink-3);
+            border-radius: 10px;
+            padding: 8px 12px;
+            direction: ltr;
+            text-align: left;
         }
 
         .example-es {
-            font-family: 'Playfair Display', serif;
-            color: #d81b60;
-            direction: ltr;
             display: block;
-            font-size: 0.9rem;
-            font-weight: 600;
+            font-family: 'Playfair Display', serif;
+            font-size: 0.91rem;
+            line-height: 1.5;
+            color: var(--text-main);
         }
 
         .example-ar {
-            color: #444;
-            font-size: 0.82rem;
             display: block;
-            margin-top: 2px;
+            direction: rtl;
+            text-align: right;
+            font-family: 'Tajawal', sans-serif;
+            font-size: 0.84rem;
+            line-height: 1.55;
+            color: var(--text-muted);
+            margin-top: 3px;
         }
 
         /* أزرار التنقل */
-        .btn-container {
-            text-align: center;
-            margin-top: 22px;
+        .back-container {
             display: flex;
             flex-direction: column;
+            gap: 10px;
+            margin-top: 26px;
+        }
+
+        .btn-nav {
+            display: flex;
+            align-items: center;
+            justify-content: center;
             gap: 8px;
-        }
-
-        .back-btn {
-            display: inline-block;
-            padding: 9px 20px;
-            background-color: #EE69B8;
-            border: 1.5px solid #545454;
-            border-radius: 20px;
-            color: #000000;
+            width: 100%;
+            padding: 12px 16px;
+            border-radius: 16px;
             text-decoration: none;
-            font-size: 0.9rem;
-            font-weight: bold;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.08);
-            transition: 0.2s;
+            font-size: 0.95rem;
+            font-weight: 700;
+            background-color: rgba(255, 255, 255, 0.9);
+            border: 1px solid var(--pink-3);
+            color: var(--accent-text);
+            box-shadow: 0 2px 8px rgba(241, 104, 188, 0.08);
+            transition: transform 0.16s ease, border-color 0.16s ease;
         }
 
-        .back-btn-secondary {
-            background-color: #FDBBE3;
+        .btn-nav:hover {
+            transform: translateY(-2px);
+            border-color: var(--pink-1);
+        }
+
+        .btn-nav-primary {
+            background: linear-gradient(135deg, var(--pink-1), var(--pink-2));
+            color: #1F1F1F;
+            border: 1.5px solid #545454;
+            box-shadow: 0 3px 0 rgba(84, 84, 84, 0.14);
         }
     </style>
 </head>
 <body>
 
-    <div class="main-wrapper">
-        <div class="card-container">
-            
+    <main class="container">
+        <header class="page-header">
+            <span class="kicker">مفردات الإسبانية · Vocabulario</span>
             <h1>التسوق والمطاعم والمعاملات</h1>
-            <div class="subtitle">Compras, Restaurantes y Transacciones | Vocabulario</div>
+            <p class="subtitle">Compras, Restaurantes y Transacciones</p>
+            <div class="divider" aria-hidden="true"></div>
+        </header>
 
-            <!-- ==================== أولاً: المشتريات والملابس (Productos y Ropa) ==================== -->
-            <div class="section-header">
-                <span class="section-title-ar">🛍️ المشتريات والملابس</span>
-                <span class="section-title-es">Productos y Ropa</span>
-            </div>
-
-            <!-- 1. حقيبة / كيس -->
-            <div class="vocab-card">
-                <div class="card-header-title">
-                    <span class="main-ar">حقيبة / كيس</span>
-                    <span class="main-es">Bolsa</span>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Bolsa</span>
-                        <span class="syn-desc">الكلمة الأصلية</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Guardo las compras en una bolsa de tela.</span>
-                        <span class="example-ar">(أضع المشتريات في كيس قماش.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Bolso</span>
-                        <span class="syn-desc">حقيبة يد / شخصية</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Llevo las llaves en mi bolso.</span>
-                        <span class="example-ar">(أحمل المفاتيح في حقيبتي.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Mochila</span>
-                        <span class="syn-desc">حقيبة ظهر</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Pongo los libros en la mochila para ir a clase.</span>
-                        <span class="example-ar">(أضع الكتب في حقيبة الظهر للذهاب إلى الدرس.)</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 2. كيلوغرام -->
-            <div class="vocab-card">
-                <div class="card-header-title">
-                    <span class="main-ar">كيلوغرام</span>
-                    <span class="main-es">Kilo</span>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Kilo</span>
-                        <span class="syn-desc">الكلمة الأصلية</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Quiero un kilo de manzanas, por favor.</span>
-                        <span class="example-ar">(أريد كيلو تفاح، من فضلك.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Kilogramo</span>
-                        <span class="syn-desc">الاسم الرسمي الكامل</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">El precio es por kilogramo de harina.</span>
-                        <span class="example-ar">(السعر هو لكل كيلوغرام من الطحين.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Peso</span>
-                        <span class="syn-desc">وزن / كتلة</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">El peso total de la fruta es de dos kilos.</span>
-                        <span class="example-ar">(الوزن الإجمالي للفاكهة هو كيلوان.)</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 3. معطف -->
-            <div class="vocab-card">
-                <div class="card-header-title">
-                    <span class="main-ar">معطف / سترة دافئة</span>
-                    <span class="main-es">Abrigo</span>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Abrigo</span>
-                        <span class="syn-desc">الكلمة الأصلية</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">En invierno siempre llevo un abrigo caliente.</span>
-                        <span class="example-ar">(في الشتاء أحمل دائمًا معطفًا دافئًا.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Chaqueta</span>
-                        <span class="syn-desc">سترة / جاكيت</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Me pongo una chaqueta elegante para la reunión.</span>
-                        <span class="example-ar">(أرتدي سترة أنيقة للاجتماع.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Gabardina</span>
-                        <span class="syn-desc">معطف طويل / معطف مطر</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Compré una gabardina clásica para los días de lluvia.</span>
-                        <span class="example-ar">(اشتريت معطف مطر كلاسيكيًا للأيام الممطرة.)</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 4. ملابس سباحة -->
-            <div class="vocab-card">
-                <div class="card-header-title">
-                    <span class="main-ar">ملابس سباحة / مايوه</span>
-                    <span class="main-es">Traje de baño</span>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Traje de baño</span>
-                        <span class="syn-desc">الكلمة الأصلية</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Llevo el traje de baño para ir a la playa.</span>
-                        <span class="example-ar">(أحمل ملابس السباحة للذهاب إلى الشاطئ.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Bañador</span>
-                        <span class="syn-desc">شائعة جدًا في إسبانيا</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Mi bañador nuevo es de color azul.</span>
-                        <span class="example-ar">(ملابس السباحة الجديدة الخاصة بي لونها أزرق.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Traje de natación</span>
-                        <span class="syn-desc">رسمي / رياضي</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">El atleta usa un traje de natación profesional.</span>
-                        <span class="example-ar">(الرياضي يستخدم بدلة سباحة احترافية.)</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- ==================== ثانياً: الأفعال الأساسية (Verbos) ==================== -->
-            <div class="section-header">
-                <span class="section-title-ar">⚙️ الأفعال الأساسية</span>
-                <span class="section-title-es">Verbos</span>
-            </div>
-
-            <!-- 5. يحتاج -->
-            <div class="vocab-card">
-                <div class="card-header-title">
-                    <span class="main-ar">يحتاج</span>
-                    <span class="main-es">Necesitar</span>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Necesitar</span>
-                        <span class="syn-desc">الكلمة الأصلية</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Necesito comprar ingredientes para la receta.</span>
-                        <span class="example-ar">(أحتاج شراء مكونات للوصفة.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Requerir</span>
-                        <span class="syn-desc">يتطلب / يحتاج (رسمي)</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Este trabajo requiere mucha atención.</span>
-                        <span class="example-ar">(هذا العمل يتطلب الكثير من الانتباه.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Hacer falta</span>
-                        <span class="syn-desc">يلزم / ينقص (محادثات)</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Me hace falta un poco de ayuda aquí.</span>
-                        <span class="example-ar">(يلزمني القليل من المساعدة هنا.)</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 6. يريد -->
-            <div class="vocab-card">
-                <div class="card-header-title">
-                    <span class="main-ar">يريد / يحب</span>
-                    <span class="main-es">Querer</span>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Querer</span>
-                        <span class="syn-desc">الكلمة الأصلية</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Quiero pedir un café con leche.</span>
-                        <span class="example-ar">(أريد طلب قهوة بالحليب.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Desear</span>
-                        <span class="syn-desc">يرغب / يتمنى (مهذب)</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">¿Qué desea tomar hoy?</span>
-                        <span class="example-ar">(ماذا ترغب أن تتناول اليوم؟)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Pretender</span>
-                        <span class="syn-desc">يسعى إلى / يهدف إلى</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Ella pretende mejorar su nivel de español este mes.</span>
-                        <span class="example-ar">(هي تهدف إلى تحسين مستواها في الإسبانية هذا الشهر.)</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 7. يملك -->
-            <div class="vocab-card">
-                <div class="card-header-title">
-                    <span class="main-ar">يملك / لديه</span>
-                    <span class="main-es">Tener</span>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Tener</span>
-                        <span class="syn-desc">الكلمة الأصلية</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Tengo una cita importante esta tarde.</span>
-                        <span class="example-ar">(لدي موعد مهم هذا المساء.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Poseer</span>
-                        <span class="syn-desc">يمتلك (رسمي/أكاديمي)</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">La biblioteca posee libros muy antiguos.</span>
-                        <span class="example-ar">(المكتبة تمتلك كتبًا قديمة جدًا.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Contar con</span>
-                        <span class="syn-desc">يمتلك / يتوفر على</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">El hotel cuenta con habitaciones amplias.</span>
-                        <span class="example-ar">(الفندق يحتوي على/يتوفر على غرف واسعة.)</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- ==================== ثالثاً: الكميات والإضافة (Cantidad) ==================== -->
-            <div class="section-header">
-                <span class="section-title-ar">📊 الكميات والإضافة</span>
-                <span class="section-title-es">Cantidad</span>
-            </div>
-
-            <!-- 8. أكثر -->
-            <div class="vocab-card">
-                <div class="card-header-title">
-                    <span class="main-ar">أكثر / زيادة</span>
-                    <span class="main-es">Más</span>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Más</span>
-                        <span class="syn-desc">الكلمة الأصلية</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Quiero más agua, por favor.</span>
-                        <span class="example-ar">(أريد المزيد من الماء، من فضلك.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Adicional</span>
-                        <span class="syn-desc">إضافي / زائد</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">¿Necesitas información adicional sobre el producto?</span>
-                        <span class="example-ar">(هل تحتاج إلى معلومات إضافية حول المنتج؟)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Extra</span>
-                        <span class="syn-desc">إضافي / ممتاز</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Pedí una ración extra de pan.</span>
-                        <span class="example-ar">(طلبت حصة إضافية من الخبز.)</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- أزرار التنقل -->
-            <div class="btn-container">
-                <a href="spanish-vocabulary.html" class="back-btn">🔄 العودة لجدول المفردات</a>
-                <a href="index.html" class="back-btn back-btn-secondary">🏠 الصفحة الرئيسية</a>
-            </div>
-
+        <!-- ==================== أولاً: المشتريات والملابس ==================== -->
+        <div class="section-heading">
+            <span class="section-title-ar">المشتريات والملابس</span>
+            <span class="section-title-es">Productos y Ropa</span>
         </div>
-    </div>
+
+        <!-- 1. حقيبة / كيس -->
+        <article class="vocab-card">
+            <div class="card-title">
+                <div class="card-title-right">
+                    <span class="card-num">1</span>
+                    <span class="main-ar">حقيبة / كيس</span>
+                </div>
+                <span class="main-es">Bolsa</span>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Bolsa</span>
+                    <span class="syn-desc">الكلمة الأصلية</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Guardo las compras en una bolsa de tela.</span>
+                    <span class="example-ar">أضع المشتريات في كيس قماش.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Bolso</span>
+                    <span class="syn-desc">حقيبة يد / شخصية</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Llevo las llaves en mi bolso.</span>
+                    <span class="example-ar">أحمل المفاتيح في حقيبتي.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Mochila</span>
+                    <span class="syn-desc">حقيبة ظهر</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Pongo los libros en la mochila para ir a clase.</span>
+                    <span class="example-ar">أضع الكتب في حقيبة الظهر للذهاب إلى الدرس.</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- 2. كيلوغرام -->
+        <article class="vocab-card">
+            <div class="card-title">
+                <div class="card-title-right">
+                    <span class="card-num">2</span>
+                    <span class="main-ar">كيلوغرام</span>
+                </div>
+                <span class="main-es">Kilo</span>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Kilo</span>
+                    <span class="syn-desc">الكلمة الأصلية</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Quiero un kilo de manzanas, por favor.</span>
+                    <span class="example-ar">أريد كيلو تفاح، من فضلك.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Kilogramo</span>
+                    <span class="syn-desc">الاسم الرسمي الكامل</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">El precio es por kilogramo de harina.</span>
+                    <span class="example-ar">السعر هو لكل كيلوغرام من الطحين.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Peso</span>
+                    <span class="syn-desc">وزن / كتلة</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">El peso total de la fruta es de dos kilos.</span>
+                    <span class="example-ar">الوزن الإجمالي للفاكهة هو كيلوان.</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- 3. معطف -->
+        <article class="vocab-card">
+            <div class="card-title">
+                <div class="card-title-right">
+                    <span class="card-num">3</span>
+                    <span class="main-ar">معطف / سترة دافئة</span>
+                </div>
+                <span class="main-es">Abrigo</span>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Abrigo</span>
+                    <span class="syn-desc">الكلمة الأصلية</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">En invierno siempre llevo un abrigo caliente.</span>
+                    <span class="example-ar">في الشتاء أحمل دائمًا معطفًا دافئًا.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Chaqueta</span>
+                    <span class="syn-desc">سترة / جاكيت</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Me pongo una chaqueta elegante para la reunión.</span>
+                    <span class="example-ar">أرتدي سترة أنيقة للاجتماع.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Gabardina</span>
+                    <span class="syn-desc">معطف طويل / معطف مطر</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Compré una gabardina clásica para los días de lluvia.</span>
+                    <span class="example-ar">اشتريت معطف مطر كلاسيكيًا للأيام الممطرة.</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- 4. ملابس سباحة -->
+        <article class="vocab-card">
+            <div class="card-title">
+                <div class="card-title-right">
+                    <span class="card-num">4</span>
+                    <span class="main-ar">ملابس سباحة / مايوه</span>
+                </div>
+                <span class="main-es">Traje de baño</span>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Traje de baño</span>
+                    <span class="syn-desc">الكلمة الأصلية</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Llevo el traje de baño para ir a la playa.</span>
+                    <span class="example-ar">أحمل ملابس السباحة للذهاب إلى الشاطئ.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Bañador</span>
+                    <span class="syn-desc">شائعة جدًا في إسبانيا</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Mi bañador nuevo es de color azul.</span>
+                    <span class="example-ar">ملابس السباحة الجديدة الخاصة بي لونها أزرق.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Traje de natación</span>
+                    <span class="syn-desc">رسمي / رياضي</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">El atleta usa un traje de natación profesional.</span>
+                    <span class="example-ar">الرياضي يستخدم بدلة سباحة احترافية.</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- ==================== ثانياً: الأفعال الأساسية ==================== -->
+        <div class="section-heading">
+            <span class="section-title-ar">الأفعال الأساسية</span>
+            <span class="section-title-es">Verbos</span>
+        </div>
+
+        <!-- 5. يحتاج -->
+        <article class="vocab-card">
+            <div class="card-title">
+                <div class="card-title-right">
+                    <span class="card-num">5</span>
+                    <span class="main-ar">يحتاج</span>
+                </div>
+                <span class="main-es">Necesitar</span>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Necesitar</span>
+                    <span class="syn-desc">الكلمة الأصلية</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Necesito comprar ingredientes para la receta.</span>
+                    <span class="example-ar">أحتاج شراء مكونات للوصفة.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Requerir</span>
+                    <span class="syn-desc">يتطلب / يحتاج (رسمي)</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Este trabajo requiere mucha atención.</span>
+                    <span class="example-ar">هذا العمل يتطلب الكثير من الانتباه.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Hacer falta</span>
+                    <span class="syn-desc">يلزم / ينقص (محادثات)</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Me hace falta un poco de ayuda aquí.</span>
+                    <span class="example-ar">يلزمني القليل من المساعدة هنا.</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- 6. يريد -->
+        <article class="vocab-card">
+            <div class="card-title">
+                <div class="card-title-right">
+                    <span class="card-num">6</span>
+                    <span class="main-ar">يريد / يحب</span>
+                </div>
+                <span class="main-es">Querer</span>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Querer</span>
+                    <span class="syn-desc">الكلمة الأصلية</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Quiero pedir un café con leche.</span>
+                    <span class="example-ar">أريد طلب قهوة بالحليب.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Desear</span>
+                    <span class="syn-desc">يرغب / يتمنى (مهذب)</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">¿Qué desea tomar hoy?</span>
+                    <span class="example-ar">ماذا ترغب أن تتناول اليوم؟</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Pretender</span>
+                    <span class="syn-desc">يسعى إلى / يهدف إلى</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Ella pretende mejorar su nivel de español este mes.</span>
+                    <span class="example-ar">هي تهدف إلى تحسين مستواها في الإسبانية هذا الشهر.</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- 7. يملك -->
+        <article class="vocab-card">
+            <div class="card-title">
+                <div class="card-title-right">
+                    <span class="card-num">7</span>
+                    <span class="main-ar">يملك / لديه</span>
+                </div>
+                <span class="main-es">Tener</span>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Tener</span>
+                    <span class="syn-desc">الكلمة الأصلية</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Tengo una cita importante esta tarde.</span>
+                    <span class="example-ar">لدي موعد مهم هذا المساء.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Poseer</span>
+                    <span class="syn-desc">يمتلك (رسمي/أكاديمي)</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">La biblioteca posee libros muy antiguos.</span>
+                    <span class="example-ar">المكتبة تمتلك كتبًا قديمة جدًا.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Contar con</span>
+                    <span class="syn-desc">يمتلك / يتوفر على</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">El hotel cuenta con habitaciones amplias.</span>
+                    <span class="example-ar">الفندق يحتوي على/يتوفر على غرف واسعة.</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- ==================== ثالثاً: الكميات والإضافة ==================== -->
+        <div class="section-heading">
+            <span class="section-title-ar">الكميات والإضافة</span>
+            <span class="section-title-es">Cantidad</span>
+        </div>
+
+        <!-- 8. أكثر -->
+        <article class="vocab-card">
+            <div class="card-title">
+                <div class="card-title-right">
+                    <span class="card-num">8</span>
+                    <span class="main-ar">أكثر / زيادة</span>
+                </div>
+                <span class="main-es">Más</span>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Más</span>
+                    <span class="syn-desc">الكلمة الأصلية</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Quiero más agua, por favor.</span>
+                    <span class="example-ar">أريد المزيد من الماء، من فضلك.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Adicional</span>
+                    <span class="syn-desc">إضافي / زائد</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">¿Necesitas información adicional sobre el producto?</span>
+                    <span class="example-ar">هل تحتاج إلى معلومات إضافية حول المنتج؟</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Extra</span>
+                    <span class="syn-desc">إضافي / ممتاز</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Pedí una ración extra de pan.</span>
+                    <span class="example-ar">طلبت حصة إضافية من الخبز.</span>
+                </div>
+            </div>
+        </article>
+
+        <nav class="back-container" aria-label="التنقل">
+            <a href="spanish-vocabulary.html" class="btn-nav btn-nav-primary">
+                <span aria-hidden="true">→</span>
+                <span>العودة لجدول المفردات</span>
+            </a>
+            <a href="index.html" class="btn-nav">
+                <span aria-hidden="true">→</span>
+                <span>الصفحة الرئيسية</span>
+            </a>
+        </nav>
+    </main>
 
 </body>
 </html>
