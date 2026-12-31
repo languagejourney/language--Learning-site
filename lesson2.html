@@ -1,262 +1,465 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WBZH2BVR73"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
 
-    <!-- تحسينات SEO لصفحة الدرس الثاني: الضمائر الشخصية -->
+      gtag('config', 'G-WBZH2BVR73');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
     <title>الدرس الثاني: الضمائر الشخصية في اللغة الإسبانية | My Language Journal</title>
     <meta name="description" content="تعلم الضمائر الشخصية في اللغة الإسبانية (Los Pronombres Personales) للمفرد والجمع، قواعد التذكير والتأنيث، واختلافات الاستخدام بين إسبانيا وأمريكا اللاتينية.">
     <meta name="keywords" content="الضمائر الشخصية بالإسبانية, Los Pronombres Personales, قواعد الإسبانية, Vosotros vs Ustedes, تعلم الإسبانية للمبتدئين, My Language Journal">
     <meta name="author" content="My Language Journal">
 
-    <!-- استدعاء نفس الخطوط الأصلية -->
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&family=Amiri:ital@1&display=swap" rel="stylesheet">
-    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+
     <style>
+        :root {
+            --bg-top: #FFF5FA;
+            --bg-bottom: #FFFFFF;
+            --surface: #FFFFFF;
+            --surface-soft: #FDF8FB;
+            --border-soft: #F0DAE6;
+            --pink-1: #F168BC;
+            --pink-2: #EF8BC8;
+            --pink-3: #FDBBE3;
+            --pink-4: #F4CFE5;
+            --accent-text: #A83E7D;
+            --text-main: #2E2A2D;
+            --text-muted: #6C6268;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
         body, html {
             margin: 0;
             padding: 0;
             width: 100%;
             min-height: 100vh;
+            min-height: 100svh;
+            min-height: 100dvh;
+        }
+
+        body {
             display: flex;
-            justify-content: center;
+            flex-direction: column;
             align-items: center;
-            background: linear-gradient(135deg, #fff0f5, #ffe4e9);
-            font-family: 'Playfair Display', serif;
+            background: linear-gradient(160deg, var(--bg-top) 0%, #FFFBFD 55%, var(--bg-bottom) 100%);
+            color: var(--text-main);
+            font-family: 'Tajawal', sans-serif;
+            padding: 34px 20px max(34px, env(safe-area-inset-bottom));
+            overflow-x: hidden;
         }
 
-        .main-wrapper {
-            width: 90%;
-            max-width: 420px;
-            padding: 20px 0;
-            display: flex;
-            justify-content: center;
-        }
-
-        /* الإطار الخارجي الرئيسي للموقع */
-        .card-container {
+        main.container {
             width: 100%;
-            background-color: #ffffff;
-            border: 1.5px solid #545454;
-            border-radius: 24px;
-            padding: 25px 18px;
-            box-sizing: border-box;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+            max-width: 480px;
+        }
+
+        /* العنوان */
+        header.page-header {
             text-align: center;
-            max-height: 88vh;
-            overflow-y: auto;
-            scrollbar-width: none;
+            margin-bottom: 22px;
         }
 
-        .card-container::-webkit-scrollbar {
-            display: none;
+        .kicker {
+            display: inline-block;
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: var(--accent-text);
+            background-color: #FCECF5;
+            padding: 4px 12px;
+            border-radius: 99px;
+            margin-bottom: 10px;
         }
 
-        /* عنوان الدرس الرئيسي */
         h1 {
-            font-family: 'Playfair Display', cursive, serif;
-            font-size: 1.8rem;
-            color: #545454;
-            margin-top: 5px;
-            margin-bottom: 5px;
-            font-weight: 600;
-            line-height: 1.3;
+            font-size: clamp(1.5rem, 6vw, 1.85rem);
+            font-weight: 700;
+            color: var(--text-main);
+            margin: 0;
+            line-height: 1.35;
         }
 
         .subtitle {
             font-family: 'Playfair Display', serif;
             font-style: italic;
-            color: #EE69B8;
-            font-size: 1.15rem;
-            margin-top: 0;
-            margin-bottom: 20px;
+            font-size: 0.96rem;
+            color: var(--text-muted);
+            margin: 6px 0 0;
+            direction: ltr;
         }
 
-        /* مقدمة الدرس */
+        .divider {
+            width: 48px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--pink-3), var(--pink-1), var(--pink-3));
+            border-radius: 99px;
+            margin: 14px auto 0;
+        }
+
+        /* بطاقة المقدمة */
         .info-card {
-            background-color: #ffffff;
-            border: 1.5px solid #f6a0dd;
+            background-color: var(--surface);
+            border: 1px solid var(--border-soft);
             border-radius: 16px;
             padding: 14px 16px;
-            margin-bottom: 20px;
+            margin-bottom: 18px;
             text-align: right;
-            box-shadow: 0 2px 8px rgba(238, 105, 184, 0.08);
+            box-shadow: 0 4px 16px rgba(168, 62, 125, 0.05);
+            font-size: 0.94rem;
+            line-height: 1.75;
+            color: var(--text-main);
         }
 
         .info-card p {
             margin: 0;
-            color: #444444;
-            font-size: 0.95rem;
-            line-height: 1.7;
         }
 
-        /* شارات العناوين بالمستطيل الوردي */
-        .section-badge {
-            display: inline-block;
-            background-color: #EE69B8;
-            color: #ffffff;
-            padding: 8px 22px;
-            border-radius: 12px;
-            font-size: 1.05rem;
-            font-weight: bold;
-            border: 1.5px solid #545454;
-            margin-top: 10px;
-            margin-bottom: 15px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        .info-card strong {
+            color: var(--accent-text);
         }
 
-        /* تنسيق الجداول */
-        .custom-table {
-            width: 100%;
-            border-collapse: separate;
-            border-spacing: 0;
-            border: 1.5px solid #545454;
-            border-radius: 16px;
+        /* عنوان القسم */
+        .section-heading {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin: 26px 0 14px;
+            padding-bottom: 8px;
+            border-bottom: 1.5px solid var(--pink-3);
+        }
+
+        .section-title-ar {
+            font-size: 1.04rem;
+            font-weight: 700;
+            color: var(--text-main);
+        }
+
+        .section-title-es {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--accent-text);
+            direction: ltr;
+            unicode-bidi: isolate;
+        }
+
+        /* الجداول */
+        .table-card {
+            background-color: var(--surface);
+            border: 1px solid var(--border-soft);
+            border-radius: 18px;
             overflow: hidden;
-            margin-bottom: 20px;
-            background-color: #ffffff;
+            box-shadow: 0 4px 16px rgba(168, 62, 125, 0.05);
+            margin-bottom: 18px;
         }
 
-        .custom-table th {
-            background-color: #F17FC7;
-            color: #000000;
-            padding: 10px;
-            font-size: 1rem;
-            border-bottom: 1.5px solid #545454;
-            font-weight: bold;
+        .pronoun-table {
+            width: 100%;
+            border-collapse: collapse;
         }
 
-        .custom-table td {
-            padding: 10px;
-            border-bottom: 1px solid #f0f0f0;
-            font-size: 0.95rem;
-            color: #333;
+        .pronoun-table th {
+            background-color: #FBEBF4;
+            color: var(--accent-text);
+            padding: 11px 14px;
+            font-size: 0.88rem;
+            font-weight: 700;
+            border-bottom: 1px solid var(--pink-3);
             text-align: center;
         }
 
-        .custom-table tr:last-child td {
+        .pronoun-table td {
+            padding: 10px 14px;
+            border-bottom: 1px solid #F6E9F0;
+            font-size: 0.93rem;
+            color: var(--text-main);
+            text-align: center;
+        }
+
+        .pronoun-table tr:last-child td {
             border-bottom: none;
         }
 
-        .pronoun-span {
-            font-weight: bold;
-            color: #EE69B8;
+        .pronoun-cell {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
             font-size: 1.05rem;
+            color: var(--accent-text);
+            direction: ltr;
+            unicode-bidi: isolate;
         }
 
-        /* بطاقات الملاحظات المصممة */
-        .rule-item {
-            background-color: #fff8fc;
-            border-right: 4px solid #EE69B8;
-            border-top: 1px solid #eee;
-            border-left: 1px solid #eee;
-            border-bottom: 1px solid #eee;
-            border-radius: 8px;
-            padding: 12px;
-            margin-bottom: 12px;
-            text-align: right;
-            font-size: 0.92rem;
-            line-height: 1.6;
-        }
-
-        .rule-item strong {
-            color: #EE69B8;
-        }
-
-        /* زر العودة */
-        .back-btn {
-            margin-top: 15px;
+        .note-muted {
             display: inline-block;
-            padding: 9px 24px;
-            background-color: #EE69B8;
-            border: 1.5px solid #545454;
-            border-radius: 20px;
-            color: #000000;
+            font-size: 0.76rem;
+            color: var(--text-muted);
+            background-color: #FBEFF6;
+            padding: 2px 8px;
+            border-radius: 99px;
+            margin-right: 4px;
+        }
+
+        /* بطاقات الملاحظات */
+        .rule-card {
+            background-color: var(--surface);
+            border: 1px solid var(--border-soft);
+            border-radius: 16px;
+            padding: 13px 14px;
+            margin-bottom: 12px;
+            box-shadow: 0 3px 12px rgba(168, 62, 125, 0.04);
+        }
+
+        .rule-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 8px;
+            padding: 6px 10px;
+            background-color: #FBEBF4;
+            border: 1px solid var(--pink-3);
+            border-radius: 10px;
+        }
+
+        .rule-num {
+            width: 24px;
+            height: 24px;
+            border-radius: 7px;
+            background-color: var(--pink-1);
+            color: #FFFFFF;
+            font-size: 0.8rem;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .rule-title {
+            font-size: 0.96rem;
+            font-weight: 700;
+            color: var(--text-main);
+        }
+
+        .rule-body {
+            font-size: 0.91rem;
+            line-height: 1.72;
+            color: var(--text-main);
+            margin: 0;
+        }
+
+        .es-inline {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            color: var(--accent-text);
+            direction: ltr;
+            unicode-bidi: isolate;
+        }
+
+        /* مقارنة سريعة للأكسنت */
+        .compare-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .compare-box {
+            background-color: var(--surface-soft);
+            border: 1px solid var(--border-soft);
+            border-radius: 12px;
+            padding: 9px 10px;
+            text-align: center;
+        }
+
+        .compare-word {
+            display: block;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: var(--accent-text);
+            direction: ltr;
+        }
+
+        .compare-meaning {
+            display: block;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            margin-top: 2px;
+        }
+
+        /* أزرار التنقل */
+        .back-container {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 24px;
+        }
+
+        .btn-nav {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+            padding: 12px 16px;
+            border-radius: 16px;
             text-decoration: none;
             font-size: 0.95rem;
-            font-weight: bold;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+            font-weight: 700;
+            background-color: rgba(255, 255, 255, 0.9);
+            border: 1px solid var(--pink-3);
+            color: var(--accent-text);
+            box-shadow: 0 2px 8px rgba(241, 104, 188, 0.08);
+            transition: transform 0.16s ease, border-color 0.16s ease;
+        }
+
+        .btn-nav:hover {
+            transform: translateY(-2px);
+            border-color: var(--pink-1);
+        }
+
+        .btn-nav-primary {
+            background: linear-gradient(135deg, var(--pink-1), var(--pink-2));
+            color: #1F1F1F;
+            border: 1.5px solid #545454;
+            box-shadow: 0 3px 0 rgba(84, 84, 84, 0.14);
         }
     </style>
 </head>
 <body>
 
-    <div class="main-wrapper">
-        <div class="card-container">
-            
-            <h1>الدرس الثاني: الضمائر الشخصية</h1>
-            <div class="subtitle">Capítulo 2: Los Pronombres Personales</div>
-            
-            <!-- مقدمة الدرس -->
-            <div class="info-card">
-                <p>في اللغة الإسبانية، تنقسم الضمائر بشكل يشبه اللغة العربية تمامًا إلى: <strong>(مفرد، جمع، مذكر، ومؤنث)</strong>.</p>
-            </div>
+    <main class="container">
+        <header class="page-header">
+            <span class="kicker">الأساسيات · الدرس الثاني</span>
+            <h1>الضمائر الشخصية</h1>
+            <p class="subtitle">Capítulo 2: Los Pronombres Personales</p>
+            <div class="divider" aria-hidden="true"></div>
+        </header>
 
-            <!-- جدول ضمائر المفرد -->
-            <div class="section-badge">1. Singular (ضمائر المُفرد)</div>
-
-            <table class="custom-table">
-                <thead>
-                    <tr>
-                        <th>الضمير بالإسبانية</th>
-                        <th>المعنى بالعربية</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr><td class="pronoun-span">Yo</td><td>أنا</td></tr>
-                    <tr><td class="pronoun-span">Tú</td><td>أنـتَ / أنـتِ</td></tr>
-                    <tr><td class="pronoun-span">Él</td><td>هو</td></tr>
-                    <tr><td class="pronoun-span">Ella</td><td>هي</td></tr>
-                    <tr><td class="pronoun-span">Usted</td><td>أنت / أنتِ <small style="color:#777;">(رسمية / للإحترام)</small></td></tr>
-                </tbody>
-            </table>
-
-            <!-- جدول ضمائر الجمع -->
-            <div class="section-badge">2. Plural (ضمائر الجمع)</div>
-
-            <table class="custom-table">
-                <thead>
-                    <tr>
-                        <th>الضمير بالإسبانية</th>
-                        <th>المعنى بالعربية</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr><td class="pronoun-span">Nosotros</td><td>نحن <small style="color:#777;">(للمذكر أو الجمع المختلط)</small></td></tr>
-                    <tr><td class="pronoun-span">Nosotras</td><td>نحن <small style="color:#777;">(للمؤنث فقط)</small></td></tr>
-                    <tr><td class="pronoun-span">Vosotros</td><td>أنتم <small style="color:#777;">(للمذكر أو الجمع المختلط)</small></td></tr>
-                    <tr><td class="pronoun-span">Vosotras</td><td>أنتم <small style="color:#777;">(للمؤنث فقط)</small></td></tr>
-                    <tr><td class="pronoun-span">Ellos</td><td>هُمّ <small style="color:#777;">(للمذكر أو الجمع المختلط)</small></td></tr>
-                    <tr><td class="pronoun-span">Ellas</td><td>هنّ <small style="color:#777;">(للمؤنث فقط)</small></td></tr>
-                    <tr><td class="pronoun-span">Ustedes</td><td>أنتم <small style="color:#777;">(للجمع رسمية / للإحترام)</small></td></tr>
-                </tbody>
-            </table>
-
-            <!-- قسم الملاحظات -->
-            <div class="section-badge">ملاحظات | Notas</div>
-
-            <div class="rule-item">
-                <strong>• قاعدة التذكير في الجمع:</strong> إذا كان هناك مجموعة فيها 99 بنت وولداً واحداً فقط، نستخدم ضمير المذكر الجمع (<strong>Ellos</strong> أو <strong>Nosotros</strong>). الإسبانية تتحول للمذكر فوراً عند دخول أي عنصر مذكر في الجمع.
-            </div>
-
-            <div class="rule-item">
-                <strong>• فرق الاستخدام الجغرافي:</strong><br>
-                - تُستخدم <strong>Vosotros / Vosotras</strong> فقط داخل دولة إسبانيا للتحدث مع مجموعة من الأصدقاء أو الأشخاص المقربين (صيغة غير رسمية).<br>
-                - في دول <strong>أمريكا اللاتينية</strong>، ألغوا استخدام Vosotros تماماً! ويستخدمون <strong>Ustedes</strong> دائماً لخطاب أي جمع، سواء كانوا أصدقاء مقربين أو أشخاصاً رسميين.
-            </div>
-
-            <div class="rule-item">
-                <strong>• أكسنت الضمائر:</strong> يجب أن تُكتب <strong>Tú</strong> و <strong>Él</strong> مع الأكسنت دائماً، لأنها لو كُتبت بدونها (Tu / El) سيتغير معناها تماماً إلى أدوات ملكية وتعريف!
-            </div>
-
-            <!-- زر العودة -->
-            <div>
-                <a href="fundamentos.html" class="back-btn">🔄 العودة للأساسيات</a>
-            </div>
-
+        <div class="info-card">
+            <p>في اللغة الإسبانية، تنقسم الضمائر بشكل يشبه اللغة العربية تمامًا إلى: <strong>مفرد، جمع، مذكر، ومؤنث</strong>.</p>
         </div>
-    </div>
+
+        <!-- 1. ضمائر المفرد -->
+        <div class="section-heading">
+            <span class="section-title-ar">1. ضمائر المفرد</span>
+            <span class="section-title-es">Singular</span>
+        </div>
+
+        <div class="table-card">
+            <table class="pronoun-table">
+                <thead>
+                    <tr>
+                        <th>الضمير بالإسبانية</th>
+                        <th>المعنى بالعربية</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td class="pronoun-cell">Yo</td><td>أنا</td></tr>
+                    <tr><td class="pronoun-cell">Tú</td><td>أنتَ / أنتِ</td></tr>
+                    <tr><td class="pronoun-cell">Él</td><td>هو</td></tr>
+                    <tr><td class="pronoun-cell">Ella</td><td>هي</td></tr>
+                    <tr><td class="pronoun-cell">Usted</td><td>أنتَ / أنتِ <span class="note-muted">رسمية / للاحترام</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- 2. ضمائر الجمع -->
+        <div class="section-heading">
+            <span class="section-title-ar">2. ضمائر الجمع</span>
+            <span class="section-title-es">Plural</span>
+        </div>
+
+        <div class="table-card">
+            <table class="pronoun-table">
+                <thead>
+                    <tr>
+                        <th>الضمير بالإسبانية</th>
+                        <th>المعنى بالعربية</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td class="pronoun-cell">Nosotros</td><td>نحن <span class="note-muted">مذكر أو مختلط</span></td></tr>
+                    <tr><td class="pronoun-cell">Nosotras</td><td>نحن <span class="note-muted">مؤنث فقط</span></td></tr>
+                    <tr><td class="pronoun-cell">Vosotros</td><td>أنتم <span class="note-muted">مذكر أو مختلط</span></td></tr>
+                    <tr><td class="pronoun-cell">Vosotras</td><td>أنتنّ <span class="note-muted">مؤنث فقط</span></td></tr>
+                    <tr><td class="pronoun-cell">Ellos</td><td>هم <span class="note-muted">مذكر أو مختلط</span></td></tr>
+                    <tr><td class="pronoun-cell">Ellas</td><td>هنّ <span class="note-muted">مؤنث فقط</span></td></tr>
+                    <tr><td class="pronoun-cell">Ustedes</td><td>أنتم / أنتنّ <span class="note-muted">جمع رسمي</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- 3. ملاحظات -->
+        <div class="section-heading">
+            <span class="section-title-ar">ملاحظات مهمة</span>
+            <span class="section-title-es">Notas</span>
+        </div>
+
+        <article class="rule-card">
+            <div class="rule-header">
+                <span class="rule-num">1</span>
+                <span class="rule-title">قاعدة التذكير في الجمع</span>
+            </div>
+            <p class="rule-body">إذا كان هناك مجموعة فيها 99 بنتاً وولداً واحداً فقط، نستخدم ضمير المذكر الجمع (<span class="es-inline">Ellos</span> أو <span class="es-inline">Nosotros</span>). الإسبانية تتحول للمذكر فوراً عند وجود أي عنصر مذكر في الجمع.</p>
+        </article>
+
+        <article class="rule-card">
+            <div class="rule-header">
+                <span class="rule-num">2</span>
+                <span class="rule-title">فرق الاستخدام الجغرافي</span>
+            </div>
+            <p class="rule-body">• تُستخدم <span class="es-inline">Vosotros / Vosotras</span> فقط داخل دولة إسبانيا للتحدث مع مجموعة من الأصدقاء أو المقربين (صيغة غير رسمية).<br>
+            • في دول <strong>أمريكا اللاتينية</strong>، لا تُستخدم <span class="es-inline">Vosotros</span>، ويستخدمون <span class="es-inline">Ustedes</span> دائماً لخطاب أي جمع سواء كانوا أصدقاء مقربين أو أشخاصاً رسميين.</p>
+        </article>
+
+        <article class="rule-card">
+            <div class="rule-header">
+                <span class="rule-num">3</span>
+                <span class="rule-title">أكسنت الضمائر ضروري</span>
+            </div>
+            <p class="rule-body">يجب كتابة <span class="es-inline">Tú</span> و <span class="es-inline">Él</span> مع الأكسنت دائماً، لأن المعنى يتغير تماماً بدونها:</p>
+            <div class="compare-grid">
+                <div class="compare-box">
+                    <span class="compare-word">Tú / Tu</span>
+                    <span class="compare-meaning">أنتَ (ضمير) / ملكية (ـك)</span>
+                </div>
+                <div class="compare-box">
+                    <span class="compare-word">Él / El</span>
+                    <span class="compare-meaning">هو (ضمير) / أداة تعريف (الـ)</span>
+                </div>
+            </div>
+        </article>
+
+        <nav class="back-container" aria-label="التنقل">
+            <a href="fundamentos.html" class="btn-nav btn-nav-primary">
+                <span aria-hidden="true">→</span>
+                <span>العودة للأساسيات</span>
+            </a>
+            <a href="index.html" class="btn-nav">
+                <span aria-hidden="true">→</span>
+                <span>الصفحة الرئيسية</span>
+            </a>
+        </nav>
+    </main>
 
 </body>
 </html>
