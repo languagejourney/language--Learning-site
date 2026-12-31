@@ -12,456 +12,556 @@
     </script>
 
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
-    <title>التعبير عن الرأي والمشاعر بالإسبانية | Opinions & Feelings</title>
-    <meta name="description" content="صفحة تفاعلية لمفردات التعبير عن الرأي، احبك بالاسبانية، التفكير، المشاعر، والتفضيل بالإسبانية مقسمة حسب المواضيع مع المعاني، المرادفات، والجمل التطبيقية.">
+    <title>التعبير عن الرأي والمشاعر بالإسبانية | Opinions &amp; Feelings</title>
+    <meta name="description" content="صفحة تفاعلية لمفردات التعبير عن الرأي، أحبك بالإسبانية، التفكير، المشاعر، والتفضيل بالإسبانية مقسمة حسب المواضيع مع المعاني، المرادفات، والجمل التطبيقية.">
     <meta name="keywords" content="مفردات الرأي بالإسبانية, المشاعر بالإسبانية, vocabulario español, opinión y sentimientos, تعلم الإسبانية, My Language Journal">
     <meta name="author" content="My Language Journal">
 
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
-    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+
     <style>
+        :root {
+            --bg-top: #FFF5FA;
+            --bg-bottom: #FFFFFF;
+            --surface: #FFFFFF;
+            --surface-soft: #FDF8FB;
+            --border-soft: #F0DAE6;
+            --pink-1: #F168BC;
+            --pink-2: #EF8BC8;
+            --pink-3: #FDBBE3;
+            --pink-4: #F4CFE5;
+            --accent-text: #A83E7D;
+            --text-main: #2E2A2D;
+            --text-muted: #6C6268;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
         body, html {
             margin: 0;
             padding: 0;
             width: 100%;
             min-height: 100vh;
+            min-height: 100svh;
+            min-height: 100dvh;
+        }
+
+        body {
             display: flex;
-            justify-content: center;
+            flex-direction: column;
             align-items: center;
-            background: linear-gradient(135deg, #fff0f5, #ffe4e9);
-            font-family: 'Tajawal', 'Playfair Display', serif;
-            color: #333333;
+            background: linear-gradient(160deg, var(--bg-top) 0%, #FFFBFD 55%, var(--bg-bottom) 100%);
+            color: var(--text-main);
+            font-family: 'Tajawal', sans-serif;
+            padding: 34px 20px max(34px, env(safe-area-inset-bottom));
+            overflow-x: hidden;
         }
 
-        .main-wrapper {
-            width: 95%;
-            max-width: 500px;
-            padding: 20px 0;
-            display: flex;
-            justify-content: center;
-        }
-
-        .card-container {
+        main.container {
             width: 100%;
-            background-color: #ffffff;
-            border: 1.5px solid #545454;
-            border-radius: 24px;
-            padding: 22px 14px;
-            box-sizing: border-box;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.04);
-            text-align: center;
-            max-height: 88vh;
-            overflow-y: auto;
-            scrollbar-width: none;
+            max-width: 480px;
         }
 
-        .card-container::-webkit-scrollbar {
-            display: none;
+        /* العنوان */
+        header.page-header {
+            text-align: center;
+            margin-bottom: 22px;
+        }
+
+        .kicker {
+            display: inline-block;
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: var(--accent-text);
+            background-color: #FCECF5;
+            padding: 4px 12px;
+            border-radius: 99px;
+            margin-bottom: 10px;
         }
 
         h1 {
             font-family: 'Tajawal', sans-serif;
-            font-size: 1.4rem;
-            color: #545454;
-            margin-top: 5px;
-            margin-bottom: 2px;
+            font-size: clamp(1.5rem, 6vw, 1.85rem);
             font-weight: 700;
+            color: var(--text-main);
+            margin: 0;
         }
 
         .subtitle {
             font-family: 'Playfair Display', serif;
             font-style: italic;
-            font-size: 1rem;
-            color: #EE69B8;
-            margin-top: 0;
-            margin-bottom: 20px;
+            font-size: 0.96rem;
+            color: var(--text-muted);
+            margin: 5px 0 0;
             direction: ltr;
-            font-weight: 600;
         }
 
-        /* عنوان القسم */
-        .section-header {
-            background: linear-gradient(135deg, #EE69B8, #d81b60);
-            color: #ffffff;
-            padding: 10px 16px;
-            border-radius: 14px;
-            margin: 22px 0 14px 0;
+        .divider {
+            width: 48px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--pink-3), var(--pink-1), var(--pink-3));
+            border-radius: 99px;
+            margin: 14px auto 0;
+        }
+
+        /* عنوان القسم - هادي ومتناسق */
+        .section-heading {
             display: flex;
-            justify-content: space-between;
             align-items: center;
-            box-shadow: 0 3px 8px rgba(216, 27, 96, 0.15);
+            justify-content: space-between;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin: 26px 0 14px;
+            padding-bottom: 8px;
+            border-bottom: 1.5px solid var(--pink-3);
         }
 
         .section-title-ar {
-            font-family: 'Tajawal', sans-serif;
+            font-size: 1.02rem;
             font-weight: 700;
-            font-size: 1.05rem;
+            color: var(--text-main);
         }
 
         .section-title-es {
             font-family: 'Playfair Display', serif;
-            font-size: 0.95rem;
             font-style: italic;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--accent-text);
             direction: ltr;
-            opacity: 0.9;
+            unicode-bidi: isolate;
         }
 
-        /* كارت المفردة الشامل */
-        .vocab-card {
-            background-color: #fff9fc;
-            border: 1.5px solid #f8abe4;
+        /* كارت المفردة - هادي بدون زحمة */
+        article.vocab-card {
+            background-color: var(--surface);
+            border: 1px solid var(--border-soft);
             border-radius: 18px;
+            padding: 16px;
             margin-bottom: 18px;
-            padding: 14px;
-            text-align: right;
+            box-shadow: 0 4px 16px rgba(168, 62, 125, 0.06);
         }
 
-        .card-header-title {
+        /* الكلمة الرئيسية فقط عليها مربع/هايلايت ناعم */
+        .card-title {
             display: flex;
-            justify-content: space-between;
             align-items: center;
-            background-color: #fce4ec;
-            padding: 8px 14px;
+            justify-content: space-between;
+            gap: 8px 12px;
+            flex-wrap: wrap;
+            margin: 0 0 12px;
+            padding: 9px 12px;
+            background-color: #FBEBF4;
+            border: 1px solid var(--pink-3);
             border-radius: 12px;
-            margin-bottom: 14px;
-            border: 1px solid #f8abe4;
+        }
+
+        .card-title-right {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            min-width: 0;
+        }
+
+        .card-num {
+            width: 24px;
+            height: 24px;
+            border-radius: 7px;
+            background-color: var(--pink-1);
+            color: #FFFFFF;
+            font-size: 0.8rem;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
         }
 
         .main-ar {
-            font-weight: bold;
-            font-size: 1rem;
-            color: #333;
+            font-size: 1.02rem;
+            font-weight: 700;
+            color: var(--text-main);
         }
 
         .main-es {
             font-family: 'Playfair Display', serif;
-            font-weight: bold;
-            font-size: 1.1rem;
-            color: #d81b60;
+            font-weight: 600;
+            font-size: 0.96rem;
+            color: var(--accent-text);
             direction: ltr;
+            unicode-bidi: isolate;
         }
 
-        /* قسم المرادف والجملة الخاص به */
-        .synonym-block {
-            background: #ffffff;
-            border: 1px solid #f3c2e7;
-            padding: 10px 12px;
-            border-radius: 12px;
-            margin-bottom: 10px;
+        /* المرادفات الفرعية هادية وبدون هايلايت */
+        .syn-row {
+            padding: 11px 2px;
+            border-bottom: 1px dashed #F1E1EA;
         }
 
-        .synonym-block:last-child {
-            margin-bottom: 0;
+        .syn-row:first-of-type {
+            padding-top: 4px;
         }
 
-        .syn-header {
+        .syn-row:last-of-type {
+            border-bottom: none;
+            padding-bottom: 2px;
+        }
+
+        .syn-top {
             display: flex;
-            justify-content: space-between;
             align-items: center;
-            margin-bottom: 6px;
-            border-bottom: 1px dashed #ffe4e9;
-            padding-bottom: 4px;
+            justify-content: space-between;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 7px;
         }
 
         .syn-word {
             font-family: 'Playfair Display', serif;
-            font-weight: bold;
-            font-size: 0.98rem;
-            color: #8e24aa;
+            font-weight: 600;
+            font-size: 0.99rem;
+            color: var(--text-main);
             direction: ltr;
+            unicode-bidi: isolate;
+            text-align: left;
         }
 
         .syn-desc {
-            font-size: 0.8rem;
-            color: #666;
-            background-color: #fff0f5;
-            padding: 2px 8px;
-            border-radius: 6px;
+            font-size: 0.74rem;
+            font-weight: 700;
+            color: #7C586D;
+            background-color: #FBEFF6;
+            padding: 3px 9px;
+            border-radius: 99px;
         }
 
-        .example-box {
-            margin-top: 6px;
+        .example-block {
+            background-color: var(--surface-soft);
+            border-left: 3px solid var(--pink-3);
+            border-radius: 10px;
+            padding: 8px 12px;
+            direction: ltr;
+            text-align: left;
         }
 
         .example-es {
-            font-family: 'Playfair Display', serif;
-            color: #d81b60;
-            direction: ltr;
             display: block;
-            font-size: 0.9rem;
-            font-weight: 600;
+            font-family: 'Playfair Display', serif;
+            font-size: 0.91rem;
+            line-height: 1.5;
+            color: var(--text-main);
         }
 
         .example-ar {
-            color: #444;
-            font-size: 0.82rem;
             display: block;
-            margin-top: 2px;
+            direction: rtl;
+            text-align: right;
+            font-family: 'Tajawal', sans-serif;
+            font-size: 0.84rem;
+            line-height: 1.55;
+            color: var(--text-muted);
+            margin-top: 3px;
         }
 
         /* أزرار التنقل */
-        .btn-container {
-            text-align: center;
-            margin-top: 22px;
+        .back-container {
             display: flex;
             flex-direction: column;
+            gap: 10px;
+            margin-top: 26px;
+        }
+
+        .btn-nav {
+            display: flex;
+            align-items: center;
+            justify-content: center;
             gap: 8px;
-        }
-
-        .back-btn {
-            display: inline-block;
-            padding: 9px 20px;
-            background-color: #EE69B8;
-            border: 1.5px solid #545454;
-            border-radius: 20px;
-            color: #000000;
+            width: 100%;
+            padding: 12px 16px;
+            border-radius: 16px;
             text-decoration: none;
-            font-size: 0.9rem;
-            font-weight: bold;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.08);
-            transition: 0.2s;
+            font-size: 0.95rem;
+            font-weight: 700;
+            background-color: rgba(255, 255, 255, 0.9);
+            border: 1px solid var(--pink-3);
+            color: var(--accent-text);
+            box-shadow: 0 2px 8px rgba(241, 104, 188, 0.08);
+            transition: transform 0.16s ease, border-color 0.16s ease;
         }
 
-        .back-btn-secondary {
-            background-color: #FDBBE3;
+        .btn-nav:hover {
+            transform: translateY(-2px);
+            border-color: var(--pink-1);
+        }
+
+        .btn-nav-primary {
+            background: linear-gradient(135deg, var(--pink-1), var(--pink-2));
+            color: #1F1F1F;
+            border: 1.5px solid #545454;
+            box-shadow: 0 3px 0 rgba(84, 84, 84, 0.14);
         }
     </style>
 </head>
 <body>
 
-    <div class="main-wrapper">
-        <div class="card-container">
-            
+    <main class="container">
+        <header class="page-header">
+            <span class="kicker">مفردات الإسبانية · Vocabulario</span>
             <h1>التعبير عن الرأي والمشاعر</h1>
-            <div class="subtitle">Opinions & Feelings | Vocabulario</div>
+            <p class="subtitle">Opinions &amp; Feelings</p>
+            <div class="divider" aria-hidden="true"></div>
+        </header>
 
-            <!-- ==================== أولاً: الرأي والتفكير ==================== -->
-            <div class="section-header">
-                <span class="section-title-ar">💡 الرأي والتفكير</span>
-                <span class="section-title-es">Opinión y Pensamiento</span>
-            </div>
-
-            <!-- 1. Pensar -->
-            <div class="vocab-card">
-                <div class="card-header-title">
-                    <span class="main-ar">يفكر / يعتقد</span>
-                    <span class="main-es">Pensar</span>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Pensar</span>
-                        <span class="syn-desc">الكلمة الأصلية</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Pienso que este método es muy efectivo.</span>
-                        <span class="example-ar">(أعتقد أن هذه الطريقة فعالة جدًا.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Reflexionar</span>
-                        <span class="syn-desc">يتأمل / يتفكر عميقًا</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Necesito tiempo para reflexionar sobre la decisión.</span>
-                        <span class="example-ar">(أحتاج وقتًا للتأمل في القرار.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Considerar</span>
-                        <span class="syn-desc">يعتبر / يرى</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Considero que la propuesta es interesante.</span>
-                        <span class="example-ar">(أعتبر أن المقترح ممتع.)</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 2. Creer -->
-            <div class="vocab-card">
-                <div class="card-header-title">
-                    <span class="main-ar">يعتقد / يظن</span>
-                    <span class="main-es">Creer</span>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Creer</span>
-                        <span class="syn-desc">الكلمة الأصلية</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Creo que la respuesta es correcta.</span>
-                        <span class="example-ar">(أعتقد أن الإجابة صحيحة.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Opinar</span>
-                        <span class="syn-desc">يبدي رأيه / يرى</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Ella opina que debemos empezar temprano.</span>
-                        <span class="example-ar">(هي ترى أنه يجب أن نبدأ مبكرًا.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Suponer</span>
-                        <span class="syn-desc">يفترض / يرجح</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Supongo que la reunión empezará a tiempo.</span>
-                        <span class="example-ar">(أفترض أن الاجتماع سيبدأ في الوقت المحدد.)</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- ==================== ثانياً: المشاعر والتفضيل ==================== -->
-            <div class="section-header">
-                <span class="section-title-ar">❤️ المشاعر والتفضيل</span>
-                <span class="section-title-es">Sentimientos y Preferencias</span>
-            </div>
-
-            <!-- 1. Gustar -->
-            <div class="vocab-card">
-                <div class="card-header-title">
-                    <span class="main-ar">يعجب / يحب</span>
-                    <span class="main-es">Gustar</span>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Gustar</span>
-                        <span class="syn-desc">الكلمة الأصلية</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Me gusta aprender palabras nuevas cada día.</span>
-                        <span class="example-ar">(يعجبني تعلم كلمات جديدة كل يوم.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Agradar</span>
-                        <span class="syn-desc">يروق لـ / يسعد</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Me agrada mucho este ambiente tranquilo.</span>
-                        <span class="example-ar">(يروق لي هذا الجو الهادئ جدًا.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Encantar</span>
-                        <span class="syn-desc">يعشق / يعجبه بشدة</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Me encanta la literatura clásica.</span>
-                        <span class="example-ar">(أعشق الأدب الكلاسيكي.)</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 2. Feliz -->
-            <div class="vocab-card">
-                <div class="card-header-title">
-                    <span class="main-ar">سعيد / سعيدة</span>
-                    <span class="main-es">Feliz</span>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Feliz</span>
-                        <span class="syn-desc">سعيد</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Estoy muy feliz con los resultados obtenidos.</span>
-                        <span class="example-ar">(أنا سعيدة جدًا بالنتائج المحققة.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Contento / Contenta</span>
-                        <span class="syn-desc">مسرور / مسرورة</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Ella está muy contenta con su nuevo proyecto.</span>
-                        <span class="example-ar">(هي مسرورة جدًا بمشروعها الجديد.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Alegre</span>
-                        <span class="syn-desc">مبتهج / مرح</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Es una persona muy alegre y positiva.</span>
-                        <span class="example-ar">(إنه شخص مبتهج وإيجابي جدًا.)</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 3. Triste -->
-            <div class="vocab-card">
-                <div class="card-header-title">
-                    <span class="main-ar">حزين</span>
-                    <span class="main-es">Triste</span>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Triste</span>
-                        <span class="syn-desc">حزين</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">La película tiene un final muy triste.</span>
-                        <span class="example-ar">(الفيلم له نهاية حزينة جدًا.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Melancólico / Melancólica</span>
-                        <span class="syn-desc">كئيب / سوداوي</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">La música tiene un tono melancólico y hermoso.</span>
-                        <span class="example-ar">(الموسيقى لها نبرة سوداوية وجميلة.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Deprimido / Deprimida</span>
-                        <span class="syn-desc">محبط / منقبض الصدر</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Se siente deprimido cuando no alcanza sus metas.</span>
-                        <span class="example-ar">(يشعر بالإحباط عندما لا يحقق أهدافه.)</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- أزرار التنقل -->
-            <div class="btn-container">
-                <a href="spanish-vocabulary.html" class="back-btn">🔄 العودة لجدول المفردات</a>
-                <a href="index.html" class="back-btn back-btn-secondary">🏠 الصفحة الرئيسية</a>
-            </div>
-
+        <!-- ==================== أولاً: الرأي والتفكير ==================== -->
+        <div class="section-heading">
+            <span class="section-title-ar">الرأي والتفكير</span>
+            <span class="section-title-es">Opinión y Pensamiento</span>
         </div>
-    </div>
+
+        <!-- 1. Pensar -->
+        <article class="vocab-card">
+            <div class="card-title">
+                <div class="card-title-right">
+                    <span class="card-num">1</span>
+                    <span class="main-ar">يفكر / يعتقد</span>
+                </div>
+                <span class="main-es">Pensar</span>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Pensar</span>
+                    <span class="syn-desc">الكلمة الأصلية</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Pienso que este método es muy efectivo.</span>
+                    <span class="example-ar">أعتقد أن هذه الطريقة فعالة جدًا.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Reflexionar</span>
+                    <span class="syn-desc">يتأمل / يتفكر عميقًا</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Necesito tiempo para reflexionar sobre la decisión.</span>
+                    <span class="example-ar">أحتاج وقتًا للتأمل في القرار.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Considerar</span>
+                    <span class="syn-desc">يعتبر / يرى</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Considero que la propuesta es interesante.</span>
+                    <span class="example-ar">أعتبر أن المقترح ممتع.</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- 2. Creer -->
+        <article class="vocab-card">
+            <div class="card-title">
+                <div class="card-title-right">
+                    <span class="card-num">2</span>
+                    <span class="main-ar">يعتقد / يظن</span>
+                </div>
+                <span class="main-es">Creer</span>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Creer</span>
+                    <span class="syn-desc">الكلمة الأصلية</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Creo que la respuesta es correcta.</span>
+                    <span class="example-ar">أعتقد أن الإجابة صحيحة.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Opinar</span>
+                    <span class="syn-desc">يبدي رأيه / يرى</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Ella opina que debemos empezar temprano.</span>
+                    <span class="example-ar">هي ترى أنه يجب أن نبدأ مبكرًا.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Suponer</span>
+                    <span class="syn-desc">يفترض / يرجح</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Supongo que la reunión empezará a tiempo.</span>
+                    <span class="example-ar">أفترض أن الاجتماع سيبدأ في الوقت المحدد.</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- ==================== ثانياً: المشاعر والتفضيل ==================== -->
+        <div class="section-heading">
+            <span class="section-title-ar">المشاعر والتفضيل</span>
+            <span class="section-title-es">Sentimientos y Preferencias</span>
+        </div>
+
+        <!-- 1. Gustar -->
+        <article class="vocab-card">
+            <div class="card-title">
+                <div class="card-title-right">
+                    <span class="card-num">1</span>
+                    <span class="main-ar">يعجب / يحب</span>
+                </div>
+                <span class="main-es">Gustar</span>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Gustar</span>
+                    <span class="syn-desc">الكلمة الأصلية</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Me gusta aprender palabras nuevas cada día.</span>
+                    <span class="example-ar">يعجبني تعلم كلمات جديدة كل يوم.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Agradar</span>
+                    <span class="syn-desc">يروق لـ / يسعد</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Me agrada mucho este ambiente tranquilo.</span>
+                    <span class="example-ar">يروق لي هذا الجو الهادئ جدًا.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Encantar</span>
+                    <span class="syn-desc">يعشق / يعجبه بشدة</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Me encanta la literatura clásica.</span>
+                    <span class="example-ar">أعشق الأدب الكلاسيكي.</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- 2. Feliz -->
+        <article class="vocab-card">
+            <div class="card-title">
+                <div class="card-title-right">
+                    <span class="card-num">2</span>
+                    <span class="main-ar">سعيد / سعيدة</span>
+                </div>
+                <span class="main-es">Feliz</span>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Feliz</span>
+                    <span class="syn-desc">سعيد</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Estoy muy feliz con los resultados obtenidos.</span>
+                    <span class="example-ar">أنا سعيدة جدًا بالنتائج المحققة.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Contento / Contenta</span>
+                    <span class="syn-desc">مسرور / مسرورة</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Ella está muy contenta con su nuevo proyecto.</span>
+                    <span class="example-ar">هي مسرورة جدًا بمشروعها الجديد.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Alegre</span>
+                    <span class="syn-desc">مبتهج / مرح</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Es una persona muy alegre y positiva.</span>
+                    <span class="example-ar">إنه شخص مبتهج وإيجابي جدًا.</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- 3. Triste -->
+        <article class="vocab-card">
+            <div class="card-title">
+                <div class="card-title-right">
+                    <span class="card-num">3</span>
+                    <span class="main-ar">حزين</span>
+                </div>
+                <span class="main-es">Triste</span>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Triste</span>
+                    <span class="syn-desc">حزين</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">La película tiene un final muy triste.</span>
+                    <span class="example-ar">الفيلم له نهاية حزينة جدًا.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Melancólico / Melancólica</span>
+                    <span class="syn-desc">كئيب / سوداوي</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">La música tiene un tono melancólico y hermoso.</span>
+                    <span class="example-ar">الموسيقى لها نبرة سوداوية وجميلة.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Deprimido / Deprimida</span>
+                    <span class="syn-desc">محبط / منقبض الصدر</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Se siente deprimido cuando no alcanza sus metas.</span>
+                    <span class="example-ar">يشعر بالإحباط عندما لا يحقق أهدافه.</span>
+                </div>
+            </div>
+        </article>
+
+        <nav class="back-container" aria-label="التنقل">
+            <a href="spanish-vocabulary.html" class="btn-nav btn-nav-primary">
+                <span aria-hidden="true">→</span>
+                <span>العودة لجدول المفردات</span>
+            </a>
+            <a href="index.html" class="btn-nav">
+                <span aria-hidden="true">→</span>
+                <span>الصفحة الرئيسية</span>
+            </a>
+        </nav>
+    </main>
 
 </body>
 </html>
