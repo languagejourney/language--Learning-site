@@ -12,456 +12,555 @@
     </script>
 
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
-    <title>روابط الكلام والعبارات الشائعة بالإسبانية | Connectors & Phrases</title>
+    <title>روابط الكلام والعبارات الشائعة بالإسبانية | Connectors &amp; Phrases</title>
     <meta name="description" content="جدول مفردات وروابط الكلام بالإسبانية (Conectores y Grado) يشمل الروابط والافتتاحيات، وألفاظ التحديد والدرجة مع المعاني، المرادفات، والجمل التطبيقية.">
     <meta name="keywords" content="روابط الكلام بالإسبانية, conectores en español, تعلم الإسبانية, مفردات الإسبانية, My Language Journal">
     <meta name="author" content="My Language Journal">
 
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
-    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+
     <style>
+        :root {
+            --bg-top: #FFF5FA;
+            --bg-bottom: #FFFFFF;
+            --surface: #FFFFFF;
+            --surface-soft: #FDF8FB;
+            --border-soft: #F0DAE6;
+            --pink-1: #F168BC;
+            --pink-2: #EF8BC8;
+            --pink-3: #FDBBE3;
+            --pink-4: #F4CFE5;
+            --accent-text: #A83E7D;
+            --text-main: #2E2A2D;
+            --text-muted: #6C6268;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
         body, html {
             margin: 0;
             padding: 0;
             width: 100%;
             min-height: 100vh;
+            min-height: 100svh;
+            min-height: 100dvh;
+        }
+
+        body {
             display: flex;
-            justify-content: center;
+            flex-direction: column;
             align-items: center;
-            background: linear-gradient(135deg, #fff0f5, #ffe4e9);
-            font-family: 'Tajawal', 'Playfair Display', serif;
-            color: #333333;
+            background: linear-gradient(160deg, var(--bg-top) 0%, #FFFBFD 55%, var(--bg-bottom) 100%);
+            color: var(--text-main);
+            font-family: 'Tajawal', sans-serif;
+            padding: 34px 20px max(34px, env(safe-area-inset-bottom));
+            overflow-x: hidden;
         }
 
-        .main-wrapper {
-            width: 95%;
-            max-width: 500px;
-            padding: 20px 0;
-            display: flex;
-            justify-content: center;
-        }
-
-        .card-container {
+        main.container {
             width: 100%;
-            background-color: #ffffff;
-            border: 1.5px solid #545454;
-            border-radius: 24px;
-            padding: 22px 14px;
-            box-sizing: border-box;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.04);
-            text-align: center;
-            max-height: 88vh;
-            overflow-y: auto;
-            scrollbar-width: none;
+            max-width: 480px;
         }
 
-        .card-container::-webkit-scrollbar {
-            display: none;
+        /* العنوان */
+        header.page-header {
+            text-align: center;
+            margin-bottom: 22px;
+        }
+
+        .kicker {
+            display: inline-block;
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: var(--accent-text);
+            background-color: #FCECF5;
+            padding: 4px 12px;
+            border-radius: 99px;
+            margin-bottom: 10px;
         }
 
         h1 {
             font-family: 'Tajawal', sans-serif;
-            font-size: 1.4rem;
-            color: #545454;
-            margin-top: 5px;
-            margin-bottom: 2px;
+            font-size: clamp(1.5rem, 6vw, 1.85rem);
             font-weight: 700;
+            color: var(--text-main);
+            margin: 0;
         }
 
         .subtitle {
             font-family: 'Playfair Display', serif;
             font-style: italic;
-            font-size: 1rem;
-            color: #EE69B8;
-            margin-top: 0;
-            margin-bottom: 20px;
+            font-size: 0.96rem;
+            color: var(--text-muted);
+            margin: 5px 0 0;
             direction: ltr;
-            font-weight: 600;
         }
 
-        /* عنوان القسم */
-        .section-header {
-            background: linear-gradient(135deg, #EE69B8, #d81b60);
-            color: #ffffff;
-            padding: 10px 16px;
-            border-radius: 14px;
-            margin: 22px 0 14px 0;
+        .divider {
+            width: 48px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--pink-3), var(--pink-1), var(--pink-3));
+            border-radius: 99px;
+            margin: 14px auto 0;
+        }
+
+        /* عنوان القسم - هادي ومتناسق */
+        .section-heading {
             display: flex;
-            justify-content: space-between;
             align-items: center;
-            box-shadow: 0 3px 8px rgba(216, 27, 96, 0.15);
+            justify-content: space-between;
+            gap: 10px;
+            margin: 26px 0 14px;
+            padding-bottom: 8px;
+            border-bottom: 1.5px solid var(--pink-3);
         }
 
         .section-title-ar {
-            font-family: 'Tajawal', sans-serif;
+            font-size: 1.02rem;
             font-weight: 700;
-            font-size: 1.05rem;
+            color: var(--text-main);
         }
 
         .section-title-es {
             font-family: 'Playfair Display', serif;
-            font-size: 0.95rem;
             font-style: italic;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--accent-text);
             direction: ltr;
-            opacity: 0.9;
+            unicode-bidi: isolate;
         }
 
-        /* كارت المفردة الشامل */
-        .vocab-card {
-            background-color: #fff9fc;
-            border: 1.5px solid #f8abe4;
+        /* كارت المفردة - هادي بدون زحمة */
+        article.vocab-card {
+            background-color: var(--surface);
+            border: 1px solid var(--border-soft);
             border-radius: 18px;
+            padding: 16px;
             margin-bottom: 18px;
-            padding: 14px;
-            text-align: right;
+            box-shadow: 0 4px 16px rgba(168, 62, 125, 0.06);
         }
 
-        .card-header-title {
+        /* الكلمة الرئيسية فقط عليها مربع/هايلايت ناعم */
+        .card-title {
             display: flex;
-            justify-content: space-between;
             align-items: center;
-            background-color: #fce4ec;
-            padding: 8px 14px;
+            justify-content: space-between;
+            gap: 10px;
+            margin: 0 0 12px;
+            padding: 9px 12px;
+            background-color: #FBEBF4;
+            border: 1px solid var(--pink-3);
             border-radius: 12px;
-            margin-bottom: 14px;
-            border: 1px solid #f8abe4;
+        }
+
+        .card-title-right {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            min-width: 0;
+        }
+
+        .card-num {
+            width: 24px;
+            height: 24px;
+            border-radius: 7px;
+            background-color: var(--pink-1);
+            color: #FFFFFF;
+            font-size: 0.8rem;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
         }
 
         .main-ar {
-            font-weight: bold;
-            font-size: 1rem;
-            color: #333;
+            font-size: 1.02rem;
+            font-weight: 700;
+            color: var(--text-main);
         }
 
         .main-es {
             font-family: 'Playfair Display', serif;
-            font-weight: bold;
-            font-size: 1.1rem;
-            color: #d81b60;
+            font-weight: 600;
+            font-size: 1rem;
+            color: var(--accent-text);
             direction: ltr;
+            unicode-bidi: isolate;
+            flex-shrink: 0;
         }
 
-        /* قسم المرادف والجملة الخاص به */
-        .synonym-block {
-            background: #ffffff;
-            border: 1px solid #f3c2e7;
-            padding: 10px 12px;
-            border-radius: 12px;
-            margin-bottom: 10px;
+        /* المرادفات الفرعية هادية وبدون هايلايت */
+        .syn-row {
+            padding: 11px 2px;
+            border-bottom: 1px dashed #F1E1EA;
         }
 
-        .synonym-block:last-child {
-            margin-bottom: 0;
+        .syn-row:first-of-type {
+            padding-top: 4px;
         }
 
-        .syn-header {
+        .syn-row:last-of-type {
+            border-bottom: none;
+            padding-bottom: 2px;
+        }
+
+        .syn-top {
             display: flex;
-            justify-content: space-between;
             align-items: center;
-            margin-bottom: 6px;
-            border-bottom: 1px dashed #ffe4e9;
-            padding-bottom: 4px;
+            justify-content: space-between;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 7px;
         }
 
         .syn-word {
             font-family: 'Playfair Display', serif;
-            font-weight: bold;
-            font-size: 0.98rem;
-            color: #8e24aa;
+            font-weight: 600;
+            font-size: 0.99rem;
+            color: var(--text-main);
             direction: ltr;
+            unicode-bidi: isolate;
+            text-align: left;
         }
 
         .syn-desc {
-            font-size: 0.8rem;
-            color: #666;
-            background-color: #fff0f5;
-            padding: 2px 8px;
-            border-radius: 6px;
+            font-size: 0.74rem;
+            font-weight: 700;
+            color: #7C586D;
+            background-color: #FBEFF6;
+            padding: 3px 9px;
+            border-radius: 99px;
         }
 
-        .example-box {
-            margin-top: 6px;
+        .example-block {
+            background-color: var(--surface-soft);
+            border-left: 3px solid var(--pink-3);
+            border-radius: 10px;
+            padding: 8px 12px;
+            direction: ltr;
+            text-align: left;
         }
 
         .example-es {
-            font-family: 'Playfair Display', serif;
-            color: #d81b60;
-            direction: ltr;
             display: block;
-            font-size: 0.9rem;
-            font-weight: 600;
+            font-family: 'Playfair Display', serif;
+            font-size: 0.91rem;
+            line-height: 1.5;
+            color: var(--text-main);
         }
 
         .example-ar {
-            color: #444;
-            font-size: 0.82rem;
             display: block;
-            margin-top: 2px;
+            direction: rtl;
+            text-align: right;
+            font-family: 'Tajawal', sans-serif;
+            font-size: 0.84rem;
+            line-height: 1.55;
+            color: var(--text-muted);
+            margin-top: 3px;
         }
 
         /* أزرار التنقل */
-        .btn-container {
-            text-align: center;
-            margin-top: 22px;
+        .back-container {
             display: flex;
             flex-direction: column;
+            gap: 10px;
+            margin-top: 26px;
+        }
+
+        .btn-nav {
+            display: flex;
+            align-items: center;
+            justify-content: center;
             gap: 8px;
-        }
-
-        .back-btn {
-            display: inline-block;
-            padding: 9px 20px;
-            background-color: #EE69B8;
-            border: 1.5px solid #545454;
-            border-radius: 20px;
-            color: #000000;
+            width: 100%;
+            padding: 12px 16px;
+            border-radius: 16px;
             text-decoration: none;
-            font-size: 0.9rem;
-            font-weight: bold;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.08);
-            transition: 0.2s;
+            font-size: 0.95rem;
+            font-weight: 700;
+            background-color: rgba(255, 255, 255, 0.9);
+            border: 1px solid var(--pink-3);
+            color: var(--accent-text);
+            box-shadow: 0 2px 8px rgba(241, 104, 188, 0.08);
+            transition: transform 0.16s ease, border-color 0.16s ease;
         }
 
-        .back-btn-secondary {
-            background-color: #FDBBE3;
+        .btn-nav:hover {
+            transform: translateY(-2px);
+            border-color: var(--pink-1);
+        }
+
+        .btn-nav-primary {
+            background: linear-gradient(135deg, var(--pink-1), var(--pink-2));
+            color: #1F1F1F;
+            border: 1.5px solid #545454;
+            box-shadow: 0 3px 0 rgba(84, 84, 84, 0.14);
         }
     </style>
 </head>
 <body>
 
-    <div class="main-wrapper">
-        <div class="card-container">
-            
+    <main class="container">
+        <header class="page-header">
+            <span class="kicker">مفردات الإسبانية · Vocabulario</span>
             <h1>روابط الكلام والعبارات الشائعة</h1>
-            <div class="subtitle">Connectors & Phrases | Vocabulario</div>
+            <p class="subtitle">Connectors &amp; Phrases</p>
+            <div class="divider" aria-hidden="true"></div>
+        </header>
 
-            <!-- ==================== أولاً: الروابط والافتتاحيات ==================== -->
-            <div class="section-header">
-                <span class="section-title-ar">🔗 الروابط والافتتاحيات</span>
-                <span class="section-title-es">Conectores</span>
-            </div>
-
-            <!-- 1. En general -->
-            <div class="vocab-card">
-                <div class="card-header-title">
-                    <span class="main-ar">بشكل عام / عمومًا</span>
-                    <span class="main-es">En general</span>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">En general</span>
-                        <span class="syn-desc">بشكل عام</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">En general, los estudiantes entienden la lección.</span>
-                        <span class="example-ar">(بشكل عام، الطلاب يفهمون الدرس.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Por lo general</span>
-                        <span class="syn-desc">في العادة / عمومًا</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Por lo general, prefiero estudiar por la mañana.</span>
-                        <span class="example-ar">(في العادة، أفضل الدراسة صباحًا.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Generalmente</span>
-                        <span class="syn-desc">عمومًا / عادةً</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Generalmente, las tiendas abren a las nueve.</span>
-                        <span class="example-ar">(عمومًا، المتاجر تفتح في الساعة التاسعة.)</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 2. En realidad -->
-            <div class="vocab-card">
-                <div class="card-header-title">
-                    <span class="main-ar">في الحقيقة / في الواقع</span>
-                    <span class="main-es">En realidad</span>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">En realidad</span>
-                        <span class="syn-desc">في الحقيقة / في الواقع</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">En realidad, el tema es bastante sencillo.</span>
-                        <span class="example-ar">(في الحقيقة، الموضوع بسيط للغاية.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">De hecho</span>
-                        <span class="syn-desc">في الواقع / بالفعل</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">De hecho, ya terminamos todo el trabajo.</span>
-                        <span class="example-ar">(في الواقع، لقد أنهينا بالفعل كل العمل.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">En verdad</span>
-                        <span class="syn-desc">في الحقيقة / بحق</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">En verdad, la película fue muy emocionante.</span>
-                        <span class="example-ar">(في الحقيقة، كان الفيلم مشوقًا جدًا.)</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 3. Pero -->
-            <div class="vocab-card">
-                <div class="card-header-title">
-                    <span class="main-ar">لكن</span>
-                    <span class="main-es">Pero</span>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Pero</span>
-                        <span class="syn-desc">لكن</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Quiero salir, pero está lloviendo.</span>
-                        <span class="example-ar">(أريد الخروج، لكنها تمطر.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Sin embargo</span>
-                        <span class="syn-desc">مع ذلك / بيد أن (رسمي B1-C2)</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Estudió mucho; sin embargo, el examen fue difícil.</span>
-                        <span class="example-ar">(درس كثيرًا؛ مع ذلك، كان الامتحان صعبًا.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">No obstante</span>
-                        <span class="syn-desc">بالرغم من ذلك (أكاديمي)</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Tenía poco tiempo; no obstante, completó la tarea.</span>
-                        <span class="example-ar">(كان لديه وقت قليل؛ بالرغم من ذلك، أكمل المهمة.)</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- ==================== ثانياً: التحديد والدرجة ==================== -->
-            <div class="section-header">
-                <span class="section-title-ar">📊 التحديد والدرجة</span>
-                <span class="section-title-es">Grado y Cantidad</span>
-            </div>
-
-            <!-- 1. Un poco -->
-            <div class="vocab-card">
-                <div class="card-header-title">
-                    <span class="main-ar">قليلاً / شوية</span>
-                    <span class="main-es">Un poco</span>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Un poco</span>
-                        <span class="syn-desc">قليلاً</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Estoy un poco cansada hoy.</span>
-                        <span class="example-ar">(أنا متعبة قليلاً اليوم.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Algo</span>
-                        <span class="syn-desc">نوعاً ما / قليلاً</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">El ejercicio es algo complicado.</span>
-                        <span class="example-ar">(التمرين معقد نوعاً ما.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Ligeramente</span>
-                        <span class="syn-desc">بدرجة طفيفة (دقيق)</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">La temperatura bajó ligeramente esta noche.</span>
-                        <span class="example-ar">(انخفضت درجة الحرارة بدرجة طفيفة هذه الليلة.)</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 2. Muy bien -->
-            <div class="vocab-card">
-                <div class="card-header-title">
-                    <span class="main-ar">جيد جداً / ممتاز</span>
-                    <span class="main-es">Muy bien</span>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Muy bien</span>
-                        <span class="syn-desc">جيد جداً</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Has hecho el trabajo muy bien.</span>
-                        <span class="example-ar">(لقد قمت بالعمل بشكل جيد جداً.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Excelente</span>
-                        <span class="syn-desc">ممتاز / رائع</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Tu pronunciación en español es excelente.</span>
-                        <span class="example-ar">(نطقك بالإسبانية ممتاز.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Fantásticamente</span>
-                        <span class="syn-desc">بشكل رائع / مذهل</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">El equipo jugó fantásticamente hoy.</span>
-                        <span class="example-ar">(الفريق لعب بشكل رائع اليوم.)</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- أزرار التنقل -->
-            <div class="btn-container">
-                <a href="spanish-vocabulary.html" class="back-btn">🔄 العودة لجدول المفردات</a>
-                <a href="index.html" class="back-btn back-btn-secondary">🏠 الصفحة الرئيسية</a>
-            </div>
-
+        <!-- ==================== أولاً: الروابط والافتتاحيات ==================== -->
+        <div class="section-heading">
+            <span class="section-title-ar">الروابط والافتتاحيات</span>
+            <span class="section-title-es">Conectores</span>
         </div>
-    </div>
+
+        <!-- 1. En general -->
+        <article class="vocab-card">
+            <div class="card-title">
+                <div class="card-title-right">
+                    <span class="card-num">1</span>
+                    <span class="main-ar">بشكل عام / عمومًا</span>
+                </div>
+                <span class="main-es">En general</span>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">En general</span>
+                    <span class="syn-desc">بشكل عام</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">En general, los estudiantes entienden la lección.</span>
+                    <span class="example-ar">بشكل عام، الطلاب يفهمون الدرس.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Por lo general</span>
+                    <span class="syn-desc">في العادة / عمومًا</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Por lo general, prefiero estudiar por la mañana.</span>
+                    <span class="example-ar">في العادة، أفضل الدراسة صباحًا.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Generalmente</span>
+                    <span class="syn-desc">عمومًا / عادةً</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Generalmente, las tiendas abren a las nueve.</span>
+                    <span class="example-ar">عمومًا، المتاجر تفتح في الساعة التاسعة.</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- 2. En realidad -->
+        <article class="vocab-card">
+            <div class="card-title">
+                <div class="card-title-right">
+                    <span class="card-num">2</span>
+                    <span class="main-ar">في الحقيقة / في الواقع</span>
+                </div>
+                <span class="main-es">En realidad</span>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">En realidad</span>
+                    <span class="syn-desc">في الحقيقة / في الواقع</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">En realidad, el tema es bastante sencillo.</span>
+                    <span class="example-ar">في الحقيقة، الموضوع بسيط للغاية.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">De hecho</span>
+                    <span class="syn-desc">في الواقع / بالفعل</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">De hecho, ya terminamos todo el trabajo.</span>
+                    <span class="example-ar">في الواقع، لقد أنهينا بالفعل كل العمل.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">En verdad</span>
+                    <span class="syn-desc">في الحقيقة / بحق</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">En verdad, la película fue muy emocionante.</span>
+                    <span class="example-ar">في الحقيقة، كان الفيلم مشوقًا جدًا.</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- 3. Pero -->
+        <article class="vocab-card">
+            <div class="card-title">
+                <div class="card-title-right">
+                    <span class="card-num">3</span>
+                    <span class="main-ar">لكن</span>
+                </div>
+                <span class="main-es">Pero</span>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Pero</span>
+                    <span class="syn-desc">لكن</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Quiero salir, pero está lloviendo.</span>
+                    <span class="example-ar">أريد الخروج، لكنها تمطر.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Sin embargo</span>
+                    <span class="syn-desc">مع ذلك / بيد أن (رسمي B1-C2)</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Estudió mucho; sin embargo, el examen fue difícil.</span>
+                    <span class="example-ar">درس كثيرًا؛ مع ذلك، كان الامتحان صعبًا.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">No obstante</span>
+                    <span class="syn-desc">بالرغم من ذلك (أكاديمي)</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Tenía poco tiempo; no obstante, completó la tarea.</span>
+                    <span class="example-ar">كان لديه وقت قليل؛ بالرغم من ذلك، أكمل المهمة.</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- ==================== ثانياً: التحديد والدرجة ==================== -->
+        <div class="section-heading">
+            <span class="section-title-ar">التحديد والدرجة</span>
+            <span class="section-title-es">Grado y Cantidad</span>
+        </div>
+
+        <!-- 1. Un poco -->
+        <article class="vocab-card">
+            <div class="card-title">
+                <div class="card-title-right">
+                    <span class="card-num">1</span>
+                    <span class="main-ar">قليلاً / شوية</span>
+                </div>
+                <span class="main-es">Un poco</span>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Un poco</span>
+                    <span class="syn-desc">قليلاً</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Estoy un poco cansada hoy.</span>
+                    <span class="example-ar">أنا متعبة قليلاً اليوم.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Algo</span>
+                    <span class="syn-desc">نوعاً ما / قليلاً</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">El ejercicio es algo complicado.</span>
+                    <span class="example-ar">التمرين معقد نوعاً ما.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Ligeramente</span>
+                    <span class="syn-desc">بدرجة طفيفة (دقيق)</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">La temperatura bajó ligeramente esta noche.</span>
+                    <span class="example-ar">انخفضت درجة الحرارة بدرجة طفيفة هذه الليلة.</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- 2. Muy bien -->
+        <article class="vocab-card">
+            <div class="card-title">
+                <div class="card-title-right">
+                    <span class="card-num">2</span>
+                    <span class="main-ar">جيد جداً / ممتاز</span>
+                </div>
+                <span class="main-es">Muy bien</span>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Muy bien</span>
+                    <span class="syn-desc">جيد جداً</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Has hecho el trabajo muy bien.</span>
+                    <span class="example-ar">لقد قمت بالعمل بشكل جيد جداً.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Excelente</span>
+                    <span class="syn-desc">ممتاز / رائع</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Tu pronunciación en español es excelente.</span>
+                    <span class="example-ar">نطقك بالإسبانية ممتاز.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Fantásticamente</span>
+                    <span class="syn-desc">بشكل رائع / مذهل</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">El equipo jugó fantásticamente hoy.</span>
+                    <span class="example-ar">الفريق لعب بشكل رائع اليوم.</span>
+                </div>
+            </div>
+        </article>
+
+        <nav class="back-container" aria-label="التنقل">
+            <a href="spanish-vocabulary.html" class="btn-nav btn-nav-primary">
+                <span aria-hidden="true">→</span>
+                <span>العودة لجدول المفردات</span>
+            </a>
+            <a href="index.html" class="btn-nav">
+                <span aria-hidden="true">→</span>
+                <span>الصفحة الرئيسية</span>
+            </a>
+        </nav>
+    </main>
 
 </body>
 </html>
