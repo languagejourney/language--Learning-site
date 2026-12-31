@@ -1,196 +1,402 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WBZH2BVR73"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
 
-    <!-- تحسينات SEO لصفحة الدرس الأول: الأبجدية والنطق الصحيح -->
+      gtag('config', 'G-WBZH2BVR73');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
     <title>الدرس الأول: الأبجدية والنطق الصحيح في اللغة الإسبانية | My Language Journal</title>
     <meta name="description" content="شرح كامل وحصري لأبجدية اللغة الإسبانية والأحرف الـ 27، قواعد نطق أحرف العلة، النبرة (Acento)، وملاحظات النطق الهامة للمبتدئين.">
     <meta name="keywords" content="الأبجدية الإسبانية, نطق الحروف الإسبانية, قواعد النطق الإسبانية, تعلم الإسبانية للمبتدئين, El Acento, My Language Journal">
     <meta name="author" content="My Language Journal">
 
-    <!-- استدعاء الخطوط المطلوبة -->
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&family=Amiri:ital@1&display=swap" rel="stylesheet">
-    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+
     <style>
+        :root {
+            --bg-top: #FFF5FA;
+            --bg-bottom: #FFFFFF;
+            --surface: #FFFFFF;
+            --surface-soft: #FDF8FB;
+            --border-soft: #F0DAE6;
+            --pink-1: #F168BC;
+            --pink-2: #EF8BC8;
+            --pink-3: #FDBBE3;
+            --pink-4: #F4CFE5;
+            --accent-text: #A83E7D;
+            --text-main: #2E2A2D;
+            --text-muted: #6C6268;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
         body, html {
             margin: 0;
             padding: 0;
             width: 100%;
             min-height: 100vh;
+            min-height: 100svh;
+            min-height: 100dvh;
+        }
+
+        body {
             display: flex;
-            justify-content: center;
+            flex-direction: column;
             align-items: center;
-            background: linear-gradient(135deg, #fff0f5, #ffe4e9);
-            font-family: 'Playfair Display', serif;
+            background: linear-gradient(160deg, var(--bg-top) 0%, #FFFBFD 55%, var(--bg-bottom) 100%);
+            color: var(--text-main);
+            font-family: 'Tajawal', sans-serif;
+            padding: 34px 20px max(34px, env(safe-area-inset-bottom));
+            overflow-x: hidden;
         }
 
-        .main-wrapper {
-            width: 90%;
-            max-width: 420px;
-            padding: 20px 0;
-            display: flex;
-            justify-content: center;
-        }
-
-        /* الإطار الخارجي الرئيسي للموقع */
-        .card-container {
+        main.container {
             width: 100%;
-            background-color: #ffffff;
-            border: 1.5px solid #545454;
-            border-radius: 24px;
-            padding: 25px 18px;
-            box-sizing: border-box;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+            max-width: 480px;
+        }
+
+        /* العنوان */
+        header.page-header {
             text-align: center;
-            max-height: 88vh;
-            overflow-y: auto;
-            scrollbar-width: none;
+            margin-bottom: 22px;
         }
 
-        .card-container::-webkit-scrollbar {
-            display: none;
+        .kicker {
+            display: inline-block;
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: var(--accent-text);
+            background-color: #FCECF5;
+            padding: 4px 12px;
+            border-radius: 99px;
+            margin-bottom: 10px;
         }
 
-        /* عنوان الدرس الرئيسي */
         h1 {
-            font-family: 'Playfair Display', cursive, serif;
-            font-size: 1.8rem;
-            color: #545454;
-            margin-top: 5px;
-            margin-bottom: 5px;
-            font-weight: 600;
-            line-height: 1.3;
+            font-size: clamp(1.5rem, 6vw, 1.85rem);
+            font-weight: 700;
+            color: var(--text-main);
+            margin: 0;
+            line-height: 1.35;
         }
 
         .subtitle {
             font-family: 'Playfair Display', serif;
             font-style: italic;
-            color: #EE69B8;
-            font-size: 1.15rem;
-            margin-top: 0;
-            margin-bottom: 20px;
+            font-size: 0.96rem;
+            color: var(--text-muted);
+            margin: 6px 0 0;
+            direction: ltr;
         }
 
-        /* بطاقة الملاحظات والمعلومات */
+        .divider {
+            width: 48px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--pink-3), var(--pink-1), var(--pink-3));
+            border-radius: 99px;
+            margin: 14px auto 0;
+        }
+
+        /* بطاقة المقدمة والملاحظات */
         .info-card {
-            background-color: #ffffff;
-            border: 1.5px solid #f6a0dd;
+            background-color: var(--surface);
+            border: 1px solid var(--border-soft);
             border-radius: 16px;
             padding: 14px 16px;
-            margin-bottom: 20px;
+            margin-bottom: 18px;
             text-align: right;
-            box-shadow: 0 2px 8px rgba(238, 105, 184, 0.08);
+            box-shadow: 0 4px 16px rgba(168, 62, 125, 0.05);
+            font-size: 0.94rem;
+            line-height: 1.75;
+            color: var(--text-main);
         }
 
         .info-card p {
-            margin: 0;
-            color: #444444;
-            font-size: 0.95rem;
-            line-height: 1.7;
+            margin: 0 0 8px;
         }
 
-        /* عناوين الفصول والأقسام بداخل مستطيلات وردية */
-        .section-badge {
-            display: inline-block;
-            background-color: #EE69B8;
-            color: #ffffff;
-            padding: 8px 22px;
-            border-radius: 12px;
-            font-size: 1.05rem;
-            font-weight: bold;
-            border: 1.5px solid #545454;
-            margin-top: 15px;
-            margin-bottom: 15px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        .info-card p:last-child {
+            margin-bottom: 0;
         }
 
-        /* تنسيق الجداول */
-        .custom-table {
-            width: 100%;
-            border-collapse: separate;
-            border-spacing: 0;
-            border: 1.5px solid #545454;
-            border-radius: 16px;
+        .info-card strong {
+            color: var(--accent-text);
+        }
+
+        .info-card .es-inline {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            direction: ltr;
+            unicode-bidi: isolate;
+            color: var(--accent-text);
+        }
+
+        .soft-divider {
+            border: 0;
+            border-top: 1px dashed var(--border-soft);
+            margin: 10px 0;
+        }
+
+        /* عنوان القسم - متناسق وهادي */
+        .section-heading {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin: 26px 0 14px;
+            padding-bottom: 8px;
+            border-bottom: 1.5px solid var(--pink-3);
+        }
+
+        .section-title-ar {
+            font-size: 1.04rem;
+            font-weight: 700;
+            color: var(--text-main);
+        }
+
+        .section-title-es {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--accent-text);
+            direction: ltr;
+            unicode-bidi: isolate;
+        }
+
+        /* جدول الأبجدية */
+        .table-card {
+            background-color: var(--surface);
+            border: 1px solid var(--border-soft);
+            border-radius: 18px;
             overflow: hidden;
-            margin-bottom: 20px;
-            background-color: #ffffff;
+            box-shadow: 0 4px 16px rgba(168, 62, 125, 0.05);
+            margin-bottom: 18px;
         }
 
-        .custom-table th {
-            background-color: #F17FC7;
-            color: #000000;
-            padding: 10px;
-            font-size: 1rem;
-            border-bottom: 1.5px solid #545454;
-            font-weight: bold;
+        .alpha-table {
+            width: 100%;
+            border-collapse: collapse;
         }
 
-        .custom-table td {
-            padding: 8px 10px;
-            border-bottom: 1px solid #f0f0f0;
-            font-size: 0.92rem;
-            color: #333;
+        .alpha-table th {
+            background-color: #FBEBF4;
+            color: var(--accent-text);
+            padding: 11px 12px;
+            font-size: 0.88rem;
+            font-weight: 700;
+            border-bottom: 1px solid var(--pink-3);
             text-align: center;
         }
 
-        .custom-table tr:last-child td {
+        .alpha-table td {
+            padding: 9px 12px;
+            border-bottom: 1px solid #F6E9F0;
+            font-size: 0.9rem;
+            color: var(--text-main);
+            text-align: center;
+        }
+
+        .alpha-table tr:last-child td {
             border-bottom: none;
         }
 
-        .letter-span {
-            font-weight: bold;
-            color: #EE69B8;
+        .alpha-table tr.special-letter {
+            background-color: #FDF3F8;
+        }
+
+        .letter-cell {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
             font-size: 1.05rem;
+            color: var(--accent-text);
+            direction: ltr;
+            unicode-bidi: isolate;
         }
 
-        /* قائمة النطق بطريقة المنشورات المصممة */
-        .rule-item {
-            background-color: #fff8fc;
-            border-right: 4px solid #EE69B8;
-            border-top: 1px solid #eee;
-            border-left: 1px solid #eee;
-            border-bottom: 1px solid #eee;
-            border-radius: 8px;
-            padding: 10px 12px;
-            margin-bottom: 10px;
-            text-align: right;
-            font-size: 0.92rem;
-            line-height: 1.6;
+        .letter-name {
+            color: var(--text-muted);
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 0.86rem;
+            direction: ltr;
+            unicode-bidi: isolate;
         }
 
-        .rule-item strong {
-            color: #EE69B8;
-        }
-
-        .rule-item em {
-            color: #d81b60;
-            font-style: normal;
-            font-weight: bold;
-        }
-
-        /* البطاقات التفاعلية أسفل الدرس */
-        .cards-wrapper {
+        /* بطاقة أحرف العلة */
+        .vowels-row {
             display: flex;
-            flex-wrap: wrap;
             justify-content: center;
+            gap: 8px;
+            margin: 10px 0 12px;
+            direction: ltr;
+        }
+
+        .vowel-pill {
+            width: 42px;
+            height: 42px;
+            border-radius: 12px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            font-size: 1.15rem;
+        }
+
+        .vowel-strong {
+            background-color: #FBEBF4;
+            border: 1px solid var(--pink-3);
+            color: var(--accent-text);
+        }
+
+        .vowel-weak {
+            background-color: var(--surface-soft);
+            border: 1px solid var(--border-soft);
+            color: var(--text-main);
+        }
+
+        /* بطاقات قواعد النطق */
+        .rule-card {
+            background-color: var(--surface);
+            border: 1px solid var(--border-soft);
+            border-radius: 16px;
+            padding: 13px 14px;
+            margin-bottom: 12px;
+            box-shadow: 0 3px 12px rgba(168, 62, 125, 0.04);
+        }
+
+        .rule-header {
+            display: flex;
+            align-items: center;
             gap: 10px;
-            margin-top: 20px;
-            margin-bottom: 15px;
+            margin-bottom: 8px;
+            padding: 6px 10px;
+            background-color: #FBEBF4;
+            border: 1px solid var(--pink-3);
+            border-radius: 10px;
+        }
+
+        .rule-badge {
+            min-width: 34px;
+            height: 26px;
+            padding: 0 8px;
+            border-radius: 7px;
+            background-color: var(--pink-1);
+            color: #FFFFFF;
+            font-family: 'Playfair Display', serif;
+            font-size: 0.88rem;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            direction: ltr;
+            flex-shrink: 0;
+        }
+
+        .rule-title {
+            font-size: 0.96rem;
+            font-weight: 700;
+            color: var(--text-main);
+        }
+
+        .rule-body {
+            font-size: 0.91rem;
+            line-height: 1.72;
+            color: var(--text-main);
+            margin: 0;
+        }
+
+        .rule-note {
+            margin-top: 8px;
+            padding: 8px 10px;
+            background-color: var(--surface-soft);
+            border-right: 3px solid var(--pink-3);
+            border-radius: 8px;
+            font-size: 0.85rem;
+            line-height: 1.65;
+            color: var(--text-muted);
+        }
+
+        .example-es {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            color: var(--accent-text);
+            direction: ltr;
+            unicode-bidi: isolate;
+        }
+
+        /* مقارنة Sí / Si */
+        .compare-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .compare-box {
+            background-color: var(--surface-soft);
+            border: 1px solid var(--border-soft);
+            border-radius: 12px;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .compare-word {
+            display: block;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--accent-text);
+            direction: ltr;
+        }
+
+        .compare-meaning {
+            display: block;
+            font-size: 0.84rem;
+            color: var(--text-muted);
+            margin-top: 2px;
+        }
+
+        /* بطاقات المراجعة التفاعلية */
+        .flashcards-hint {
+            text-align: center;
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            margin: 0 0 12px;
+        }
+
+        .cards-wrapper {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+            margin-bottom: 18px;
         }
 
         .card-container-flip {
-            perspective: 1000px;
-            width: 75px;
-            height: 75px;
+            perspective: 900px;
+            height: 82px;
         }
 
         .card-flip {
             position: relative;
             width: 100%;
             height: 100%;
-            text-align: center;
             transition: transform 0.5s ease;
             transform-style: preserve-3d;
             cursor: pointer;
@@ -202,232 +408,359 @@
 
         .card-front, .card-back {
             position: absolute;
-            width: 100%;
-            height: 100%;
+            inset: 0;
             backface-visibility: hidden;
             display: flex;
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            border-radius: 12px;
-            border: 1.5px solid #545454;
-            padding: 4px;
-            box-sizing: border-box;
-        }
-
-        .card-front { 
-            background-color: #F8ABE4; 
-            color: #000000; 
-            font-size: 16px; 
-            font-weight: bold; 
-        }
-
-        .card-back { 
-            background-color: #FDD7FC; 
-            color: #000000; 
-            transform: rotateY(180deg); 
-            font-size: 10px;
+            border-radius: 14px;
+            padding: 6px;
             text-align: center;
-            font-weight: bold;
+        }
+
+        .card-front {
+            background-color: #FBEBF4;
+            border: 1px solid var(--pink-3);
+            color: var(--accent-text);
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            font-weight: 600;
+            direction: ltr;
+        }
+
+        .card-back {
+            background-color: var(--pink-2);
+            border: 1px solid var(--pink-1);
+            color: #2B1221;
+            transform: rotateY(180deg);
+            font-size: 0.74rem;
+            font-weight: 700;
+            line-height: 1.35;
         }
 
         /* رابط الفيديو */
-        .video-link {
-            margin-top: 15px;
-            margin-bottom: 15px;
-        }
-
-        .video-link a {
-            color: #EE69B8;
-            font-weight: bold;
+        .video-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+            padding: 12px 16px;
+            margin: 18px 0 10px;
+            background-color: #FCECF5;
+            border: 1px dashed var(--pink-1);
+            border-radius: 16px;
+            color: var(--accent-text);
             text-decoration: none;
-            background-color: #fff0f8;
-            padding: 8px 16px;
-            border-radius: 20px;
-            border: 1px dashed #EE69B8;
-            display: inline-block;
-            font-size: 0.9rem;
+            font-size: 0.93rem;
+            font-weight: 700;
+            transition: background-color 0.16s ease, transform 0.16s ease;
         }
 
-        /* زر العودة */
-        .back-btn {
-            margin-top: 15px;
-            display: inline-block;
-            padding: 9px 22px;
-            background-color: #EE69B8;
-            border: 1.5px solid #545454;
-            border-radius: 20px;
-            color: #000000;
+        .video-btn:hover {
+            background-color: #F8DEEC;
+            transform: translateY(-2px);
+        }
+
+        /* أزرار التنقل */
+        .back-container {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 18px;
+        }
+
+        .btn-nav {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+            padding: 12px 16px;
+            border-radius: 16px;
             text-decoration: none;
             font-size: 0.95rem;
-            font-weight: bold;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+            font-weight: 700;
+            background-color: rgba(255, 255, 255, 0.9);
+            border: 1px solid var(--pink-3);
+            color: var(--accent-text);
+            box-shadow: 0 2px 8px rgba(241, 104, 188, 0.08);
+            transition: transform 0.16s ease, border-color 0.16s ease;
+        }
+
+        .btn-nav:hover {
+            transform: translateY(-2px);
+            border-color: var(--pink-1);
+        }
+
+        .btn-nav-primary {
+            background: linear-gradient(135deg, var(--pink-1), var(--pink-2));
+            color: #1F1F1F;
+            border: 1.5px solid #545454;
+            box-shadow: 0 3px 0 rgba(84, 84, 84, 0.14);
+        }
+
+        @media (max-width: 380px) {
+            .cards-wrapper {
+                grid-template-columns: repeat(2, 1fr);
+            }
         }
     </style>
 </head>
 <body>
 
-    <div class="main-wrapper">
-        <div class="card-container">
-            
-            <h1>الدرس الأول: الأبجدية والنطق الصحيح</h1>
-            <div class="subtitle">Capítulo 1: Fundamentos y Pronunciación</div>
-            
-            <!-- مقدمة الدرس في كارت لطيف -->
-            <div class="info-card">
-                <p>تتكون اللغة الإسبانية من <strong>27 حرفًا</strong>، والأبجدية الإسبانية تشبه الإنجليزية تمامًا، باستثناء حرف واحد إضافي مُميز جدًا وهو حرف <strong>(Ñ)</strong>.</p>
-            </div>
+    <main class="container">
+        <header class="page-header">
+            <span class="kicker">الأساسيات · الدرس الأول</span>
+            <h1>الأبجدية والنطق الصحيح</h1>
+            <p class="subtitle">Capítulo 1: Alfabeto y Pronunciación</p>
+            <div class="divider" aria-hidden="true"></div>
+        </header>
 
-            <!-- عنوان قسم الأبجدية -->
-            <div class="section-badge">1. الأبجدية الإسبانية</div>
+        <div class="info-card">
+            <p>تتكون الأبجدية الإسبانية من <strong>27 حرفًا</strong>، وتشبه الإنجليزية تقريبًا باستثناء حرف واحد مميز جدًا هو حرف <span class="es-inline">Ñ ñ</span>.</p>
+        </div>
 
-            <!-- جدول الحروف للنظام والجمالية -->
-            <table class="custom-table">
+        <!-- 1. الأبجدية الإسبانية -->
+        <div class="section-heading">
+            <span class="section-title-ar">1. الأبجدية الإسبانية</span>
+            <span class="section-title-es">El Alfabeto</span>
+        </div>
+
+        <div class="table-card">
+            <table class="alpha-table">
                 <thead>
                     <tr>
                         <th>الحرف</th>
-                        <th>النطق بالعربية</th>
+                        <th>اسمه بالإسبانية</th>
+                        <th>النطق التقريبي</th>
                     </tr>
                 </thead>
                 <tbody>
-                    <tr><td class="letter-span">Aa</td><td>آ</td></tr>
-                    <tr><td class="letter-span">Bb</td><td>بي</td></tr>
-                    <tr><td class="letter-span">Cc</td><td>ثي أو سي</td></tr>
-                    <tr><td class="letter-span">Dd</td><td>دي</td></tr>
-                    <tr><td class="letter-span">Ee</td><td>إي</td></tr>
-                    <tr><td class="letter-span">Ff</td><td>إف</td></tr>
-                    <tr><td class="letter-span">Gg</td><td>خِي</td></tr>
-                    <tr><td class="letter-span">Hh</td><td>إيتشي</td></tr>
-                    <tr><td class="letter-span">Ii</td><td>إي</td></tr>
-                    <tr><td class="letter-span">Jj</td><td>خوتا</td></tr>
-                    <tr><td class="letter-span">Kk</td><td>كا</td></tr>
-                    <tr><td class="letter-span">Ll</td><td>إي</td></tr>
-                    <tr><td class="letter-span">Mm</td><td>إيمي</td></tr>
-                    <tr><td class="letter-span">Nn</td><td>إيني</td></tr>
-                    <tr><td class="letter-span">Ññ</td><td>إيني (بنفخة هوائية)</td></tr>
-                    <tr><td class="letter-span">Oo</td><td>أو</td></tr>
-                    <tr><td class="letter-span">Pp</td><td>بي (نفخة هوائية قوية)</td></tr>
-                    <tr><td class="letter-span">Qq</td><td>كو</td></tr>
-                    <tr><td class="letter-span">Rr</td><td>إيري</td></tr>
-                    <tr><td class="letter-span">Ss</td><td>إيسي</td></tr>
-                    <tr><td class="letter-span">Tt</td><td>تِي</td></tr>
-                    <tr><td class="letter-span">Uu</td><td>وو</td></tr>
-                    <tr><td class="letter-span">Vv</td><td>أوبيه</td></tr>
-                    <tr><td class="letter-span">Ww</td><td>أوبيه دوبل</td></tr>
-                    <tr><td class="letter-span">Xx</td><td>إيكس</td></tr>
-                    <tr><td class="letter-span">Yy</td><td>إي غريغا</td></tr>
-                    <tr><td class="letter-span">Zz</td><td>ثيتا أو سيتا</td></tr>
+                    <tr><td class="letter-cell">Aa</td><td class="letter-name">a</td><td>آ</td></tr>
+                    <tr><td class="letter-cell">Bb</td><td class="letter-name">be</td><td>بي</td></tr>
+                    <tr><td class="letter-cell">Cc</td><td class="letter-name">ce</td><td>ثي (إسبانيا) / سي (أمريكا اللاتينية)</td></tr>
+                    <tr><td class="letter-cell">Dd</td><td class="letter-name">de</td><td>دي</td></tr>
+                    <tr><td class="letter-cell">Ee</td><td class="letter-name">e</td><td>إي (مفتوحة)</td></tr>
+                    <tr><td class="letter-cell">Ff</td><td class="letter-name">efe</td><td>إيفي</td></tr>
+                    <tr><td class="letter-cell">Gg</td><td class="letter-name">ge</td><td>خي</td></tr>
+                    <tr><td class="letter-cell">Hh</td><td class="letter-name">hache</td><td>آتشي (صامت داخل الكلمات)</td></tr>
+                    <tr><td class="letter-cell">Ii</td><td class="letter-name">i</td><td>إي (مكسورة)</td></tr>
+                    <tr><td class="letter-cell">Jj</td><td class="letter-name">jota</td><td>خوتا</td></tr>
+                    <tr><td class="letter-cell">Kk</td><td class="letter-name">ka</td><td>كا</td></tr>
+                    <tr><td class="letter-cell">Ll</td><td class="letter-name">ele</td><td>إيلي</td></tr>
+                    <tr><td class="letter-cell">Mm</td><td class="letter-name">eme</td><td>إيمي</td></tr>
+                    <tr><td class="letter-cell">Nn</td><td class="letter-name">ene</td><td>إيني</td></tr>
+                    <tr class="special-letter"><td class="letter-cell">Ññ</td><td class="letter-name">eñe</td><td>إينيي (حرف مميز)</td></tr>
+                    <tr><td class="letter-cell">Oo</td><td class="letter-name">o</td><td>أو</td></tr>
+                    <tr><td class="letter-cell">Pp</td><td class="letter-name">pe</td><td>بي (بدون نفخة هواء قوية)</td></tr>
+                    <tr><td class="letter-cell">Qq</td><td class="letter-name">cu</td><td>كو</td></tr>
+                    <tr><td class="letter-cell">Rr</td><td class="letter-name">erre</td><td>إيري</td></tr>
+                    <tr><td class="letter-cell">Ss</td><td class="letter-name">ese</td><td>إيسي</td></tr>
+                    <tr><td class="letter-cell">Tt</td><td class="letter-name">te</td><td>تي</td></tr>
+                    <tr><td class="letter-cell">Uu</td><td class="letter-name">u</td><td>أو (مضمومة)</td></tr>
+                    <tr><td class="letter-cell">Vv</td><td class="letter-name">uve</td><td>أوبيه</td></tr>
+                    <tr><td class="letter-cell">Ww</td><td class="letter-name">uve doble</td><td>أوبيه دوبلي</td></tr>
+                    <tr><td class="letter-cell">Xx</td><td class="letter-name">equis</td><td>إيكيس</td></tr>
+                    <tr><td class="letter-cell">Yy</td><td class="letter-name">ye / i griega</td><td>يي / إي غريغا</td></tr>
+                    <tr><td class="letter-cell">Zz</td><td class="letter-name">zeta</td><td>ثيتا / سيتا</td></tr>
                 </tbody>
             </table>
-
-            <!-- أحرف العلة -->
-            <div class="section-badge">2. أحرف العلة (Las Vocales)</div>
-
-            <div class="info-card">
-                <p>في الإسبانية، أحرف العلة هيَ المُحرك الأساسي للغة، وتضم 5 أحرف أساسية (<strong>U, O, I, E, A</strong>) وتتقسم إلى قسمين لتسهيل فهم القاعدة:</p>
-                <hr style="border:0; border-top:1px dashed #EE69B8; margin: 10px 0;">
-                <p>• <strong>أحرف علة ضعيفة (مُغلقة):</strong> U, I <small>(كالضمة والكسرة في العربية)</small>.</p>
-                <p>• <strong>أحرف علة قوية (مفتوحة):</strong> A, O, E <small>(كالفتحة في العربية)</small>.</p>
-            </div>
-
-            <!-- ملاحظات النطق المهمة -->
-            <div class="section-badge">3. مُلاحظات نطق مُهمة (Notas)</div>
-
-            <div class="rule-item">
-                <strong>• حرف C:</strong> يُنطق (ث) إذا جاء بعدهُ (E, I) مثل <em>Gracias</em>، أو <em>Cero</em>. ويُنطق (ك) إذا جاء بعده (A, O, U) أو في نهاية الكلمة مثل <em>Casa</em>، أو <em>Coche</em>. ويُنطق (كث) إذا تكرر (cc) مثل <em>Acción</em>.
-            </div>
-
-            <div class="rule-item">
-                <strong>• حرف G:</strong> يُنطق (خ) إذا جاء بعدهُ (E, I) مثل <em>Gente</em>، أو <em>Gimnasio</em>. ويُنطق (گ) إذا جاء بعده (A, O, U) مثل <em>Gato</em>، أو <em>Gol</em>.<br>
-                <small style="color:#666;">* ملاحظة مهمة: إذا جاء التركيب (Gü) قبل (e, i) فإن حرف (u) لا يُنطق، وظيفته فقط حماية G ليبقى ناطقاً بالصوت (گ) مثل <em>Guerra</em>، أو <em>Guitarra</em>.</small>
-            </div>
-
-            <div class="rule-item">
-                <strong>• حرف H:</strong> حرف صامت 100% لا يُلفظ أبداً مثل <em>Hotel</em>، أو <em>Hola</em>. استثناء وحيد، إذا سبقه حرف C ليصبح (ch) يُنطق (تش) مثل <em>Leche</em>، أو <em>Chico</em>.
-            </div>
-
-            <div class="rule-item">
-                <strong>• حرف Q:</strong> لا يأتي بمفردهُ أبداً، بل يأتي متبوعاً بحرف U ثم حرف علة (إما E أو I) وفي هذه الحالة يكون U صامتاً تماماً وينطق التركيب (ك) مثل <em>¿Qué?</em>، أو <em>Quiero</em>.
-            </div>
-
-            <div class="rule-item">
-                <strong>• حرف Ñ:</strong> يُنطق (ني) مُدمجة (دمج النون والياء سريعاً) مثل <em>Niño</em>.
-            </div>
-
-            <div class="rule-item">
-                <strong>• حرف LL:</strong> يُنطق (ي) مثل <em>Calle</em>.
-            </div>
-
-            <div class="rule-item">
-                <strong>• حرف V:</strong> يُنطق تماماً مثل حرف الباء الخفيفة (ب) مثل <em>Vida</em>، أو <em>Vino</em>.
-            </div>
-
-            <div class="rule-item">
-                <strong>• الحرف المركب Ch:</strong> يُعامل كأنه حرف واحد في النطق، يُنطق (تش) مثل <em>Leche</em>، أو <em>Chico</em>.
-            </div>
-
-            <div class="rule-item">
-                <strong>• حرف D:</strong> يُنطق (د) صريحة ومشددة إذا جاء في بداية الكلمة أو بعد حرفي N,L مثل <em>Día</em>، أو <em>Andar</em>. ويُنطق بصوت ناعم ومخفف جدًا يشبه حرف (ذ) إذا جاء بين حرفين متحركين أو في نهاية الكلمة مثل <em>Ciudad</em>.
-            </div>
-
-            <div class="rule-item">
-                <strong>• RR الحرف المُكرر:</strong> يُنطق راء مُشددة وقوية (مع اهتزاز اللسان) مثل <em>Perro</em>.
-            </div>
-
-            <div class="rule-item">
-                <strong>• NN الحرف المُكرر:</strong> يُنطق نون عادية مشددة قليلًا مثل <em>Conexión</em>.
-            </div>
-
-            <!-- النبرة والأكسنت -->
-            <div class="section-badge">4. النبرة أو الشدة الذكية (El Acento)</div>
-
-            <div class="info-card">
-                <p>هيَ الخط الصغير الذي يوضع فوق أحرف العلة فقط بالشكل التالي: (á, é, í, ó, ú). تفيد في الضغط بنبرة الصوت على هذا الحرف أثناء نطق الكلمة. أحيانًا يتغير معنى الكلمة تمامًا، مثل:</p>
-                <hr style="border:0; border-top:1px dashed #EE69B8; margin: 10px 0;">
-                <p>• <strong>Sí</strong> (مع أكسنت): تعني (نعم).</p>
-                <p>• <strong>Si</strong> (بدون أكسنت): تعني (إذا / لو).</p>
-            </div>
-
-            <!-- البطاقات التفاعلية -->
-            <div class="cards-wrapper">
-                <div class="card-container-flip">
-                    <div class="card-flip" onclick="this.classList.toggle('is-flipped')">
-                        <div class="card-front">Ñ</div>
-                        <div class="card-back">حرف مميز<br>ينطق (ني)</div>
-                    </div>
-                </div>
-                <div class="card-container-flip">
-                    <div class="card-flip" onclick="this.classList.toggle('is-flipped')">
-                        <div class="card-front">D</div>
-                        <div class="card-back">Andar<br>(يمشي)</div>
-                    </div>
-                </div>
-                <div class="card-container-flip">
-                    <div class="card-flip" onclick="this.classList.toggle('is-flipped')">
-                        <div class="card-front">RR</div>
-                        <div class="card-back">Perro<br>اهتزاز لسان</div>
-                    </div>
-                </div>
-                <div class="card-container-flip">
-                    <div class="card-flip" onclick="this.classList.toggle('is-flipped')">
-                        <div class="card-front">Sí</div>
-                        <div class="card-back">بأكسنت<br>تعني (نعم)</div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- رابط الفيديو -->
-            <div class="video-link">
-                <a href="https://youtube.com/shorts/gq-0eYmRoPE?si=i02sRx5zGxMFZ0St" target="_blank">🎬 فيديو مُمتع لتعلم نطق الأحرف</a>
-            </div>
-
-            <!-- زر العودة -->
-            <div>
-                <a href="fundamentos.html" class="back-btn">🔄 العودة للأساسيات</a>
-            </div>
-
         </div>
-    </div>
+
+        <!-- 2. أحرف العلة -->
+        <div class="section-heading">
+            <span class="section-title-ar">2. أحرف العلة</span>
+            <span class="section-title-es">Las Vocales</span>
+        </div>
+
+        <div class="info-card">
+            <p>أحرف العلة الخمسة هي المحرك الأساسي لنطق الكلمة في الإسبانية، وتُقسم إلى نوعين:</p>
+            <div class="vowels-row" aria-label="أحرف العلة">
+                <span class="vowel-pill vowel-strong">A</span>
+                <span class="vowel-pill vowel-strong">E</span>
+                <span class="vowel-pill vowel-strong">O</span>
+                <span class="vowel-pill vowel-weak">I</span>
+                <span class="vowel-pill vowel-weak">U</span>
+            </div>
+            <hr class="soft-divider">
+            <p>• <strong>قوية (مفتوحة):</strong> <span class="es-inline">A, E, O</span></p>
+            <p>• <strong>ضعيفة (مغلقة):</strong> <span class="es-inline">I, U</span></p>
+        </div>
+
+        <!-- 3. ملاحظات النطق -->
+        <div class="section-heading">
+            <span class="section-title-ar">3. أهم قواعد النطق</span>
+            <span class="section-title-es">Notas de Pronunciación</span>
+        </div>
+
+        <article class="rule-card">
+            <div class="rule-header">
+                <span class="rule-badge">C</span>
+                <span class="rule-title">يتغير صوته حسب الحرف بعده</span>
+            </div>
+            <p class="rule-body">يُنطق <strong>(ث)</strong> في إسبانيا أو <strong>(س)</strong> في أمريكا اللاتينية إذا جاء بعده <span class="es-inline">e, i</span> مثل <span class="example-es">Gracias</span> و <span class="example-es">Cero</span>.<br>
+            ويُنطق <strong>(ك)</strong> إذا جاء بعده <span class="es-inline">a, o, u</span> مثل <span class="example-es">Casa</span> و <span class="example-es">Coche</span>.<br>
+            وإذا تكرر <span class="es-inline">cc</span> يُنطق <strong>(كث / كس)</strong> مثل <span class="example-es">Acción</span>.</p>
+        </article>
+
+        <article class="rule-card">
+            <div class="rule-header">
+                <span class="rule-badge">G</span>
+                <span class="rule-title">قاعدة الخاء والقاف (G / Gu / Gü)</span>
+            </div>
+            <p class="rule-body">يُنطق <strong>(خ)</strong> إذا جاء بعده <span class="es-inline">e, i</span> مثل <span class="example-es">Gente</span> و <span class="example-es">Gimnasio</span>.<br>
+            ويُنطق <strong>(گ)</strong> إذا جاء بعده <span class="es-inline">a, o, u</span> مثل <span class="example-es">Gato</span> و <span class="example-es">Gol</span>.</p>
+            <div class="rule-note">
+                <strong>انتبهي للفرق المهم:</strong><br>
+                • <span class="example-es">gu</span> قبل <span class="es-inline">e, i</span>: حرف <span class="es-inline">u</span> <strong>صامت</strong> ووظيفته بقاء النطق (گ) مثل <span class="example-es">Guerra</span> و <span class="example-es">Guitarra</span>.<br>
+                • <span class="example-es">gü</span> (بنقطتين فوق <span class="es-inline">u</span>) قبل <span class="es-inline">e, i</span>: حرف <span class="es-inline">u</span> <strong>يُنطق (و)</strong> مثل <span class="example-es">Pingüino</span>.
+            </div>
+        </article>
+
+        <article class="rule-card">
+            <div class="rule-header">
+                <span class="rule-badge">H</span>
+                <span class="rule-title">حرف صامت دائماً</span>
+            </div>
+            <p class="rule-body">لا يُلفظ أبداً في الإسبانية مثل <span class="example-es">Hola</span> و <span class="example-es">Hotel</span>.</p>
+        </article>
+
+        <article class="rule-card">
+            <div class="rule-header">
+                <span class="rule-badge">Ch</span>
+                <span class="rule-title">الحرف المركب</span>
+            </div>
+            <p class="rule-body">يُعامل كصوت واحد ويُنطق <strong>(تش)</strong> مثل <span class="example-es">Leche</span> و <span class="example-es">Chico</span>.</p>
+        </article>
+
+        <article class="rule-card">
+            <div class="rule-header">
+                <span class="rule-badge">Q</span>
+                <span class="rule-title">يأتي دائماً مع U الصامت</span>
+            </div>
+            <p class="rule-body">لا يأتي وحده أبداً، بل يتبعه <span class="es-inline">ue</span> أو <span class="es-inline">ui</span> ويكون حرف <span class="es-inline">u</span> صامتاً ليُنطق التركيب <strong>(ك)</strong> مثل <span class="example-es">¿Qué?</span> و <span class="example-es">Quiero</span>.</p>
+        </article>
+
+        <article class="rule-card">
+            <div class="rule-header">
+                <span class="rule-badge">Ñ</span>
+                <span class="rule-title">صوت (ني) المدمج</span>
+            </div>
+            <p class="rule-body">حرف إسباني مميز يُنطق <strong>(ني)</strong> مدمجة وسريعة مثل <span class="example-es">Niño</span>.</p>
+        </article>
+
+        <article class="rule-card">
+            <div class="rule-header">
+                <span class="rule-badge">LL</span>
+                <span class="rule-title">اللام المكررة</span>
+            </div>
+            <p class="rule-body">تُنطق في الغالب <strong>(ي)</strong> مثل <span class="example-es">Calle</span>.</p>
+        </article>
+
+        <article class="rule-card">
+            <div class="rule-header">
+                <span class="rule-badge">V</span>
+                <span class="rule-title">مثل الباء الخفيفة</span>
+            </div>
+            <p class="rule-body">في الإسبانية يُنطق مثل <strong>(ب)</strong> خفيفة قريبة جداً من حرف B مثل <span class="example-es">Vida</span> و <span class="example-es">Vino</span>.</p>
+        </article>
+
+        <article class="rule-card">
+            <div class="rule-header">
+                <span class="rule-badge">D</span>
+                <span class="rule-title">بين (د) صريحة و(ذ) ناعمة</span>
+            </div>
+            <p class="rule-body">يُنطق <strong>(د)</strong> واضحة في بداية الكلمة أو بعد <span class="es-inline">n, l</span> مثل <span class="example-es">Día</span> و <span class="example-es">Andar</span>، ويُخفف لصوت قريب من <strong>(ذ)</strong> بين حرفين متحركين أو آخر الكلمة مثل <span class="example-es">Ciudad</span>.</p>
+        </article>
+
+        <article class="rule-card">
+            <div class="rule-header">
+                <span class="rule-badge">RR</span>
+                <span class="rule-title">الراء المشددة</span>
+            </div>
+            <p class="rule-body">تُنطق راء قوية ومشددة مع اهتزاز اللسان مثل <span class="example-es">Perro</span>.</p>
+        </article>
+
+        <article class="rule-card">
+            <div class="rule-header">
+                <span class="rule-badge">NN</span>
+                <span class="rule-title">النون المكررة</span>
+            </div>
+            <p class="rule-body">تُنطق نوناً مشددة قليلاً عند اجتماع النونين مثل <span class="example-es">Innato</span> و <span class="example-es">Innecesario</span>.</p>
+        </article>
+
+        <!-- 4. النبرة والأكسنت -->
+        <div class="section-heading">
+            <span class="section-title-ar">4. النبرة أو الشدة</span>
+            <span class="section-title-es">El Acento</span>
+        </div>
+
+        <div class="info-card">
+            <p>خط صغير يوضع فوق أحرف العلة فقط (<span class="es-inline">á, é, í, ó, ú</span>) لنشدد نبرة الصوت على هذا المقطع. أحياناً تغير النبرة معنى الكلمة تماماً:</p>
+            <div class="compare-grid">
+                <div class="compare-box">
+                    <span class="compare-word">Sí</span>
+                    <span class="compare-meaning">نعم (بأكسنت)</span>
+                </div>
+                <div class="compare-box">
+                    <span class="compare-word">Si</span>
+                    <span class="compare-meaning">إذا / لو (بدون أكسنت)</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- بطاقات المراجعة التفاعلية -->
+        <div class="section-heading">
+            <span class="section-title-ar">مراجعة سريعة</span>
+            <span class="section-title-es">Tarjetas</span>
+        </div>
+        <p class="flashcards-hint">اضغطي على البطاقة لتظهر القاعدة أو المثال</p>
+
+        <div class="cards-wrapper">
+            <div class="card-container-flip">
+                <div class="card-flip" role="button" tabindex="0" onclick="this.classList.toggle('is-flipped')" onkeydown="if(event.key==='Enter'||event.key===' ')this.classList.toggle('is-flipped')">
+                    <div class="card-front">Ñ</div>
+                    <div class="card-back">Niño<br>تُنطق (ني)</div>
+                </div>
+            </div>
+            <div class="card-container-flip">
+                <div class="card-flip" role="button" tabindex="0" onclick="this.classList.toggle('is-flipped')" onkeydown="if(event.key==='Enter'||event.key===' ')this.classList.toggle('is-flipped')">
+                    <div class="card-front">Gü</div>
+                    <div class="card-back">Pingüino<br>U تُنطق (و)</div>
+                </div>
+            </div>
+            <div class="card-container-flip">
+                <div class="card-flip" role="button" tabindex="0" onclick="this.classList.toggle('is-flipped')" onkeydown="if(event.key==='Enter'||event.key===' ')this.classList.toggle('is-flipped')">
+                    <div class="card-front">RR</div>
+                    <div class="card-back">Perro<br>راء مشددة</div>
+                </div>
+            </div>
+            <div class="card-container-flip">
+                <div class="card-flip" role="button" tabindex="0" onclick="this.classList.toggle('is-flipped')" onkeydown="if(event.key==='Enter'||event.key===' ')this.classList.toggle('is-flipped')">
+                    <div class="card-front">Sí</div>
+                    <div class="card-back">بأكسنت<br>تعني (نعم)</div>
+                </div>
+            </div>
+        </div>
+
+        <a href="https://youtube.com/shorts/gq-0eYmRoPE?si=i02sRx5zGxMFZ0St" target="_blank" rel="noopener noreferrer" class="video-btn">
+            <span aria-hidden="true">🎬</span>
+            <span>فيديو ممتع لتعلم نطق الأحرف</span>
+        </a>
+
+        <nav class="back-container" aria-label="التنقل">
+            <a href="fundamentos.html" class="btn-nav btn-nav-primary">
+                <span aria-hidden="true">→</span>
+                <span>العودة للأساسيات</span>
+            </a>
+            <a href="index.html" class="btn-nav">
+                <span aria-hidden="true">→</span>
+                <span>الصفحة الرئيسية</span>
+            </a>
+        </nav>
+    </main>
 
 </body>
 </html>
