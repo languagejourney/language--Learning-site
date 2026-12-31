@@ -12,404 +12,646 @@
     </script>
 
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
-    <!-- تحسينات SEO لصفحة الدرس الثالث: أدوات التعريف والتنكير -->
     <title>الدرس الثالث: أدوات التعريف والتنكير في اللغة الإسبانية | My Language Journal</title>
     <meta name="description" content="شرح كامل لأدوات التعريف والتنكير (Los Artículos) في اللغة الإسبانية، القواعد الذهبية لتحديد المذكر والمؤنث، الاستثناءات الشهيرة وقاعدة كلمة Agua.">
     <meta name="keywords" content="أدوات التعريف والتنكير بالإسبانية, Los Artículos, المذكر والمؤنث في الإسبانية, قواعد الإسبانية, تعلم الإسبانية للمبتدئين, My Language Journal">
     <meta name="author" content="My Language Journal">
 
-    <!-- استدعاء الخطوط -->
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
-    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+
     <style>
+        :root {
+            --bg-top: #FFF5FA;
+            --bg-bottom: #FFFFFF;
+            --surface: #FFFFFF;
+            --surface-soft: #FDF8FB;
+            --border-soft: #F0DAE6;
+            --pink-1: #F168BC;
+            --pink-2: #EF8BC8;
+            --pink-3: #FDBBE3;
+            --pink-4: #F4CFE5;
+            --accent-text: #A83E7D;
+            --text-main: #2E2A2D;
+            --text-muted: #6C6268;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
         body, html {
             margin: 0;
             padding: 0;
             width: 100%;
             min-height: 100vh;
+            min-height: 100svh;
+            min-height: 100dvh;
+        }
+
+        body {
             display: flex;
-            justify-content: center;
+            flex-direction: column;
             align-items: center;
-            /* خلفية بتدرجات الوردي الأفتح */
-            background: linear-gradient(135deg, #FFF6FB, #FFFFFF);
+            background: linear-gradient(160deg, var(--bg-top) 0%, #FFFBFD 55%, var(--bg-bottom) 100%);
+            color: var(--text-main);
             font-family: 'Tajawal', sans-serif;
-            color: #333333;
+            padding: 34px 20px max(34px, env(safe-area-inset-bottom));
+            overflow-x: hidden;
         }
 
-        .main-wrapper {
-            width: 90%;
-            max-width: 420px;
-            padding: 20px 0;
-            display: flex;
-            justify-content: center;
-        }
-
-        /* الإطار الخارجي الرئيسي للموقع */
-        .card-container {
+        main.container {
             width: 100%;
-            background-color: #ffffff;
-            border: 1.5px solid #545454;
-            border-radius: 24px;
-            padding: 25px 18px;
-            box-sizing: border-box;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+            max-width: 480px;
+        }
+
+        /* العنوان */
+        header.page-header {
             text-align: center;
-            max-height: 88vh;
-            overflow-y: auto;
-            scrollbar-width: none;
+            margin-bottom: 22px;
         }
 
-        .card-container::-webkit-scrollbar {
-            display: none;
-        }
-
-        /* عنوان الدرس الرئيسي */
-        h1 {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.8rem;
-            color: #545454;
-            margin-top: 5px;
-            margin-bottom: 5px;
+        .kicker {
+            display: inline-block;
+            font-size: 0.78rem;
             font-weight: 700;
-            line-height: 1.3;
+            color: var(--accent-text);
+            background-color: #FCECF5;
+            padding: 4px 12px;
+            border-radius: 99px;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            font-size: clamp(1.5rem, 6vw, 1.85rem);
+            font-weight: 700;
+            color: var(--text-main);
+            margin: 0;
+            line-height: 1.35;
         }
 
         .subtitle {
-            font-family: 'Tajawal', sans-serif;
-            font-size: 1.1rem;
-            color: #F168BC;
-            margin-top: 0;
-            margin-bottom: 20px;
-            font-weight: 500;
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 0.96rem;
+            color: var(--text-muted);
+            margin: 6px 0 0;
+            direction: ltr;
         }
 
-        /* مقدمة الدرس */
+        .divider {
+            width: 48px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--pink-3), var(--pink-1), var(--pink-3));
+            border-radius: 99px;
+            margin: 14px auto 0;
+        }
+
+        /* بطاقة المقدمة والملاحظات */
         .info-card {
-            background-color: #FFF5FB;
-            border: 1.5px solid #FDBBE3;
+            background-color: var(--surface);
+            border: 1px solid var(--border-soft);
             border-radius: 16px;
             padding: 14px 16px;
-            margin-bottom: 20px;
+            margin-bottom: 18px;
             text-align: right;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+            box-shadow: 0 4px 16px rgba(168, 62, 125, 0.05);
+            font-size: 0.94rem;
+            line-height: 1.75;
+            color: var(--text-main);
         }
 
         .info-card p {
             margin: 0;
-            color: #444444;
-            font-size: 0.95rem;
-            line-height: 1.7;
         }
 
-        /* شارات العناوين بالمستطيل الوردي الداكن */
-        .section-badge {
-            display: inline-block;
-            background-color: #F168BC;
-            color: #ffffff;
-            padding: 8px 22px;
-            border-radius: 12px;
-            font-size: 1.02rem;
-            font-weight: bold;
-            border: 1.5px solid #545454;
-            margin-top: 15px;
-            margin-bottom: 15px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        .info-card strong {
+            color: var(--accent-text);
         }
 
-        /* تنسيق الجداول */
-        .custom-table {
-            width: 100%;
-            border-collapse: separate;
-            border-spacing: 0;
-            border: 1.5px solid #545454;
-            border-radius: 16px;
+        .soft-divider {
+            border: 0;
+            border-top: 1px dashed var(--border-soft);
+            margin: 10px 0;
+        }
+
+        /* عنوان القسم */
+        .section-heading {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin: 26px 0 12px;
+            padding-bottom: 8px;
+            border-bottom: 1.5px solid var(--pink-3);
+        }
+
+        .section-title-ar {
+            font-size: 1.04rem;
+            font-weight: 700;
+            color: var(--text-main);
+        }
+
+        .section-title-es {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--accent-text);
+            direction: ltr;
+            unicode-bidi: isolate;
+        }
+
+        .section-hint {
+            font-size: 0.86rem;
+            color: var(--text-muted);
+            margin: 0 0 12px;
+            text-align: right;
+        }
+
+        /* الجداول */
+        .table-card {
+            background-color: var(--surface);
+            border: 1px solid var(--border-soft);
+            border-radius: 18px;
             overflow: hidden;
-            margin-bottom: 20px;
-            background-color: #ffffff;
+            box-shadow: 0 4px 16px rgba(168, 62, 125, 0.05);
+            margin-bottom: 18px;
         }
 
-        .custom-table th {
-            background-color: #EF8BC8;
-            color: #ffffff;
-            padding: 10px;
-            font-size: 0.95rem;
-            border-bottom: 1.5px solid #545454;
-            font-weight: bold;
+        .articles-table {
+            width: 100%;
+            border-collapse: collapse;
         }
 
-        .custom-table td {
-            padding: 10px 8px;
-            border-bottom: 1px solid #ffeef7;
-            font-size: 0.92rem;
-            color: #333;
+        .articles-table th {
+            background-color: #FBEBF4;
+            color: var(--accent-text);
+            padding: 11px 8px;
+            font-size: 0.86rem;
+            font-weight: 700;
+            border-bottom: 1px solid var(--pink-3);
             text-align: center;
         }
 
-        .custom-table tr:last-child td {
+        .articles-table td {
+            padding: 10px 8px;
+            border-bottom: 1px solid #F6E9F0;
+            font-size: 0.9rem;
+            color: var(--text-main);
+            text-align: center;
+        }
+
+        .articles-table tr:last-child td {
             border-bottom: none;
         }
 
-        .article-span {
-            font-weight: bold;
-            color: #F168BC;
-            font-size: 1.05rem;
+        .article-cell {
             font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            font-size: 1.05rem;
+            color: var(--accent-text);
+            direction: ltr;
+            unicode-bidi: isolate;
         }
 
-        /* بطاقات الملاحظات والقواعد المصممة */
-        .rule-item {
-            background-color: #FFF5FB;
-            border-right: 4px solid #EF8BC8;
-            border-top: 1px solid #FFEBF7;
-            border-left: 1px solid #FFEBF7;
-            border-bottom: 1px solid #FFEBF7;
+        .example-cell {
+            font-family: 'Playfair Display', serif;
+            direction: ltr;
+            unicode-bidi: isolate;
+            color: var(--text-main);
+        }
+
+        .muted-small {
+            color: var(--text-muted);
+            font-size: 0.78rem;
+        }
+
+        /* بطاقات القواعد الذهبية */
+        .rule-card {
+            background-color: var(--surface);
+            border: 1px solid var(--border-soft);
+            border-radius: 16px;
+            padding: 13px 14px;
+            margin-bottom: 12px;
+            box-shadow: 0 3px 12px rgba(168, 62, 125, 0.04);
+        }
+
+        .rule-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+            padding: 6px 10px;
+            background-color: #FBEBF4;
+            border: 1px solid var(--pink-3);
             border-radius: 10px;
-            padding: 12px 14px;
-            margin-bottom: 14px;
-            text-align: right;
-            font-size: 0.92rem;
-            line-height: 1.7;
-            color: #444;
         }
 
-        .rule-item strong {
-            color: #F168BC;
+        .rule-num {
+            width: 24px;
+            height: 24px;
+            border-radius: 7px;
+            background-color: var(--pink-1);
+            color: #FFFFFF;
+            font-size: 0.8rem;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .rule-title {
+            font-size: 0.96rem;
+            font-weight: 700;
+            color: var(--text-main);
+        }
+
+        .rule-body {
+            font-size: 0.91rem;
+            line-height: 1.8;
+            color: var(--text-main);
+            margin: 0;
         }
 
         .example-tag {
-            background-color: #F4CFE5;
-            padding: 3px 8px;
-            border-radius: 6px;
-            color: #545454;
-            font-weight: bold;
+            background-color: #FBEFF6;
+            border: 1px solid var(--border-soft);
+            padding: 1px 7px;
+            border-radius: 7px;
+            color: var(--accent-text);
             font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            font-size: 0.88rem;
             direction: ltr;
+            unicode-bidi: isolate;
             display: inline-block;
         }
 
-        /* صندوق الفعالية والتفاعلات */
-        .quiz-box {
-            background-color: #FFF0F9;
-            border: 1.5px dashed #FDBBE3;
-            border-radius: 18px;
-            padding: 16px;
-            margin: 20px 0;
-            text-align: right;
+        .es-inline {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            color: var(--accent-text);
+            direction: ltr;
+            unicode-bidi: isolate;
         }
 
-        .quiz-title {
-            color: #F168BC;
-            font-weight: bold;
-            text-align: center;
-            margin-top: 0;
-            margin-bottom: 10px;
-            font-size: 1rem;
+        /* اختبار سريع تفاعلي */
+        .quiz-card {
+            background-color: var(--surface);
+            border: 1px solid var(--border-soft);
+            border-radius: 18px;
+            padding: 16px;
+            margin: 18px 0;
+            box-shadow: 0 4px 16px rgba(168, 62, 125, 0.05);
+        }
+
+        .quiz-item {
+            margin-bottom: 14px;
+        }
+
+        .quiz-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .quiz-question {
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: var(--text-main);
+            margin: 0 0 8px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+        }
+
+        .quiz-word {
+            font-family: 'Playfair Display', serif;
+            direction: ltr;
+            unicode-bidi: isolate;
+            color: var(--accent-text);
+        }
+
+        .quiz-options {
+            display: flex;
+            gap: 10px;
         }
 
         .quiz-btn {
             flex: 1;
-            padding: 8px 12px;
-            background: #ffffff;
-            border: 1.5px solid #545454;
-            border-radius: 10px;
+            padding: 9px 12px;
+            background-color: var(--surface-soft);
+            border: 1px solid var(--border-soft);
+            border-radius: 12px;
             cursor: pointer;
             font-family: 'Playfair Display', serif;
-            font-weight: bold;
-            transition: 0.2s;
-            color: #333;
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--text-main);
+            transition: background-color 0.16s ease, border-color 0.16s ease;
         }
 
         .quiz-btn:hover {
-            background-color: #F168BC;
-            color: #ffffff;
+            border-color: var(--pink-1);
         }
 
-        /* صندوق رابط PDF والتليجرام */
-        .pdf-box {
-            text-align: center;
-            margin: 20px 0 10px 0;
-            padding: 14px;
-            border: 1.5px dashed #FDBBE3;
+        .quiz-btn.correct {
+            background-color: #FBEBF4;
+            border-color: var(--pink-1);
+            color: var(--accent-text);
+        }
+
+        .quiz-btn.wrong {
+            background-color: #F7F5F6;
+            border-color: #CFC7CC;
+            color: var(--text-muted);
+        }
+
+        .quiz-feedback {
+            font-size: 0.84rem;
+            font-weight: 700;
+            margin-top: 6px;
+            min-height: 1.2em;
+            color: var(--accent-text);
+        }
+
+        .quiz-feedback.wrong-text {
+            color: var(--text-muted);
+        }
+
+        /* رابط قناة التليجرام */
+        .pdf-btn {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+            width: 100%;
+            padding: 13px 16px;
+            margin: 18px 0 10px;
+            background-color: #FCECF5;
+            border: 1px dashed var(--pink-1);
             border-radius: 16px;
-            background-color: #FFF0F9;
-            transition: 0.2s;
-        }
-
-        .pdf-box:hover {
-            background-color: #FFEBF7;
-            border-color: #F168BC;
-        }
-
-        .pdf-box a {
-            color: #F168BC;
-            font-weight: bold;
+            color: var(--accent-text);
             text-decoration: none;
-            display: inline-block;
-            margin-top: 4px;
-            font-size: 0.95rem;
+            font-size: 0.92rem;
+            transition: background-color 0.16s ease, transform 0.16s ease;
         }
 
-        /* زر العودة */
-        .back-btn {
-            margin-top: 10px;
-            display: inline-block;
-            padding: 9px 24px;
-            background-color: #F168BC;
+        .pdf-btn strong {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 1rem;
+            direction: ltr;
+        }
+
+        .pdf-btn:hover {
+            background-color: #F8DEEC;
+            transform: translateY(-2px);
+        }
+
+        /* أزرار التنقل */
+        .back-container {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 18px;
+        }
+
+        .btn-nav {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+            padding: 12px 16px;
+            border-radius: 16px;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 700;
+            background-color: rgba(255, 255, 255, 0.9);
+            border: 1px solid var(--pink-3);
+            color: var(--accent-text);
+            box-shadow: 0 2px 8px rgba(241, 104, 188, 0.08);
+            transition: transform 0.16s ease, border-color 0.16s ease;
+        }
+
+        .btn-nav:hover {
+            transform: translateY(-2px);
+            border-color: var(--pink-1);
+        }
+
+        .btn-nav-primary {
+            background: linear-gradient(135deg, var(--pink-1), var(--pink-2));
+            color: #1F1F1F;
             border: 1.5px solid #545454;
-            border-radius: 20px;
-            color: #ffffff;
-            text-decoration: none;
-            font-size: 0.95rem;
-            font-weight: bold;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.06);
-            transition: 0.2s;
-        }
-
-        .back-btn:hover {
-            opacity: 0.9;
+            box-shadow: 0 3px 0 rgba(84, 84, 84, 0.14);
         }
     </style>
 </head>
 <body>
 
-    <div class="main-wrapper">
-        <div class="card-container">
-            
-            <h1>الدرس الثالث</h1>
-            <div class="subtitle">أدوات التعريف والتنكير - Los Artículos</div>
-            
-            <!-- مقدمة الدرس -->
-            <div class="info-card">
-                <p>في اللغة الإسبانية، أي اسم (كتاب، سيارة، بيت...) يجب أن يكون إما <strong>مذكر أو مؤنث</strong>، ولا يوجد شيء اسمهُ "جماد حيادي".</p>
-                <hr style="border:0; border-top:1px dashed #FDBBE3; margin: 8px 0;">
-                <p>تنقسم الأدوات في اللغة الإسبانية حسب نوع الاسم (مذكر/مؤنث) وعدده (مفرد/جمع) إلى أدوات تعريف وأدوات تنكير.</p>
-            </div>
+    <main class="container">
+        <header class="page-header">
+            <span class="kicker">الأساسيات · الدرس الثالث</span>
+            <h1>أدوات التعريف والتنكير</h1>
+            <p class="subtitle">Capítulo 3: Los Artículos</p>
+            <div class="divider" aria-hidden="true"></div>
+        </header>
 
-            <!-- 1. أدوات التعريف -->
-            <div class="section-badge">1. Artículos Definidos (أدوات التعريف)</div>
-
-            <div style="text-align: right; font-size: 0.88rem; color: #666; margin-bottom: 8px; padding-right: 5px;">
-                <em>* نستخدمها عندما نتحدث عن شيء محدد ومعروف (الـ).</em>
-            </div>
-
-            <table class="custom-table">
-                <thead>
-                    <tr>
-                        <th>الأداة</th>
-                        <th>الاستخدام</th>
-                        <th>مثال بالإسبانية</th>
-                        <th>المعنى بالعربية</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr><td class="article-span">El</td><td>مفرد مذكر</td><td>El libro</td><td>الكتاب</td></tr>
-                    <tr><td class="article-span">La</td><td>مفرد مؤنث</td><td>La casa</td><td>البيت</td></tr>
-                    <tr><td class="article-span">Los</td><td>جمع مذكر</td><td>Los libros</td><td>الكتب</td></tr>
-                    <tr><td class="article-span">Las</td><td>جمع مؤنث</td><td>Las casas</td><td>البيوت</td></tr>
-                </tbody>
-            </table>
-
-            <!-- 2. أدوات التنكير -->
-            <div class="section-badge">2. Artículos Indefinidos (أدوات التنكير)</div>
-
-            <div style="text-align: right; font-size: 0.88rem; color: #666; margin-bottom: 8px; padding-right: 5px;">
-                <em>* نستخدمها عندما نتحدث عن شيء عام أو غير محدد (كتابٌ ما / سيارةٌ ما).</em>
-            </div>
-
-            <table class="custom-table">
-                <thead>
-                    <tr>
-                        <th>الأداة</th>
-                        <th>الاستخدام</th>
-                        <th>مثال بالإسبانية</th>
-                        <th>المعنى بالعربية</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr><td class="article-span">Un</td><td>مفرد مذكر</td><td>Un libro</td><td>كتاب</td></tr>
-                    <tr><td class="article-span">Una</td><td>مفرد مؤنث</td><td>Una casa</td><td>بيت</td></tr>
-                    <tr><td class="article-span">Unos</td><td>جمع مذكر</td><td>Unos libros</td><td>كتب <small>(بعض/بضعة)</small></td></tr>
-                    <tr><td class="article-span">Unas</td><td>جمع مؤنث</td><td>Unas casas</td><td>بيوت <small>(بعض/بضعة)</small></td></tr>
-                </tbody>
-            </table>
-
-            <!-- القواعد الذهبية -->
-            <div class="section-badge">القواعد الذهبية لتحديد الجنس</div>
-
-            <div class="rule-item">
-                <strong>1. الكلمات المذكرة غالبًا تنتهي بـ:</strong><br><br>
-                • <strong>حرف O:</strong> مثل <span class="example-tag">El perro</span> (الكلب) | <span class="example-tag">El gato</span> (القط).<br>
-                • <strong>الحروف الساكنة (L, R, N, E):</strong> مثل <span class="example-tag">El papel</span> (الورق) | <span class="example-tag">El amor</span> (الحب) | <span class="example-tag">El examen</span> (الامتحان) | <span class="example-tag">El coche</span> (السيارة).<br>
-                • <strong>خدعة شائعة (MA):</strong> بعض الكلمات تنتهي بـ MA ولكنها مذكر لأن أصلها يوناني! مثل <span class="example-tag">El problema</span> (المشكلة) | <span class="example-tag">El sistema</span> (النظام) | <span class="example-tag">El idioma</span> (اللغة).
-            </div>
-
-            <div class="rule-item">
-                <strong>2. الكلمات المؤنثة غالبًا تنتهي بـ:</strong><br><br>
-                • <strong>حرف A:</strong> مثل <span class="example-tag">La mesa</span> (الطاولة) | <span class="example-tag">La niña</span> (الطفلة).<br>
-                • <strong>النهايات (DAD / TAD):</strong> مثل <span class="example-tag">La ciudad</span> (المدينة) | <span class="example-tag">La libertad</span> (الحرية).<br>
-                • <strong>النهايات (CIÓN / SIÓN):</strong> مثل <span class="example-tag">La canción</span> (الأغنية) | <span class="example-tag">La televisión</span> (التلفزيون).
-            </div>
-
-            <div class="rule-item">
-                <strong>3. الاستثناءات الشهيرة:</strong><br><br>
-                • كلمات نهايتها <strong>a</strong> لكنها مذكر:<br>
-                <span class="example-tag">El mapa</span> (الخريطة) | <span class="example-tag">El día</span> (اليوم).<br><br>
-                • كلمات نهايتها <strong>o</strong> لكنها مؤنث:<br>
-                <span class="example-tag">La mano</span> (اليد) | <span class="example-tag">La foto</span> (الصورة - أصلها Fotografía) | <span class="example-tag">La radio</span> (الراديو).
-            </div>
-
-            <div class="rule-item">
-                <strong>4. تغيير المعنى بتغيير الأداة:</strong><br>
-                هناك كلمات يتغير معناها تمامًا حسب أداة التعريف المضافة، أمثلة:<br><br>
-                • <strong>el capital:</strong> رأس المال | <strong>la capital:</strong> العاصمة<br>
-                • <strong>el orden:</strong> الترتيب/النظام | <strong>la orden:</strong> الأمر/التعليمات<br>
-                • <strong>el coma:</strong> الغيبوبة | <strong>la coma:</strong> الفاصلة<br>
-                • <strong>el cura:</strong> الكاهن/القس | <strong>la cura:</strong> العلاج/الشفاء
-            </div>
-
-            <!-- ملاحظة كلمة Agua -->
-            <div class="section-badge">ملاحظة خاصة بـ (Agua)</div>
-
-            <div class="info-card" style="border-color: #FDBBE3; background-color: #FFF5FB;">
-                <p>💧 كلمة <strong>Agua</strong> (ماء) هي كلمة مؤنثة أصلاً، لكننا نقول: <strong style="color:#F168BC;">El agua</strong> (نضع أداة مذكر)!</p>
-                <hr style="border:0; border-top:1px dashed #FDBBE3; margin: 8px 0;">
-                <p><strong>لماذا؟</strong> لأن الكلمة تبدأ بحرف A قوي ومشدد، ولو قلنا (La agua) سينتج ثقل وصعوبة باللفظ (التقاء ألفين)، لذلك غيروا الأداة إلى <strong>El</strong> فقط في حالة المفرد لتسهيل النطق.</p>
-                <p style="margin-top: 5px;">أما في حالة الجمع ترجع لأصلها المؤنث فنقول: <strong style="color:#F168BC;">Las aguas!</strong></p>
-            </div>
-
-            <!-- اختبار بسيط -->
-            <div class="quiz-box">
-                <div class="quiz-title">💡 اختبر نفسك: مطابقة الأدوات</div>
-                <p style="font-size: 0.9rem; margin-bottom: 10px; color: #444;">اختر أداة التعريف المناسبة للكلمة التالية:</p>
-                
-                <p style="font-size: 0.92rem; margin: 6px 0;"><strong>_____ libro (كتاب)</strong></p>
-                <div style="display: flex; gap: 10px; margin-bottom: 12px;">
-                    <button onclick="alert('أحسنت! إجابة صحيحة ✨')" class="quiz-btn">El</button>
-                    <button onclick="alert('حاول مرة أخرى! ✨')" class="quiz-btn">La</button>
-                </div>
-
-                <p style="font-size: 0.92rem; margin: 6px 0;"><strong>_____ casa (بيت)</strong></p>
-                <div style="display: flex; gap: 10px;">
-                    <button onclick="alert('حاولي مرة أخرى! 🤍')" class="quiz-btn">El</button>
-                    <button onclick="alert('ممتاز! إجابة صحيحة ✨')" class="quiz-btn">La</button>
-                </div>
-            </div>
-
-            <!-- رابط PDF والتليجرام -->
-            <div class="pdf-box">
-                <p style="margin:0; font-size:0.9rem; color:#444;">الدرس على شكل PDF تجدوه في قناتي:</p>
-                <a href="https://t.me/espanoljourney" target="_blank">📲 Espanol journey ✨</a>
-            </div>
-
-            <!-- زر العودة -->
-            <div>
-                <a href="fundamentos.html" class="back-btn">🔄 العودة للأساسيات</a>
-            </div>
-
+        <div class="info-card">
+            <p>في اللغة الإسبانية، أي اسم (كتاب، سيارة، بيت...) يجب أن يكون إما <strong>مذكراً أو مؤنثاً</strong>، ولا يوجد جنس محايد للجماد.</p>
+            <hr class="soft-divider">
+            <p>تنقسم الأدوات حسب نوع الاسم (مذكر/مؤنث) وعدده (مفرد/جمع) إلى أدوات تعريف وأدوات تنكير.</p>
         </div>
-    </div>
+
+        <!-- 1. أدوات التعريف -->
+        <div class="section-heading">
+            <span class="section-title-ar">1. أدوات التعريف</span>
+            <span class="section-title-es">Artículos Definidos</span>
+        </div>
+        <p class="section-hint">نستخدمها عندما نتحدث عن شيء محدد ومعروف (بمعنى: الـ).</p>
+
+        <div class="table-card">
+            <table class="articles-table">
+                <thead>
+                    <tr>
+                        <th>الأداة</th>
+                        <th>الاستخدام</th>
+                        <th>مثال</th>
+                        <th>المعنى</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td class="article-cell">El</td><td>مفرد مذكر</td><td class="example-cell">El libro</td><td>الكتاب</td></tr>
+                    <tr><td class="article-cell">La</td><td>مفرد مؤنث</td><td class="example-cell">La casa</td><td>البيت</td></tr>
+                    <tr><td class="article-cell">Los</td><td>جمع مذكر</td><td class="example-cell">Los libros</td><td>الكتب</td></tr>
+                    <tr><td class="article-cell">Las</td><td>جمع مؤنث</td><td class="example-cell">Las casas</td><td>البيوت</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- 2. أدوات التنكير -->
+        <div class="section-heading">
+            <span class="section-title-ar">2. أدوات التنكير</span>
+            <span class="section-title-es">Artículos Indefinidos</span>
+        </div>
+        <p class="section-hint">نستخدمها عندما نتحدث عن شيء عام أو غير محدد (كتابٌ ما / سيارةٌ ما).</p>
+
+        <div class="table-card">
+            <table class="articles-table">
+                <thead>
+                    <tr>
+                        <th>الأداة</th>
+                        <th>الاستخدام</th>
+                        <th>مثال</th>
+                        <th>المعنى</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td class="article-cell">Un</td><td>مفرد مذكر</td><td class="example-cell">Un libro</td><td>كتاب</td></tr>
+                    <tr><td class="article-cell">Una</td><td>مفرد مؤنث</td><td class="example-cell">Una casa</td><td>بيت</td></tr>
+                    <tr><td class="article-cell">Unos</td><td>جمع مذكر</td><td class="example-cell">Unos libros</td><td>كتب <span class="muted-small">(بعض/بضعة)</span></td></tr>
+                    <tr><td class="article-cell">Unas</td><td>جمع مؤنث</td><td class="example-cell">Unas casas</td><td>بيوت <span class="muted-small">(بعض/بضعة)</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- القواعد الذهبية -->
+        <div class="section-heading">
+            <span class="section-title-ar">القواعد الذهبية لتحديد الجنس</span>
+            <span class="section-title-es">Género</span>
+        </div>
+
+        <article class="rule-card">
+            <div class="rule-header">
+                <span class="rule-num">1</span>
+                <span class="rule-title">الكلمات المذكرة غالباً تنتهي بـ</span>
+            </div>
+            <p class="rule-body">
+                • <strong>حرف O:</strong> <span class="example-tag">El perro</span> (الكلب) · <span class="example-tag">El gato</span> (القط)<br>
+                • <strong>النهايات (L, R, N, E):</strong> <span class="example-tag">El papel</span> (الورق) · <span class="example-tag">El amor</span> (الحب) · <span class="example-tag">El examen</span> (الامتحان) · <span class="example-tag">El coche</span> (السيارة)<br>
+                • <strong>خدعة شائعة (MA):</strong> بعض الكلمات تنتهي بـ <span class="es-inline">-ma</span> لكنها مذكر لأن أصلها يوناني: <span class="example-tag">El problema</span> (المشكلة) · <span class="example-tag">El sistema</span> (النظام) · <span class="example-tag">El idioma</span> (اللغة)
+            </p>
+        </article>
+
+        <article class="rule-card">
+            <div class="rule-header">
+                <span class="rule-num">2</span>
+                <span class="rule-title">الكلمات المؤنثة غالباً تنتهي بـ</span>
+            </div>
+            <p class="rule-body">
+                • <strong>حرف A:</strong> <span class="example-tag">La mesa</span> (الطاولة) · <span class="example-tag">La niña</span> (الطفلة)<br>
+                • <strong>النهايات (DAD / TAD):</strong> <span class="example-tag">La ciudad</span> (المدينة) · <span class="example-tag">La libertad</span> (الحرية)<br>
+                • <strong>النهايات (CIÓN / SIÓN):</strong> <span class="example-tag">La canción</span> (الأغنية) · <span class="example-tag">La televisión</span> (التلفزيون)
+            </p>
+        </article>
+
+        <article class="rule-card">
+            <div class="rule-header">
+                <span class="rule-num">3</span>
+                <span class="rule-title">الاستثناءات الشهيرة</span>
+            </div>
+            <p class="rule-body">
+                • تنتهي بـ <strong>a</strong> لكنها مذكر: <span class="example-tag">El mapa</span> (الخريطة) · <span class="example-tag">El día</span> (اليوم)<br>
+                • تنتهي بـ <strong>o</strong> لكنها مؤنث: <span class="example-tag">La mano</span> (اليد) · <span class="example-tag">La foto</span> (الصورة — أصلها <span class="es-inline">Fotografía</span>) · <span class="example-tag">La radio</span> (الراديو)
+            </p>
+        </article>
+
+        <article class="rule-card">
+            <div class="rule-header">
+                <span class="rule-num">4</span>
+                <span class="rule-title">تغيير المعنى بتغيير الأداة</span>
+            </div>
+            <p class="rule-body">
+                • <span class="example-tag">el capital</span> رأس المال · <span class="example-tag">la capital</span> العاصمة<br>
+                • <span class="example-tag">el orden</span> الترتيب/النظام · <span class="example-tag">la orden</span> الأمر/التعليمات<br>
+                • <span class="example-tag">el coma</span> الغيبوبة · <span class="example-tag">la coma</span> الفاصلة<br>
+                • <span class="example-tag">el cura</span> الكاهن/القس · <span class="example-tag">la cura</span> العلاج/الشفاء
+            </p>
+        </article>
+
+        <!-- ملاحظة خاصة بـ Agua -->
+        <div class="section-heading">
+            <span class="section-title-ar">ملاحظة خاصة بكلمة Agua</span>
+            <span class="section-title-es">Excepción</span>
+        </div>
+
+        <div class="info-card">
+            <p>كلمة <span class="es-inline">Agua</span> (ماء) مؤنثة أصلاً، لكننا نقول في المفرد: <span class="es-inline">El agua</span> بأداة مذكر.</p>
+            <hr class="soft-divider">
+            <p><strong>السبب:</strong> تبدأ الكلمة بحرف A قوي ومشدد، ولو قلنا <span class="es-inline">La agua</span> لصار هناك ثقل باللفظ بسبب التقاء ألفين، لذلك نستخدم <span class="es-inline">El</span> في المفرد فقط لتسهيل النطق.</p>
+            <hr class="soft-divider">
+            <p>لكن انتبهي: الصفة تبقى مؤنثة مثل <span class="es-inline">El agua fría</span> (الماء البارد)، وفي الجمع تعود الأداة مؤنثة: <span class="es-inline">Las aguas</span>.</p>
+        </div>
+
+        <!-- اختبر نفسك -->
+        <div class="section-heading">
+            <span class="section-title-ar">اختبر نفسك</span>
+            <span class="section-title-es">Práctica</span>
+        </div>
+
+        <div class="quiz-card">
+            <div class="quiz-item">
+                <p class="quiz-question">
+                    <span>اختر الأداة المناسبة لكلمة (كتاب):</span>
+                    <span class="quiz-word">_____ libro</span>
+                </p>
+                <div class="quiz-options">
+                    <button type="button" class="quiz-btn" onclick="checkAnswer(this, true, 'q1', 'أحسنتِ! إجابة صحيحة: El libro لأنها مفرد مذكر.')">El</button>
+                    <button type="button" class="quiz-btn" onclick="checkAnswer(this, false, 'q1', 'حاولي مرة ثانية! كلمة libro تنتهي بـ o وهي مذكر.')">La</button>
+                </div>
+                <div class="quiz-feedback" id="q1" aria-live="polite"></div>
+            </div>
+
+            <div class="quiz-item">
+                <p class="quiz-question">
+                    <span>اختر الأداة المناسبة لكلمة (بيت):</span>
+                    <span class="quiz-word">_____ casa</span>
+                </p>
+                <div class="quiz-options">
+                    <button type="button" class="quiz-btn" onclick="checkAnswer(this, false, 'q2', 'حاولي مرة ثانية! كلمة casa تنتهي بـ a وهي مؤنث.')">El</button>
+                    <button type="button" class="quiz-btn" onclick="checkAnswer(this, true, 'q2', 'ممتازة! إجابة صحيحة: La casa لأنها مفرد مؤنث.')">La</button>
+                </div>
+                <div class="quiz-feedback" id="q2" aria-live="polite"></div>
+            </div>
+        </div>
+
+        <a href="https://t.me/espanoljourney" target="_blank" rel="noopener noreferrer" class="pdf-btn">
+            <span>الدرس على شكل PDF تجدونه في قناتي:</span>
+            <strong>Español journey</strong>
+        </a>
+
+        <nav class="back-container" aria-label="التنقل">
+            <a href="fundamentos.html" class="btn-nav btn-nav-primary">
+                <span aria-hidden="true">→</span>
+                <span>العودة للأساسيات</span>
+            </a>
+            <a href="index.html" class="btn-nav">
+                <span aria-hidden="true">→</span>
+                <span>الصفحة الرئيسية</span>
+            </a>
+        </nav>
+    </main>
+
+    <script>
+        function checkAnswer(btn, isCorrect, feedbackId, message) {
+            const group = btn.closest('.quiz-options');
+            group.querySelectorAll('.quiz-btn').forEach(b => {
+                b.classList.remove('correct', 'wrong');
+            });
+            btn.classList.add(isCorrect ? 'correct' : 'wrong');
+
+            const feedback = document.getElementById(feedbackId);
+            feedback.textContent = message;
+            feedback.classList.toggle('wrong-text', !isCorrect);
+        }
+    </script>
 
 </body>
 </html>
