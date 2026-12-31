@@ -12,503 +12,606 @@
     </script>
 
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
-    <title>الأحداث الزمنية والحكايات بالإسبانية | Time & Storytelling</title>
-    <meta name="description" content="صفحة تفاعلية لمفردات الأحداث الزمنية، الحاضر، الماضي، المستقبل، والتكرار بالإسبانية مع المعاني،كيف اقول اليوم بالاسباني، المرادفات، والجمل التطبيقية.">
+    <title>الأحداث الزمنية والحكايات بالإسبانية | Time &amp; Storytelling</title>
+    <meta name="description" content="صفحة تفاعلية لمفردات الأحداث الزمنية، الحاضر، الماضي، المستقبل، والتكرار بالإسبانية مع المعاني، كيف أقول اليوم بالإسباني، المرادفات، والجمل التطبيقية.">
     <meta name="keywords" content="مفردات الوقت بالإسبانية, الأحداث الزمنية بالإسبانية, vocabulario español, el tiempo, presente pasado futuro, تعلم الإسبانية, My Language Journal">
     <meta name="author" content="My Language Journal">
 
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
-    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+
     <style>
+        :root {
+            --bg-top: #FFF5FA;
+            --bg-bottom: #FFFFFF;
+            --surface: #FFFFFF;
+            --surface-soft: #FDF8FB;
+            --border-soft: #F0DAE6;
+            --pink-1: #F168BC;
+            --pink-2: #EF8BC8;
+            --pink-3: #FDBBE3;
+            --pink-4: #F4CFE5;
+            --accent-text: #A83E7D;
+            --text-main: #2E2A2D;
+            --text-muted: #6C6268;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
         body, html {
             margin: 0;
             padding: 0;
             width: 100%;
             min-height: 100vh;
+            min-height: 100svh;
+            min-height: 100dvh;
+        }
+
+        body {
             display: flex;
-            justify-content: center;
+            flex-direction: column;
             align-items: center;
-            background: linear-gradient(135deg, #fff0f5, #ffe4e9);
-            font-family: 'Tajawal', 'Playfair Display', serif;
-            color: #333333;
+            background: linear-gradient(160deg, var(--bg-top) 0%, #FFFBFD 55%, var(--bg-bottom) 100%);
+            color: var(--text-main);
+            font-family: 'Tajawal', sans-serif;
+            padding: 34px 20px max(34px, env(safe-area-inset-bottom));
+            overflow-x: hidden;
         }
 
-        .main-wrapper {
-            width: 95%;
-            max-width: 500px;
-            padding: 20px 0;
-            display: flex;
-            justify-content: center;
-        }
-
-        .card-container {
+        main.container {
             width: 100%;
-            background-color: #ffffff;
-            border: 1.5px solid #545454;
-            border-radius: 24px;
-            padding: 22px 14px;
-            box-sizing: border-box;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.04);
-            text-align: center;
-            max-height: 88vh;
-            overflow-y: auto;
-            scrollbar-width: none;
+            max-width: 480px;
         }
 
-        .card-container::-webkit-scrollbar {
-            display: none;
+        /* العنوان */
+        header.page-header {
+            text-align: center;
+            margin-bottom: 22px;
+        }
+
+        .kicker {
+            display: inline-block;
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: var(--accent-text);
+            background-color: #FCECF5;
+            padding: 4px 12px;
+            border-radius: 99px;
+            margin-bottom: 10px;
         }
 
         h1 {
             font-family: 'Tajawal', sans-serif;
-            font-size: 1.4rem;
-            color: #545454;
-            margin-top: 5px;
-            margin-bottom: 2px;
+            font-size: clamp(1.5rem, 6vw, 1.85rem);
             font-weight: 700;
+            color: var(--text-main);
+            margin: 0;
         }
 
         .subtitle {
             font-family: 'Playfair Display', serif;
             font-style: italic;
-            font-size: 1rem;
-            color: #EE69B8;
-            margin-top: 0;
-            margin-bottom: 20px;
+            font-size: 0.96rem;
+            color: var(--text-muted);
+            margin: 5px 0 0;
             direction: ltr;
-            font-weight: 600;
         }
 
-        /* عنوان القسم */
-        .section-header {
-            background: linear-gradient(135deg, #EE69B8, #d81b60);
-            color: #ffffff;
-            padding: 10px 16px;
-            border-radius: 14px;
-            margin: 22px 0 14px 0;
+        .divider {
+            width: 48px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--pink-3), var(--pink-1), var(--pink-3));
+            border-radius: 99px;
+            margin: 14px auto 0;
+        }
+
+        /* عنوان القسم - هادي ومتناسق */
+        .section-heading {
             display: flex;
-            justify-content: space-between;
             align-items: center;
-            box-shadow: 0 3px 8px rgba(216, 27, 96, 0.15);
+            justify-content: space-between;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin: 26px 0 14px;
+            padding-bottom: 8px;
+            border-bottom: 1.5px solid var(--pink-3);
         }
 
         .section-title-ar {
-            font-family: 'Tajawal', sans-serif;
+            font-size: 1.02rem;
             font-weight: 700;
-            font-size: 1.05rem;
+            color: var(--text-main);
         }
 
         .section-title-es {
             font-family: 'Playfair Display', serif;
-            font-size: 0.95rem;
             font-style: italic;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--accent-text);
             direction: ltr;
-            opacity: 0.9;
+            unicode-bidi: isolate;
         }
 
-        /* كارت المفردة الشامل */
-        .vocab-card {
-            background-color: #fff9fc;
-            border: 1.5px solid #f8abe4;
+        /* كارت المفردة - هادي بدون زحمة */
+        article.vocab-card {
+            background-color: var(--surface);
+            border: 1px solid var(--border-soft);
             border-radius: 18px;
+            padding: 16px;
             margin-bottom: 18px;
-            padding: 14px;
-            text-align: right;
+            box-shadow: 0 4px 16px rgba(168, 62, 125, 0.06);
         }
 
-        .card-header-title {
+        /* الكلمة الرئيسية فقط عليها مربع/هايلايت ناعم */
+        .card-title {
             display: flex;
-            justify-content: space-between;
             align-items: center;
-            background-color: #fce4ec;
-            padding: 8px 14px;
+            justify-content: space-between;
+            gap: 8px 12px;
+            flex-wrap: wrap;
+            margin: 0 0 12px;
+            padding: 9px 12px;
+            background-color: #FBEBF4;
+            border: 1px solid var(--pink-3);
             border-radius: 12px;
-            margin-bottom: 14px;
-            border: 1px solid #f8abe4;
+        }
+
+        .card-title-right {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            min-width: 0;
+        }
+
+        .card-num {
+            width: 24px;
+            height: 24px;
+            border-radius: 7px;
+            background-color: var(--pink-1);
+            color: #FFFFFF;
+            font-size: 0.8rem;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
         }
 
         .main-ar {
-            font-weight: bold;
-            font-size: 1rem;
-            color: #333;
+            font-size: 1.02rem;
+            font-weight: 700;
+            color: var(--text-main);
         }
 
         .main-es {
             font-family: 'Playfair Display', serif;
-            font-weight: bold;
-            font-size: 1.1rem;
-            color: #d81b60;
+            font-weight: 600;
+            font-size: 0.96rem;
+            color: var(--accent-text);
             direction: ltr;
+            unicode-bidi: isolate;
         }
 
-        /* قسم المرادف والجملة الخاص به */
-        .synonym-block {
-            background: #ffffff;
-            border: 1px solid #f3c2e7;
-            padding: 10px 12px;
-            border-radius: 12px;
-            margin-bottom: 10px;
+        /* المرادفات الفرعية هادية وبدون هايلايت */
+        .syn-row {
+            padding: 11px 2px;
+            border-bottom: 1px dashed #F1E1EA;
         }
 
-        .synonym-block:last-child {
-            margin-bottom: 0;
+        .syn-row:first-of-type {
+            padding-top: 4px;
         }
 
-        .syn-header {
+        .syn-row:last-of-type {
+            border-bottom: none;
+            padding-bottom: 2px;
+        }
+
+        .syn-top {
             display: flex;
-            justify-content: space-between;
             align-items: center;
-            margin-bottom: 6px;
-            border-bottom: 1px dashed #ffe4e9;
-            padding-bottom: 4px;
+            justify-content: space-between;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 7px;
         }
 
         .syn-word {
             font-family: 'Playfair Display', serif;
-            font-weight: bold;
-            font-size: 0.98rem;
-            color: #8e24aa;
+            font-weight: 600;
+            font-size: 0.99rem;
+            color: var(--text-main);
             direction: ltr;
+            unicode-bidi: isolate;
+            text-align: left;
         }
 
         .syn-desc {
-            font-size: 0.8rem;
-            color: #666;
-            background-color: #fff0f5;
-            padding: 2px 8px;
-            border-radius: 6px;
+            font-size: 0.74rem;
+            font-weight: 700;
+            color: #7C586D;
+            background-color: #FBEFF6;
+            padding: 3px 9px;
+            border-radius: 99px;
         }
 
-        .example-box {
-            margin-top: 6px;
+        .example-block {
+            background-color: var(--surface-soft);
+            border-left: 3px solid var(--pink-3);
+            border-radius: 10px;
+            padding: 8px 12px;
+            direction: ltr;
+            text-align: left;
         }
 
         .example-es {
-            font-family: 'Playfair Display', serif;
-            color: #d81b60;
-            direction: ltr;
             display: block;
-            font-size: 0.9rem;
-            font-weight: 600;
+            font-family: 'Playfair Display', serif;
+            font-size: 0.91rem;
+            line-height: 1.5;
+            color: var(--text-main);
         }
 
         .example-ar {
-            color: #444;
-            font-size: 0.82rem;
             display: block;
-            margin-top: 2px;
+            direction: rtl;
+            text-align: right;
+            font-family: 'Tajawal', sans-serif;
+            font-size: 0.84rem;
+            line-height: 1.55;
+            color: var(--text-muted);
+            margin-top: 3px;
         }
 
         /* أزرار التنقل */
-        .btn-container {
-            text-align: center;
-            margin-top: 22px;
+        .back-container {
             display: flex;
             flex-direction: column;
+            gap: 10px;
+            margin-top: 26px;
+        }
+
+        .btn-nav {
+            display: flex;
+            align-items: center;
+            justify-content: center;
             gap: 8px;
-        }
-
-        .back-btn {
-            display: inline-block;
-            padding: 9px 20px;
-            background-color: #EE69B8;
-            border: 1.5px solid #545454;
-            border-radius: 20px;
-            color: #000000;
+            width: 100%;
+            padding: 12px 16px;
+            border-radius: 16px;
             text-decoration: none;
-            font-size: 0.9rem;
-            font-weight: bold;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.08);
-            transition: 0.2s;
+            font-size: 0.95rem;
+            font-weight: 700;
+            background-color: rgba(255, 255, 255, 0.9);
+            border: 1px solid var(--pink-3);
+            color: var(--accent-text);
+            box-shadow: 0 2px 8px rgba(241, 104, 188, 0.08);
+            transition: transform 0.16s ease, border-color 0.16s ease;
         }
 
-        .back-btn-secondary {
-            background-color: #FDBBE3;
+        .btn-nav:hover {
+            transform: translateY(-2px);
+            border-color: var(--pink-1);
+        }
+
+        .btn-nav-primary {
+            background: linear-gradient(135deg, var(--pink-1), var(--pink-2));
+            color: #1F1F1F;
+            border: 1.5px solid #545454;
+            box-shadow: 0 3px 0 rgba(84, 84, 84, 0.14);
         }
     </style>
 </head>
 <body>
 
-    <div class="main-wrapper">
-        <div class="card-container">
-            
+    <main class="container">
+        <header class="page-header">
+            <span class="kicker">مفردات الإسبانية · Vocabulario</span>
             <h1>الأحداث الزمنية والحكايات</h1>
-            <div class="subtitle">Time & Storytelling | Vocabulario</div>
+            <p class="subtitle">Time &amp; Storytelling</p>
+            <div class="divider" aria-hidden="true"></div>
+        </header>
 
-            <!-- ==================== أولاً: الحاضر ==================== -->
-            <div class="section-header">
-                <span class="section-title-ar">⏳ الحاضر</span>
-                <span class="section-title-es">Presente</span>
-            </div>
-
-            <!-- 1. Hoy -->
-            <div class="vocab-card">
-                <div class="card-header-title">
-                    <span class="main-ar">اليوم</span>
-                    <span class="main-es">Hoy</span>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Hoy</span>
-                        <span class="syn-desc">الكلمة الأصلية</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Hoy tengo una clase muy interesante.</span>
-                        <span class="example-ar">(اليوم لدي درس ممتع جداً.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">En el día de hoy</span>
-                        <span class="syn-desc">في يومنا هذا / اليوم (رسمي)</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">En el día de hoy presentamos el nuevo proyecto.</span>
-                        <span class="example-ar">(في يومنا هذا نقدم المشروع الجديد.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Actualmente</span>
-                        <span class="syn-desc">في الوقت الحالي / حالياً</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Actualmente, prefiero organizar mi tiempo de forma diferente.</span>
-                        <span class="example-ar">(حالياً، أفضل تنظيم وقتي بشكل مختلف.)</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 2. Ahora -->
-            <div class="vocab-card">
-                <div class="card-header-title">
-                    <span class="main-ar">الآن</span>
-                    <span class="main-es">Ahora</span>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Ahora</span>
-                        <span class="syn-desc">الكلمة الأصلية</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Ahora estoy estudiando vocabulario en español.</span>
-                        <span class="example-ar">(الآن أنا أدرس مفردات اللغة الإسبانية.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">En este momento</span>
-                        <span class="syn-desc">في هذه اللحظة</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">En este momento no puedo hablar por teléfono.</span>
-                        <span class="example-ar">(في هذه اللحظة لا أستطيع التحدث في الهاتف.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">De inmediato / Ya</span>
-                        <span class="syn-desc">حالاً / فوراً</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Necesito terminar este trabajo ya.</span>
-                        <span class="example-ar">(أحتاج إنهاء هذا العمل حالاً.)</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- ==================== ثانياً: الماضي والمستقبل ==================== -->
-            <div class="section-header">
-                <span class="section-title-ar">📅 الماضي والمستقبل</span>
-                <span class="section-title-es">Pasado y Futuro</span>
-            </div>
-
-            <!-- 1. Ayer -->
-            <div class="vocab-card">
-                <div class="card-header-title">
-                    <span class="main-ar">أمس / البارحة</span>
-                    <span class="main-es">Ayer</span>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Ayer</span>
-                        <span class="syn-desc">الكلمة الأصلية</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Ayer leí un artículo muy interesante.</span>
-                        <span class="example-ar">(أمس قرأت مقالاً ممتعاً جداً.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">En el día de ayer</span>
-                        <span class="syn-desc">في يوم أمس (رسمي)</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">En el día de ayer recibimos la confirmación.</span>
-                        <span class="example-ar">(في يوم أمس استلمنا التأكيد.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Recientemente</span>
-                        <span class="syn-desc">مؤخراً / حديثاً</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Recientemente empecé a practicar un nuevo hábito.</span>
-                        <span class="example-ar">(مؤخراً بدأت بممارسة عادة جديدة.)</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 2. Mañana -->
-            <div class="vocab-card">
-                <div class="card-header-title">
-                    <span class="main-ar">غداً</span>
-                    <span class="main-es">Mañana</span>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Mañana</span>
-                        <span class="syn-desc">الكلمة الأصلية</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Mañana voy a repasar las notas del curso.</span>
-                        <span class="example-ar">(غداً سأراجع ملاحظات الدورة/الدرس.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">El día siguiente</span>
-                        <span class="syn-desc">اليوم التالي / القادم</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Nos veremos el día siguiente por la tarde.</span>
-                        <span class="example-ar">(سنلتقي في اليوم التالي في الظهيرة.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Próximamente</span>
-                        <span class="syn-desc">قريباً / في الفترة القادمة</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Próximamente publicaré más resúmenes.</span>
-                        <span class="example-ar">(قريباً سأنشر المزيد من الملخصات.)</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- ==================== ثالثاً: التكرار والاستمرارية ==================== -->
-            <div class="section-header">
-                <span class="section-title-ar">🔄 التكرار والاستمرارية</span>
-                <span class="section-title-es">Frecuencia y Continuidad</span>
-            </div>
-
-            <!-- 1. Siempre -->
-            <div class="vocab-card">
-                <div class="card-header-title">
-                    <span class="main-ar">دائماً</span>
-                    <span class="main-es">Siempre</span>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Siempre</span>
-                        <span class="syn-desc">الكلمة الأصلية</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Siempre busco aprender algo nuevo.</span>
-                        <span class="example-ar">(دائماً أسعى لتعلم شيء جديد.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Constantemente</span>
-                        <span class="syn-desc">باستمرار / بشكل متواصل</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Ella práctica constantemente para mejorar su nivel.</span>
-                        <span class="example-ar">(هي تمارس باستمرار لتحسين مستواها.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">En todo momento</span>
-                        <span class="syn-desc">في كل وقت / طوال الوقت</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Hay que mantener una actitud positiva en todo momento.</span>
-                        <span class="example-ar">(يجب الحفاظ على موقف إيجابي في كل وقت.)</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 2. Nunca -->
-            <div class="vocab-card">
-                <div class="card-header-title">
-                    <span class="main-ar">أبداً / لا على الإطلاق</span>
-                    <span class="main-es">Nunca</span>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Nunca</span>
-                        <span class="syn-desc">الكلمة الأصلية</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Nunca pierdo la motivación para estudiar.</span>
-                        <span class="example-ar">(أبداً لا أفقد الدافع للدراسة.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">Jamás</span>
-                        <span class="syn-desc">قطعاً / مطلقاً (نفي قوي)</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">Jamás olvidaré esta lección tan valiosa.</span>
-                        <span class="example-ar">(قطعاً لن أنسى هذا الدرس الثمين جداً.)</span>
-                    </div>
-                </div>
-
-                <div class="synonym-block">
-                    <div class="syn-header">
-                        <span class="syn-word">En ninguna ocasión</span>
-                        <span class="syn-desc">في أي مناسبة كانت / إطلاقاً</span>
-                    </div>
-                    <div class="example-box">
-                        <span class="example-es">En ninguna ocasión debemos darnos por vencidos.</span>
-                        <span class="example-ar">(في أي مناسبة كانت لا يجب أن نستسلم.)</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- أزرار التنقل -->
-            <div class="btn-container">
-                <a href="spanish-vocabulary.html" class="back-btn">🔄 العودة لجدول المفردات</a>
-                <a href="index.html" class="back-btn back-btn-secondary">🏠 الصفحة الرئيسية</a>
-            </div>
-
+        <!-- ==================== أولاً: الحاضر ==================== -->
+        <div class="section-heading">
+            <span class="section-title-ar">الحاضر</span>
+            <span class="section-title-es">Presente</span>
         </div>
-    </div>
+
+        <!-- 1. Hoy -->
+        <article class="vocab-card">
+            <div class="card-title">
+                <div class="card-title-right">
+                    <span class="card-num">1</span>
+                    <span class="main-ar">اليوم</span>
+                </div>
+                <span class="main-es">Hoy</span>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Hoy</span>
+                    <span class="syn-desc">الكلمة الأصلية</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Hoy tengo una clase muy interesante.</span>
+                    <span class="example-ar">اليوم لدي درس ممتع جداً.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">En el día de hoy</span>
+                    <span class="syn-desc">في يومنا هذا / اليوم (رسمي)</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">En el día de hoy presentamos el nuevo proyecto.</span>
+                    <span class="example-ar">في يومنا هذا نقدم المشروع الجديد.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Actualmente</span>
+                    <span class="syn-desc">في الوقت الحالي / حالياً</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Actualmente, prefiero organizar mi tiempo de forma diferente.</span>
+                    <span class="example-ar">حالياً، أفضل تنظيم وقتي بشكل مختلف.</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- 2. Ahora -->
+        <article class="vocab-card">
+            <div class="card-title">
+                <div class="card-title-right">
+                    <span class="card-num">2</span>
+                    <span class="main-ar">الآن</span>
+                </div>
+                <span class="main-es">Ahora</span>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Ahora</span>
+                    <span class="syn-desc">الكلمة الأصلية</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Ahora estoy estudiando vocabulario en español.</span>
+                    <span class="example-ar">الآن أنا أدرس مفردات اللغة الإسبانية.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">En este momento</span>
+                    <span class="syn-desc">في هذه اللحظة</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">En este momento no puedo hablar por teléfono.</span>
+                    <span class="example-ar">في هذه اللحظة لا أستطيع التحدث في الهاتف.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">De inmediato / Ya</span>
+                    <span class="syn-desc">حالاً / فوراً</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Necesito terminar este trabajo ya.</span>
+                    <span class="example-ar">أحتاج إنهاء هذا العمل حالاً.</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- ==================== ثانياً: الماضي والمستقبل ==================== -->
+        <div class="section-heading">
+            <span class="section-title-ar">الماضي والمستقبل</span>
+            <span class="section-title-es">Pasado y Futuro</span>
+        </div>
+
+        <!-- 1. Ayer -->
+        <article class="vocab-card">
+            <div class="card-title">
+                <div class="card-title-right">
+                    <span class="card-num">1</span>
+                    <span class="main-ar">أمس / البارحة</span>
+                </div>
+                <span class="main-es">Ayer</span>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Ayer</span>
+                    <span class="syn-desc">الكلمة الأصلية</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Ayer leí un artículo muy interesante.</span>
+                    <span class="example-ar">أمس قرأت مقالاً ممتعاً جداً.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">En el día de ayer</span>
+                    <span class="syn-desc">في يوم أمس (رسمي)</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">En el día de ayer recibimos la confirmación.</span>
+                    <span class="example-ar">في يوم أمس استلمنا التأكيد.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Recientemente</span>
+                    <span class="syn-desc">مؤخراً / حديثاً</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Recientemente empecé a practicar un nuevo hábito.</span>
+                    <span class="example-ar">مؤخراً بدأت بممارسة عادة جديدة.</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- 2. Mañana -->
+        <article class="vocab-card">
+            <div class="card-title">
+                <div class="card-title-right">
+                    <span class="card-num">2</span>
+                    <span class="main-ar">غداً</span>
+                </div>
+                <span class="main-es">Mañana</span>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Mañana</span>
+                    <span class="syn-desc">الكلمة الأصلية</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Mañana voy a repasar las notas del curso.</span>
+                    <span class="example-ar">غداً سأراجع ملاحظات الدورة/الدرس.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">El día siguiente</span>
+                    <span class="syn-desc">اليوم التالي / القادم</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Nos veremos el día siguiente por la tarde.</span>
+                    <span class="example-ar">سنلتقي في اليوم التالي في الظهيرة.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Próximamente</span>
+                    <span class="syn-desc">قريباً / في الفترة القادمة</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Próximamente publicaré más resúmenes.</span>
+                    <span class="example-ar">قريباً سأنشر المزيد من الملخصات.</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- ==================== ثالثاً: التكرار والاستمرارية ==================== -->
+        <div class="section-heading">
+            <span class="section-title-ar">التكرار والاستمرارية</span>
+            <span class="section-title-es">Frecuencia y Continuidad</span>
+        </div>
+
+        <!-- 1. Siempre -->
+        <article class="vocab-card">
+            <div class="card-title">
+                <div class="card-title-right">
+                    <span class="card-num">1</span>
+                    <span class="main-ar">دائماً</span>
+                </div>
+                <span class="main-es">Siempre</span>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Siempre</span>
+                    <span class="syn-desc">الكلمة الأصلية</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Siempre busco aprender algo nuevo.</span>
+                    <span class="example-ar">دائماً أسعى لتعلم شيء جديد.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Constantemente</span>
+                    <span class="syn-desc">باستمرار / بشكل متواصل</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Ella practica constantemente para mejorar su nivel.</span>
+                    <span class="example-ar">هي تمارس باستمرار لتحسين مستواها.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">En todo momento</span>
+                    <span class="syn-desc">في كل وقت / طوال الوقت</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Hay que mantener una actitud positiva en todo momento.</span>
+                    <span class="example-ar">يجب الحفاظ على موقف إيجابي في كل وقت.</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- 2. Nunca -->
+        <article class="vocab-card">
+            <div class="card-title">
+                <div class="card-title-right">
+                    <span class="card-num">2</span>
+                    <span class="main-ar">أبداً / لا على الإطلاق</span>
+                </div>
+                <span class="main-es">Nunca</span>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Nunca</span>
+                    <span class="syn-desc">الكلمة الأصلية</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Nunca pierdo la motivación para estudiar.</span>
+                    <span class="example-ar">أبداً لا أفقد الدافع للدراسة.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">Jamás</span>
+                    <span class="syn-desc">قطعاً / مطلقاً (نفي قوي)</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">Jamás olvidaré esta lección tan valiosa.</span>
+                    <span class="example-ar">قطعاً لن أنسى هذا الدرس الثمين جداً.</span>
+                </div>
+            </div>
+
+            <div class="syn-row">
+                <div class="syn-top">
+                    <span class="syn-word">En ninguna ocasión</span>
+                    <span class="syn-desc">في أي مناسبة كانت / إطلاقاً</span>
+                </div>
+                <div class="example-block">
+                    <span class="example-es">En ninguna ocasión debemos darnos por vencidos.</span>
+                    <span class="example-ar">في أي مناسبة كانت لا يجب أن نستسلم.</span>
+                </div>
+            </div>
+        </article>
+
+        <nav class="back-container" aria-label="التنقل">
+            <a href="spanish-vocabulary.html" class="btn-nav btn-nav-primary">
+                <span aria-hidden="true">→</span>
+                <span>العودة لجدول المفردات</span>
+            </a>
+            <a href="index.html" class="btn-nav">
+                <span aria-hidden="true">→</span>
+                <span>الصفحة الرئيسية</span>
+            </a>
+        </nav>
+    </main>
 
 </body>
 </html>
