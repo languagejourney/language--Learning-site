@@ -12,410 +12,544 @@
     </script>
 
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
     <!-- تحسينات SEO لصفحة الدرس التاسع -->
     <title>الدرس التاسع: صفات الملكية (Los Adjetivos Posesivos) | My Language Journal</title>
     <meta name="description" content="شرح كامل لصفات الملكية في اللغة الإسبانية للمفرد والجمع (Un solo poseedor y Varios poseedores)، مع قواعد التطابق والأمثلة العملية بطريقة سهلة ومبسطة.">
     <meta name="keywords" content="صفات الملكية بالإسبانية, Los Adjetivos Posesivos, قواعد الإسبانية, تعلم الإسبانية للمبتدئين, My Language Journal">
     <meta name="author" content="My Language Journal">
+    <link rel="canonical" href="https://languagejourney.github.io/lesson9.html">
 
     <!-- استدعاء الخطوط الموحدة -->
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
-    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400;1,600&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+
     <style>
-        body, html {
+        :root {
+            --bg-top: #FFF5FA;
+            --bg-bottom: #FFFFFF;
+            --surface: #FFFFFF;
+            --surface-soft: #FDF8FB;
+            --highlight-bg: #FBEBF4;
+            --border-soft: #F0DAE6;
+            --pink-1: #F168BC;
+            --pink-2: #EF8BC8;
+            --pink-3: #FDBBE3;
+            --pink-4: #F4CFE5;
+            --accent-text: #A83E7D;
+            --text-main: #2E2A2D;
+            --text-muted: #6C6268;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html, body {
             margin: 0;
             padding: 0;
             width: 100%;
             min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            background: linear-gradient(135deg, #fff0f5, #ffe4e9);
+            min-height: 100svh;
+            min-height: 100dvh;
+            background: linear-gradient(180deg, var(--bg-top) 0%, #FFFBFD 48%, var(--bg-bottom) 100%);
             font-family: 'Tajawal', sans-serif;
-            color: #333333;
+            color: var(--text-main);
+            -webkit-font-smoothing: antialiased;
         }
 
-        .main-wrapper {
-            width: 95%;
-            max-width: 440px;
-            padding: 20px 0;
+        body {
             display: flex;
             justify-content: center;
+            padding: 28px 16px calc(40px + env(safe-area-inset-bottom));
         }
 
-        /* الإطار الخارجي الموحد للموقع */
-        .card-container {
+        .page {
             width: 100%;
-            background-color: #ffffff;
-            border: 1.5px solid #545454;
-            border-radius: 24px;
-            padding: 22px 16px;
-            box-sizing: border-box;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+            max-width: 560px;
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        /* ترويسة الدرس */
+        .lesson-header {
             text-align: center;
-            max-height: 88vh;
-            overflow-y: auto;
-            scrollbar-width: none;
+            padding: 10px 8px 6px;
         }
 
-        .card-container::-webkit-scrollbar {
-            display: none;
-        }
-
-        /* عنوان الدرس الرئيسي */
-        h1 {
-            font-family: 'Tajawal', sans-serif;
-            font-size: 1.7rem;
-            color: #545454;
-            margin-top: 5px;
-            margin-bottom: 4px;
-            font-weight: 700;
-        }
-
-        .subtitle {
+        .chapter-pill {
+            display: inline-block;
+            background-color: var(--highlight-bg);
+            color: var(--accent-text);
+            border: 1px solid var(--pink-3);
+            border-radius: 999px;
+            padding: 5px 16px;
             font-family: 'Playfair Display', serif;
             font-style: italic;
-            font-size: 1.05rem;
-            color: #EE69B8;
-            margin-top: 0;
-            margin-bottom: 20px;
-            direction: ltr;
             font-weight: 600;
+            font-size: 0.9rem;
+            margin-bottom: 12px;
+            direction: ltr;
+            unicode-bidi: isolate;
         }
 
-        /* مقدمة الدرس والملاحظات */
+        h1 {
+            margin: 0;
+            font-size: 1.85rem;
+            font-weight: 700;
+            line-height: 1.35;
+            color: var(--text-main);
+        }
+
+        .header-subtitle {
+            margin: 6px 0 0;
+            font-size: 1rem;
+            color: var(--accent-text);
+            font-weight: 500;
+        }
+
+        .es-inline {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            color: var(--accent-text);
+            direction: ltr;
+            unicode-bidi: isolate;
+            display: inline-block;
+        }
+
+        /* بطاقات المقدمة والقاعدة الذهبية */
         .info-card {
-            background-color: #ffffff;
-            border: 1.5px solid #f6a0dd;
+            background-color: var(--surface);
+            border: 1px solid var(--border-soft);
+            border-right: 4px solid var(--pink-1);
             border-radius: 16px;
-            padding: 12px 14px;
-            margin-bottom: 16px;
-            text-align: right;
-            box-shadow: 0 2px 8px rgba(238, 105, 184, 0.05);
+            padding: 16px 18px;
+            box-shadow: 0 4px 16px rgba(241, 104, 188, 0.06);
         }
 
         .info-card p {
             margin: 0;
-            color: #444444;
-            font-size: 0.92rem;
-            line-height: 1.6;
+            font-size: 0.96rem;
+            line-height: 1.8;
+            color: var(--text-main);
         }
 
-        /* شارات العناوين بالمستطيل الوردي الناعم */
-        .section-badge {
-            display: inline-block;
-            background-color: #EE69B8;
-            color: #ffffff;
-            padding: 8px 20px;
-            border-radius: 12px;
-            font-size: 1rem;
-            font-weight: bold;
-            border: 1.5px solid #545454;
-            margin-top: 15px;
-            margin-bottom: 15px;
+        .gold-note {
+            background-color: var(--surface-soft);
+            border: 1px dashed var(--pink-2);
+            border-radius: 16px;
+            padding: 14px 16px;
+            font-size: 0.94rem;
+            line-height: 1.8;
+            color: var(--text-main);
         }
 
-        /* بطاقات القواعد */
-        .rule-item {
-            background-color: #fff9fc;
-            border: 1px solid #f8abe4;
-            border-right: 4px solid #EE69B8;
-            border-radius: 14px;
-            padding: 14px;
-            margin-bottom: 16px;
-            text-align: right;
+        .gold-note strong {
+            color: var(--accent-text);
+        }
+
+        /* أقسام القواعد */
+        .rule-section {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-top: 6px;
+        }
+
+        .rule-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background-color: var(--highlight-bg);
+            border: 1px solid var(--pink-3);
+            border-radius: 16px;
+            padding: 12px 16px;
+        }
+
+        .rule-num {
+            flex-shrink: 0;
+            width: 32px;
+            height: 32px;
+            border-radius: 10px;
+            background-color: var(--pink-1);
+            color: #FFFFFF;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 0.98rem;
+        }
+
+        .rule-title-wrap {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
         }
 
         .rule-title {
-            color: #EE69B8;
-            font-weight: bold;
-            font-size: 0.98rem;
-            margin-bottom: 6px;
-            line-height: 1.4;
+            margin: 0;
+            font-size: 1.12rem;
+            font-weight: 700;
+            color: var(--text-main);
         }
 
         .rule-desc {
-            margin: 4px 0 10px 0;
-            color: #555555;
+            margin: 0;
             font-size: 0.88rem;
-            line-height: 1.5;
+            color: var(--text-muted);
         }
 
-        /* ترتيب صندوق الأمثلة لراحة العين */
-        .example-box {
-            background-color: #fff0f7;
-            border: 1px solid #fce4ec;
-            border-radius: 10px;
-            padding: 8px 12px;
-            margin-bottom: 8px;
-            text-align: right;
-        }
-
-        .example-box:last-child {
-            margin-bottom: 0;
-        }
-
-        .es-text {
-            font-family: 'Playfair Display', serif;
-            color: #7a1c62;
-            font-weight: bold;
-            font-size: 0.95rem;
-            direction: ltr;
-            text-align: left;
-            display: block;
-            margin-bottom: 3px;
-        }
-
-        .ar-text {
-            color: #444444;
-            font-size: 0.85rem;
-            display: block;
-            direction: rtl;
-        }
-
-        /* صندوق الملاحظات الهامشية */
-        .footnote-box {
-            background-color: #ffffff;
-            border: 1px dashed #EE69B8;
-            border-radius: 10px;
-            padding: 10px;
-            margin-top: 10px;
-            font-size: 0.82rem;
-            color: #555555;
-            line-height: 1.6;
-            text-align: right;
-        }
-
-        /* صندوق روابط الاختبارات و PDF */
-        .quiz-container {
+        /* بطاقة التفاصيل */
+        .rule-card {
+            background-color: var(--surface);
+            border: 1px solid var(--border-soft);
+            border-right: 3px solid var(--pink-2);
+            border-radius: 16px;
+            padding: 16px;
+            box-shadow: 0 4px 16px rgba(241, 104, 188, 0.05);
             display: flex;
             flex-direction: column;
             gap: 10px;
-            margin: 18px 0 10px 0;
         }
 
-        .pdf-box {
-            text-align: center;
-            padding: 12px;
-            border: 1.5px dashed #EE69B8;
-            border-radius: 16px;
-            background-color: #fff0f5;
+        .sub-title {
+            margin: 0;
+            font-size: 0.99rem;
+            font-weight: 700;
+            color: var(--accent-text);
+            line-height: 1.5;
         }
 
-        .pdf-box-alt {
-            border-color: #F8ABE4;
-            background-color: #fffbfe;
+        .sub-desc {
+            margin: 0;
+            font-size: 0.92rem;
+            color: var(--text-muted);
+            line-height: 1.7;
         }
 
-        .pdf-box a {
-            color: #EE69B8;
-            font-weight: bold;
-            text-decoration: none;
-            display: inline-block;
-            margin-top: 4px;
-        }
-
-        /* أزرار العودة والتنقل */
-        .btn-container {
-            text-align: center;
-            margin-top: 18px;
+        .examples-list {
             display: flex;
             flex-direction: column;
             gap: 8px;
         }
 
-        .back-btn {
-            display: inline-block;
-            padding: 9px 20px;
-            background-color: #EE69B8;
-            border: 1.5px solid #545454;
-            border-radius: 20px;
-            color: #000000;
-            text-decoration: none;
-            font-size: 0.9rem;
-            font-weight: bold;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.08);
-            transition: 0.2s;
+        .example-box {
+            background-color: var(--surface-soft);
+            border: 1px solid var(--border-soft);
+            border-radius: 12px;
+            padding: 10px 14px;
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
         }
 
-        .back-btn-secondary {
-            background-color: #FDBBE3;
+        .es-text {
+            font-family: 'Playfair Display', serif;
+            color: var(--accent-text);
+            font-weight: 600;
+            font-size: 0.98rem;
+            direction: ltr;
+            unicode-bidi: isolate;
+            text-align: left;
+        }
+
+        .ar-text {
+            color: var(--text-main);
+            font-size: 0.89rem;
+            line-height: 1.55;
+            text-align: right;
+        }
+
+        .footnote-box {
+            background-color: var(--surface-soft);
+            border: 1px dashed var(--pink-2);
+            border-radius: 12px;
+            padding: 11px 13px;
+            font-size: 0.86rem;
+            color: var(--text-muted);
+            line-height: 1.75;
+        }
+
+        .footnote-box strong {
+            color: var(--accent-text);
+        }
+
+        /* صناديق الروابط */
+        .action-box {
+            text-align: center;
+            padding: 16px;
+            border: 1px dashed var(--pink-3);
+            border-radius: 18px;
+            background-color: var(--surface);
+        }
+
+        .action-box p {
+            margin: 0 0 8px;
+            font-size: 0.93rem;
+            color: var(--text-muted);
+        }
+
+        .pill-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 9px 20px;
+            background-color: var(--highlight-bg);
+            border: 1px solid var(--pink-3);
+            border-radius: 999px;
+            color: var(--accent-text);
+            font-weight: 700;
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: background-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .pill-link.ltr {
+            direction: ltr;
+            unicode-bidi: isolate;
+        }
+
+        .pill-link:hover {
+            background-color: var(--pink-4);
+            transform: translateY(-1px);
+        }
+
+        /* أزرار التنقل */
+        .nav-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 4px;
+        }
+
+        .nav-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 13px 20px;
+            border-radius: 999px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.98rem;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .nav-btn:hover {
+            transform: translateY(-1px);
+        }
+
+        .nav-btn-primary {
+            background-color: var(--pink-1);
+            color: #FFFFFF;
+            box-shadow: 0 6px 18px rgba(241, 104, 188, 0.25);
+        }
+
+        .nav-btn-secondary {
+            background-color: var(--surface);
+            color: var(--accent-text);
+            border: 1px solid var(--pink-3);
+        }
+
+        @media (max-width: 420px) {
+            body {
+                padding: 20px 12px calc(32px + env(safe-area-inset-bottom));
+            }
+            h1 {
+                font-size: 1.6rem;
+            }
         }
     </style>
 </head>
 <body>
 
-    <div class="main-wrapper">
-        <div class="card-container">
-            
-            <h1>الدرس التاسع</h1>
-            <div class="subtitle">Capítulo 9: Los Adjetivos Posesivos</div>
-            
-            <!-- المقدمة -->
-            <div class="info-card">
-                <p>نستخدم هذه الصفات قبل الأسماء لنبيّن "لمن يعود هذا الشيء" (مثال: كتابي، سيارتك، مدرستنا...).</p>
+    <main class="page">
+
+        <header class="lesson-header">
+            <div class="chapter-pill">Capítulo 9: Los Adjetivos Posesivos</div>
+            <h1>الدرس التاسع: صفات الملكية</h1>
+            <p class="header-subtitle">للمفرد والجمع وقواعد التطابق مع المملوك</p>
+        </header>
+
+        <!-- المقدمة -->
+        <section class="info-card">
+            <p>نستخدم هذه الصفات قبل الأسماء لنبيّن لمن يعود هذا الشيء (مثال: كتابي، سيارتك، مدرستنا...).</p>
+        </section>
+
+        <!-- القاعدة الذهبية -->
+        <section class="gold-note">
+            <strong>قاعدة ذهبية:</strong><br>
+            صفة الملكية في الإسبانية تتبع الشيء <strong>المملوك</strong> (من حيث الإفراد والجمع، والتذكير والتأنيث) وليس الشخص الذي يملك.
+        </section>
+
+        <!-- القسم الأول: المملوك مفرد -->
+        <section class="rule-section">
+            <div class="rule-header">
+                <div class="rule-num">1</div>
+                <div class="rule-title-wrap">
+                    <h2 class="rule-title">صفات الملكية: المملوك مفرد (<span class="es-inline">Singular</span>)</h2>
+                    <p class="rule-desc">عندما يكون الشيء الذي نملكه واحداً فقط</p>
+                </div>
             </div>
 
-            <!-- ملاحظة ذهبية -->
-            <div class="info-card" style="border-color: #EE69B8; background-color: #fffafc;">
-                <p>💡 <strong>قاعدة ذهبية:</strong><br>
-                صفة الملكية في الإسبانية تتبع الشيء <strong>المملوك</strong> (من حيث الإفراد والجمع، والتذكير والتأنيث) وليس الشخص الذي يملك.</p>
-            </div>
+            <div class="rule-card">
+                <h3 class="sub-title">1. مالك واحد مفرد (<span class="es-inline">Un solo poseedor</span>)</h3>
+                <p class="sub-desc">الشخص الذي يملك هو فرد واحد (أنا، أنتَ، هو/هي/حضرتك). إذا كان الشيء المملوك مفرداً (مثل: كتاب <span class="es-inline">libro</span> أو بيت <span class="es-inline">casa</span>)، نستخدم:</p>
 
-            <!-- صفات الملكية للمفرد -->
-            <div class="section-badge">صفات الملكية</div>
-
-            <div class="rule-item">
-                <div class="rule-title">1- صفات الملكية للمفرد "مالك واحد مفرد" (Un solo poseedor):</div>
-                <div class="rule-desc">
-                    الشخص الذي يملك هو فرد واحد: أنا، أو أنتَ، أو هو.<br>
-                    إذا كان الشيء الذي نملكه مفردًا (مثل: كتاب Libro / بيت Casa)، نستخدم:
-                </div>
-                
-                <div class="example-box">
-                    <span class="es-text">• Mi / Mi libro / Mi casa</span>
-                    <span class="ar-text">كتابي / بيتي (مثل: ـي أنا)</span>
+                <div class="examples-list">
+                    <div class="example-box">
+                        <span class="es-text">Mi / Mi libro / Mi casa</span>
+                        <span class="ar-text">كتابي / بيتي (مثل: ـي أنا)</span>
+                    </div>
+                    <div class="example-box">
+                        <span class="es-text">Tu / Tu libro / Tu casa</span>
+                        <span class="ar-text">كتابك / بيتك (مثل: ـك أنتَ / أنتِ)</span>
+                    </div>
+                    <div class="example-box">
+                        <span class="es-text">Su / Su libro / Su casa</span>
+                        <span class="ar-text">كتابه / بيته (مثل: ـه / ـها هو / هي / حضرتك)</span>
+                    </div>
                 </div>
 
-                <div class="example-box">
-                    <span class="es-text">• Tu / Tu libro / Tu casa</span>
-                    <span class="ar-text">كتابك / بيتك (مثل: ـك أنتَ / أنتِ)</span>
-                </div>
-
-                <div class="example-box">
-                    <span class="es-text">• Su / Su libro / Su casa</span>
-                    <span class="ar-text">كتابه / بيته (مثل: ـه / ـها هو / هي / حضرتك)</span>
-                </div>
-
-                <!-- تنبيهات الحركات والنبرة -->
                 <div class="footnote-box">
-                    * كلمة <strong>Tu</strong> (صفة ملكية) تُكتب بدون نبرة (تيلدا) على حرف U. أما <strong>Tú</strong> (مع نبرة) فهي تعني ضمير الفاعل "أنتَ".<br>
-                    * كلمة <strong>Mi</strong> (صفة ملكية) تُكتب بدون نبرة. أما <strong>Mí</strong> (مع نبرة) فهي الضمير مجرور (مثل para mí = لي).
+                    * كلمة <strong><span class="es-inline">Tu</span></strong> (صفة ملكية) تُكتب بدون نبرة على حرف <span class="es-inline">u</span>، أما <strong><span class="es-inline">Tú</span></strong> (مع نبرة) فتعني ضمير الفاعل "أنتَ".<br>
+                    * كلمة <strong><span class="es-inline">Mi</span></strong> (صفة ملكية) تُكتب بدون نبرة، أما <strong><span class="es-inline">Mí</span></strong> (مع نبرة) فهي ضمير مجرور بحرف جر (مثل <span class="es-inline">para mí</span> = لي).
                 </div>
             </div>
 
-            <div class="rule-item">
-                <div class="rule-title">2- صفات الملكية للجمع "مجموعة مُلّاك" (Varios poseedores):</div>
-                <div class="rule-desc">إذا كنا نحن (مجموعة) نملك شيئًا واحدًا مفردًا، هنا الصفة تتأثر بنوع الشيء (مذكر أو مؤنث):</div>
-                
-                <div class="example-box">
-                    <span class="es-text">• Nuestro coche</span>
-                    <span class="ar-text">سيارتنا (مثل: ـنا نحن - مذكر)</span>
+            <div class="rule-card">
+                <h3 class="sub-title">2. مجموعة مُلّاك (<span class="es-inline">Varios poseedores</span>)</h3>
+                <p class="sub-desc">إذا كنا نحن أو أنتم نملك شيئاً واحداً مفرداً، هنا الصفة تتأثر بنوع الشيء (مذكر أو مؤنث):</p>
+
+                <div class="examples-list">
+                    <div class="example-box">
+                        <span class="es-text">Nuestro coche</span>
+                        <span class="ar-text">سيارتنا (مثل: ـنا نحن — مذكر)</span>
+                    </div>
+                    <div class="example-box">
+                        <span class="es-text">Nuestra escuela</span>
+                        <span class="ar-text">مدرستنا (مثل: ـنا نحن — مؤنث)</span>
+                    </div>
+                    <div class="example-box">
+                        <span class="es-text">Vuestro perro</span>
+                        <span class="ar-text">كلبكم (مثل: ـكم أنتم — مذكر)</span>
+                    </div>
+                    <div class="example-box">
+                        <span class="es-text">Vuestra idea</span>
+                        <span class="ar-text">فكرتكم (مثل: ـكم أنتم — مؤنث)</span>
+                    </div>
                 </div>
 
-                <div class="example-box">
-                    <span class="es-text">• Nuestra escuela</span>
-                    <span class="ar-text">مدرستنا (مثل: ـنا نحن - مؤنث)</span>
-                </div>
-
-                <div class="example-box">
-                    <span class="es-text">• Vuestro perro</span>
-                    <span class="ar-text">كلبكم (مثل: ـكم أنتم - مذكر)</span>
-                </div>
-
-                <div class="example-box">
-                    <span class="es-text">• Vuestra idea</span>
-                    <span class="ar-text">فكرتكم (مثل: ـكم أنتم - مؤنث)</span>
-                </div>
-            </div>
-
-            <div class="rule-item">
-                <div class="rule-title">3- صفة الملكية للغائب الجمع:</div>
-                <div class="rule-desc">الأشخاص الذين يملكون هم مجموعة غائبة (هم، هنّ، أو حضراتكم)، لكنهم يملكون شيئًا واحدًا مفردًا:</div>
-                
-                <div class="example-box">
-                    <span class="es-text">• Su casa</span>
-                    <span class="ar-text">بيتهم أو بيتهن (مثل: ـه هم / هن / حضراتكم)</span>
+                <div class="footnote-box">
+                    * ملاحظة: <span class="es-inline">Vuestro / Vuestra</span> يُستخدم في إسبانيا (تماماً مثل <span class="es-inline">Vosotros</span>)، أما في أمريكا اللاتينية فيُستخدم <span class="es-inline">Su / Sus</span> مع <span class="es-inline">Ustedes</span>.
                 </div>
             </div>
 
-            <!-- صفات الملكية للجمع -->
-            <div class="section-badge">صفات الملكية: للجمع (Plural)</div>
+            <div class="rule-card">
+                <h3 class="sub-title">3. صفة الملكية للغائب الجمع</h3>
+                <p class="sub-desc">الأشخاص الذين يملكون هم مجموعة غائبة (هم، هنّ، أو حضراتكم)، لكنهم يملكون شيئاً واحداً مفرداً:</p>
 
-            <div class="info-card">
-                <p>إذا كانت الأشياء التي نملكها جمعاً (مثل: كُتب Libros / بيوت Casas)، فإن صفة الملكية تجمع هي أيضاً بإضافة حرف (s) لتطابق الموصوف:</p>
+                <div class="examples-list">
+                    <div class="example-box">
+                        <span class="es-text">Su casa</span>
+                        <span class="ar-text">بيتهم أو بيتهنّ (مثل: ـهم / ـهنّ / حضراتكم)</span>
+                    </div>
+                </div>
             </div>
+        </section>
 
-            <div class="rule-item">
-                <div class="rule-title">1- مالك مفرد (لأشياء جمع):</div>
-                <div class="rule-desc">المالك شخص واحد (أنا، أنت، هو)، لكن الأشياء التي يملكها جمع:</div>
-                
-                <div class="example-box">
-                    <span class="es-text">• Mis / Mis libros / Mis casas</span>
-                    <span class="ar-text">كُتُبي / بيوتي (أشياء خاصة بي)</span>
-                </div>
-
-                <div class="example-box">
-                    <span class="es-text">• Tus / Tus libros / Tus casas</span>
-                    <span class="ar-text">كُتُبك / بيوتك (أشياء خاصة بك)</span>
-                </div>
-
-                <div class="example-box">
-                    <span class="es-text">• Sus / Sus libros / Sus casas</span>
-                    <span class="ar-text">كُتُبه / بيوتها (أشياء خاصة به / بها)</span>
+        <!-- القسم الثاني: المملوك جمع -->
+        <section class="rule-section">
+            <div class="rule-header">
+                <div class="rule-num">2</div>
+                <div class="rule-title-wrap">
+                    <h2 class="rule-title">صفات الملكية: المملوك جمع (<span class="es-inline">Plural</span>)</h2>
+                    <p class="rule-desc">نضيف حرف <span class="es-inline">s</span> للصفة لتطابق الاسم الجمع</p>
                 </div>
             </div>
 
-            <div class="rule-item">
-                <div class="rule-title">2- مالك جمع (لأشياء جمع):</div>
-                <div class="rule-desc">المالكون مجموعة (نحن، أنتم) والأشياء التي نملكها جمع أيضاً (نحافظ على المذكر والمؤنث):</div>
-                
-                <div class="example-box">
-                    <span class="es-text">• Nuestros coches</span>
-                    <span class="ar-text">سياراتنا (نحن - للجمع المذكر)</span>
-                </div>
+            <section class="info-card">
+                <p>إذا كانت الأشياء التي نملكها جمعاً (مثل: كُتب <span class="es-inline">libros</span> أو بيوت <span class="es-inline">casas</span>)، فإن صفة الملكية تُجمع هي أيضاً بإضافة حرف (<strong>s</strong>) لتطابق الموصوف.</p>
+            </section>
 
-                <div class="example-box">
-                    <span class="es-text">• Nuestras escuelas</span>
-                    <span class="ar-text">مدارسنا (نحن - للجمع المؤنث)</span>
-                </div>
+            <div class="rule-card">
+                <h3 class="sub-title">1. مالك مفرد (لأشياء جمع)</h3>
+                <p class="sub-desc">المالك شخص واحد (أنا، أنتَ، هو/هي)، لكن الأشياء التي يملكها جمع:</p>
 
-                <div class="example-box">
-                    <span class="es-text">• Vuestros perros</span>
-                    <span class="ar-text">كلابكم (أنتم - للجمع المذكر)</span>
-                </div>
-
-                <div class="example-box">
-                    <span class="es-text">• Vuestras ideas</span>
-                    <span class="ar-text">أفكاركم (أنتم - للجمع المؤنث)</span>
-                </div>
-            </div>
-
-            <div class="rule-item">
-                <div class="rule-title">3- مالك غائب جمع (لأشياء جمع):</div>
-                <div class="rule-desc">المالكون هم مجموعة غائبة (هم، هن، حضراتكم) والأشياء التي يملكونها جمع:</div>
-                
-                <div class="example-box">
-                    <span class="es-text">• Sus libros / Sus casas</span>
-                    <span class="ar-text">كُتُبهم / بيوتهم (أشياء خاصة بهم / بهن)</span>
+                <div class="examples-list">
+                    <div class="example-box">
+                        <span class="es-text">Mis / Mis libros / Mis casas</span>
+                        <span class="ar-text">كُتُبي / بيوتي (أشياء خاصة بي)</span>
+                    </div>
+                    <div class="example-box">
+                        <span class="es-text">Tus / Tus libros / Tus casas</span>
+                        <span class="ar-text">كُتُبك / بيوتك (أشياء خاصة بك)</span>
+                    </div>
+                    <div class="example-box">
+                        <span class="es-text">Sus / Sus libros / Sus casas</span>
+                        <span class="ar-text">كُتُبه / بيوتها (أشياء خاصة به / بها)</span>
+                    </div>
                 </div>
             </div>
 
-            <!-- قسم الاختبارات التفاعلية -->
-            <div class="quiz-container">
-                <div class="pdf-box">
-                    <p style="margin:0; font-size:0.92rem; color:#444; font-weight:bold;">اختبار تفاعلي (الجزء الأول) 📝</p>
-                    <a href="https://share.gemini.google/jJiDdYvFfnFM" target="_blank" style="font-size:0.95rem; text-decoration:underline;">اضغط هنا للبدء في الاختبار الأول 🔗</a>
-                </div>
+            <div class="rule-card">
+                <h3 class="sub-title">2. مالك جمع (لأشياء جمع)</h3>
+                <p class="sub-desc">المالكون مجموعة (نحن، أنتم) والأشياء التي نملكها جمع أيضاً (نحافظ على المذكر والمؤنث):</p>
 
-      
-                <!-- رابط PDF والتليجرام -->
-                <div class="pdf-box pdf-box-alt">
-                    <p style="margin:0; font-size:0.88rem; color:#444;">ملف الدرس على شكل PDF تجدوه في قناتي:</p>
-                    <a href="https://t.me/espanoljourney" target="_blank">📲 Espanol journey ✨</a>
+                <div class="examples-list">
+                    <div class="example-box">
+                        <span class="es-text">Nuestros coches</span>
+                        <span class="ar-text">سياراتنا (نحن — للجمع المذكر)</span>
+                    </div>
+                    <div class="example-box">
+                        <span class="es-text">Nuestras escuelas</span>
+                        <span class="ar-text">مدارسنا (نحن — للجمع المؤنث)</span>
+                    </div>
+                    <div class="example-box">
+                        <span class="es-text">Vuestros perros</span>
+                        <span class="ar-text">كلابكم (أنتم — للجمع المذكر)</span>
+                    </div>
+                    <div class="example-box">
+                        <span class="es-text">Vuestras ideas</span>
+                        <span class="ar-text">أفكاركم (أنتم — للجمع المؤنث)</span>
+                    </div>
                 </div>
             </div>
 
-            <!-- أزرار التصفح -->
-            <div class="btn-container">
-                <a href="fundamentos.html" class="back-btn">🔄 العودة لقسم الأساسيات</a>
-                <a href="index.html" class="back-btn back-btn-secondary">🏠 الصفحة الرئيسية</a>
-            </div>
+            <div class="rule-card">
+                <h3 class="sub-title">3. مالك غائب جمع (لأشياء جمع)</h3>
+                <p class="sub-desc">المالكون هم مجموعة غائبة (هم، هنّ، حضراتكم) والأشياء التي يملكونها جمع:</p>
 
-        </div>
-    </div>
+                <div class="examples-list">
+                    <div class="example-box">
+                        <span class="es-text">Sus libros / Sus casas</span>
+                        <span class="ar-text">كُتُبهم / بيوتهم (أشياء خاصة بهم / بهنّ)</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- الاختبار التفاعلي وصندوق التليجرام -->
+        <section class="action-box">
+            <p>اختبري فهمج للدرس:</p>
+            <a href="https://share.gemini.google/jJiDdYvFfnFM" target="_blank" rel="noopener noreferrer" class="pill-link">ابدئي الاختبار التفاعلي للدرس</a>
+        </section>
+
+        <section class="action-box">
+            <p>ملف الدرس على شكل PDF تجدونه في قناتي:</p>
+            <a href="https://t.me/espanoljourney" target="_blank" rel="noopener noreferrer" class="pill-link ltr">Espanol journey</a>
+        </section>
+
+        <!-- أزرار التصفح -->
+        <nav class="nav-buttons">
+            <a href="fundamentos.html" class="nav-btn nav-btn-primary">العودة لقسم الأساسيات</a>
+            <a href="index.html" class="nav-btn nav-btn-secondary">الصفحة الرئيسية</a>
+        </nav>
+
+    </main>
 
 </body>
 </html>
