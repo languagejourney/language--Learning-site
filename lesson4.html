@@ -12,147 +12,210 @@
     </script>
 
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
     <!-- تحسينات SEO لصفحة الدرس الرابع -->
     <title>الدرس الرابع: أفعال الكينونة (Ser y Estar) | My Language Journal</title>
     <meta name="description" content="شرح شامل لأفعال الكينونة Ser و Estar في اللغة الإسبانية، تصريفاتهما الكاملة مع الضمائر، فروق الاستخدام، والصفات التي يتغير معناها حسب الفعل.">
     <meta name="keywords" content="أفعال الكينونة بالإسبانية, Ser y Estar, قواعد الإسبانية, تعلم الإسبانية للمبتدئين, My Language Journal, تصريف الأفعال الإسبانية">
     <meta name="author" content="My Language Journal">
+    <link rel="canonical" href="https://languagejourney.github.io/lesson4.html">
 
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&family=Amiri:ital@1&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
-    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400;1,600&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+
     <style>
-        body, html {
+        :root {
+            --bg-top: #FFF5FA;
+            --bg-bottom: #FFFFFF;
+            --surface: #FFFFFF;
+            --surface-soft: #FDF8FB;
+            --highlight-bg: #FBEBF4;
+            --border-soft: #F0DAE6;
+            --pink-1: #F168BC;
+            --pink-2: #EF8BC8;
+            --pink-3: #FDBBE3;
+            --pink-4: #F4CFE5;
+            --accent-text: #A83E7D;
+            --text-main: #2E2A2D;
+            --text-muted: #6C6268;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html, body {
             margin: 0;
             padding: 0;
             width: 100%;
             min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            background: linear-gradient(135deg, #fff0f5, #ffe4e9);
-            font-family: 'Tajawal', 'Playfair Display', serif;
-            color: #333333;
-        }
-
-        .main-wrapper {
-            width: 90%;
-            max-width: 420px;
-            padding: 20px 0;
-            display: flex;
-            justify-content: center;
-        }
-
-        /* الإطار الخارجي الموحد للموقع */
-        .card-container {
-            width: 100%;
-            background-color: #ffffff;
-            border: 1.5px solid #545454;
-            border-radius: 24px;
-            padding: 25px 18px;
-            box-sizing: border-box;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.03);
-            text-align: center;
-            max-height: 88vh;
-            overflow-y: auto;
-            scrollbar-width: none;
-        }
-
-        .card-container::-webkit-scrollbar {
-            display: none;
-        }
-
-        /* عنوان الدرس الرئيسي */
-        h1 {
+            min-height: 100svh;
+            min-height: 100dvh;
+            background: linear-gradient(180deg, var(--bg-top) 0%, #FFFBFD 48%, var(--bg-bottom) 100%);
             font-family: 'Tajawal', sans-serif;
-            font-size: 1.8rem;
-            color: #545454;
-            margin-top: 5px;
-            margin-bottom: 5px;
-            font-weight: 700;
-            line-height: 1.3;
+            color: var(--text-main);
+            -webkit-font-smoothing: antialiased;
         }
 
-        .subtitle {
+        body {
+            display: flex;
+            justify-content: center;
+            padding: 28px 16px calc(40px + env(safe-area-inset-bottom));
+        }
+
+        .page {
+            width: 100%;
+            max-width: 560px;
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        /* ترويسة الدرس */
+        .lesson-header {
+            text-align: center;
+            padding: 10px 8px 6px;
+        }
+
+        .chapter-pill {
+            display: inline-block;
+            background-color: var(--highlight-bg);
+            color: var(--accent-text);
+            border: 1px solid var(--pink-3);
+            border-radius: 999px;
+            padding: 5px 16px;
             font-family: 'Playfair Display', serif;
             font-style: italic;
-            font-size: 1.15rem;
-            color: #EE69B8;
-            margin-top: 0;
-            margin-bottom: 20px;
-            direction: ltr;
             font-weight: 600;
+            font-size: 0.92rem;
+            margin-bottom: 12px;
+            direction: ltr;
+            unicode-bidi: isolate;
         }
 
-        /* مقدمة الدرس */
-        .info-card {
-            background-color: #ffffff;
-            border: 1.5px solid #f6a0dd;
-            border-radius: 16px;
-            padding: 14px 16px;
-            margin-bottom: 20px;
-            text-align: right;
-            box-shadow: 0 2px 8px rgba(238, 105, 184, 0.08);
-        }
-
-        .info-card p {
+        h1 {
             margin: 0;
-            color: #444444;
-            font-size: 0.95rem;
-            line-height: 1.7;
+            font-size: 1.9rem;
+            font-weight: 700;
+            line-height: 1.35;
+            color: var(--text-main);
         }
 
-        /* شارات العناوين بالمستطيل الوردي */
-        .section-badge {
-            display: inline-block;
-            background-color: #EE69B8;
-            color: #ffffff;
-            padding: 8px 22px;
-            border-radius: 12px;
-            font-size: 1.05rem;
-            font-weight: bold;
-            border: 1.5px solid #545454;
-            margin-top: 15px;
-            margin-bottom: 12px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        .header-subtitle {
+            margin: 6px 0 0;
+            font-size: 1rem;
+            color: var(--accent-text);
+            font-weight: 500;
         }
 
-        .verb-desc {
+        /* بطاقة المقدمة */
+        .intro-card {
+            background-color: var(--surface);
+            border: 1px solid var(--border-soft);
+            border-right: 4px solid var(--pink-1);
+            border-radius: 16px;
+            padding: 16px 18px;
+            box-shadow: 0 4px 16px rgba(241, 104, 188, 0.06);
+        }
+
+        .intro-card p {
+            margin: 0;
+            font-size: 0.97rem;
+            line-height: 1.8;
+            color: var(--text-main);
+        }
+
+        /* رأس القسم (المربع المظلل الوحيد للعناوين الرئيسية) */
+        .rule-section {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-top: 6px;
+        }
+
+        .rule-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background-color: var(--highlight-bg);
+            border: 1px solid var(--pink-3);
+            border-radius: 16px;
+            padding: 12px 16px;
+        }
+
+        .rule-num {
+            flex-shrink: 0;
+            width: 32px;
+            height: 32px;
+            border-radius: 10px;
+            background-color: var(--pink-1);
+            color: #FFFFFF;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1rem;
+        }
+
+        .rule-title-wrap {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .rule-title {
+            margin: 0;
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--text-main);
+        }
+
+        .rule-title .es {
+            font-family: 'Playfair Display', serif;
+            color: var(--accent-text);
+            direction: ltr;
+            unicode-bidi: isolate;
+        }
+
+        .rule-desc {
+            margin: 0;
             font-size: 0.9rem;
-            color: #666;
-            margin-bottom: 12px;
-            text-align: right;
-            padding-right: 4px;
+            color: var(--text-muted);
         }
 
-        /* تنسيق الجداول */
+        /* الجداول */
+        .table-card {
+            background-color: var(--surface);
+            border: 1px solid var(--border-soft);
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 4px 16px rgba(241, 104, 188, 0.05);
+        }
+
         .custom-table {
             width: 100%;
-            border-collapse: separate;
-            border-spacing: 0;
-            border: 1.5px solid #545454;
-            border-radius: 16px;
-            overflow: hidden;
-            margin-bottom: 20px;
-            background-color: #ffffff;
+            border-collapse: collapse;
         }
 
         .custom-table th {
-            background-color: #F17FC7;
-            color: #000000;
-            padding: 10px;
-            font-size: 0.98rem;
-            border-bottom: 1.5px solid #545454;
-            font-weight: bold;
+            background-color: var(--surface-soft);
+            color: var(--accent-text);
+            font-weight: 700;
+            font-size: 0.95rem;
+            padding: 12px 14px;
+            border-bottom: 1px solid var(--border-soft);
+            text-align: center;
         }
 
         .custom-table td {
-            padding: 10px 8px;
-            border-bottom: 1px solid #f0f0f0;
-            font-size: 0.92rem;
-            color: #333;
+            padding: 12px 12px;
+            border-bottom: 1px solid #F7ECF2;
+            font-size: 0.94rem;
+            color: var(--text-main);
             text-align: center;
+            line-height: 1.5;
         }
 
         .custom-table tr:last-child td {
@@ -161,329 +224,509 @@
 
         .spanish-code {
             font-family: 'Playfair Display', serif;
-            font-weight: bold;
-            color: #EE69B8;
+            font-weight: 600;
+            color: var(--accent-text);
             direction: ltr;
+            unicode-bidi: isolate;
             display: inline-block;
             font-size: 1rem;
         }
 
-        /* قوائم الاستخدامات والملاحظات المصممة */
+        /* عناوين فرعية للاستخدامات */
+        .sub-heading {
+            margin: 4px 2px 0;
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: var(--accent-text);
+        }
+
+        /* بطاقات الاستخدام */
+        .usage-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
         .rule-item {
-            background-color: #fff8fc;
-            border-right: 4px solid #EE69B8;
-            border-top: 1px solid #eee;
-            border-left: 1px solid #eee;
-            border-bottom: 1px solid #eee;
-            border-radius: 10px;
-            padding: 12px 14px;
-            margin-bottom: 12px;
+            background-color: var(--surface);
+            border: 1px solid var(--border-soft);
+            border-right: 3px solid var(--pink-2);
+            border-radius: 14px;
+            padding: 13px 16px;
             text-align: right;
-            font-size: 0.92rem;
-            line-height: 1.6;
+            font-size: 0.94rem;
+            line-height: 1.65;
         }
 
         .rule-item strong {
-            color: #EE69B8;
+            color: var(--text-main);
+            font-weight: 700;
+        }
+
+        .usage-meta {
+            display: block;
+            margin-top: 2px;
+            color: var(--text-muted);
+            font-size: 0.9rem;
         }
 
         .usage-example {
-            color: #d13d8d;
+            display: inline-block;
+            margin-top: 7px;
+            background-color: var(--surface-soft);
+            border: 1px solid var(--border-soft);
+            border-radius: 10px;
+            padding: 5px 12px;
+            color: var(--accent-text);
             direction: ltr;
-            text-align: left;
+            unicode-bidi: isolate;
             font-family: 'Playfair Display', serif;
-            font-weight: bold;
+            font-weight: 600;
             font-size: 0.98rem;
+        }
+
+        .tiny-tip {
+            display: block;
+            margin-top: 6px;
+            font-size: 0.84rem;
+            color: var(--text-muted);
+        }
+
+        .tiny-tip .es-inline {
+            font-family: 'Playfair Display', serif;
+            color: var(--accent-text);
+            direction: ltr;
+            unicode-bidi: isolate;
+            font-weight: 600;
+        }
+
+        /* قسم الملاحظات */
+        .notes-section {
+            background-color: var(--surface-soft);
+            border: 1px dashed var(--pink-2);
+            border-radius: 18px;
+            padding: 18px 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
             margin-top: 4px;
         }
 
-        /* قسم الملاحظات الخاص */
-        .notes-section {
-            background-color: #fff0f7;
-            border: 1.5px dashed #EE69B8;
-            border-radius: 18px;
-            padding: 16px;
-            margin: 20px 0;
-            text-align: right;
-        }
-
         .notes-header {
-            font-size: 1.1rem;
-            font-weight: bold;
-            color: #EE69B8;
-            margin-bottom: 10px;
             text-align: center;
+            font-size: 1.08rem;
+            font-weight: 700;
+            color: var(--accent-text);
         }
 
         .note-card {
-            background: #ffffff;
-            border-radius: 12px;
-            padding: 10px 12px;
-            margin-bottom: 10px;
-            border: 1px solid #545454;
-            font-size: 0.9rem;
-            line-height: 1.5;
+            background-color: var(--surface);
+            border: 1px solid var(--border-soft);
+            border-radius: 14px;
+            padding: 14px 15px;
+            font-size: 0.93rem;
+            line-height: 1.7;
+            color: var(--text-main);
         }
 
-        .meaning-change {
-            border-right: 4px solid #EE69B8;
+        .note-examples {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 6px;
+            margin-top: 8px;
+        }
+
+        .change-title {
+            font-size: 0.96rem;
+            font-weight: 700;
+            color: var(--accent-text);
+            margin: 2px 2px 0;
+        }
+
+        .meaning-card {
+            background-color: var(--surface);
+            border: 1px solid var(--border-soft);
+            border-right: 3px solid var(--pink-1);
+            border-radius: 14px;
+            padding: 14px 15px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .adj-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.08rem;
+            font-weight: 600;
+            color: var(--text-main);
+            direction: ltr;
+            unicode-bidi: isolate;
+            text-align: right;
+        }
+
+        .compare-row {
+            background-color: var(--surface-soft);
+            border-radius: 10px;
+            padding: 9px 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+        }
+
+        .compare-es {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            color: var(--accent-text);
+            font-size: 0.98rem;
+            direction: ltr;
+            unicode-bidi: isolate;
+            text-align: left;
+        }
+
+        .compare-ar {
+            font-size: 0.88rem;
+            color: var(--text-muted);
+        }
+
+        .tag-verb {
+            display: inline-block;
+            font-family: 'Tajawal', sans-serif;
+            font-size: 0.78rem;
+            font-weight: 700;
+            background-color: var(--highlight-bg);
+            color: var(--accent-text);
+            border: 1px solid var(--pink-3);
+            border-radius: 999px;
+            padding: 1px 8px;
+            margin-left: 6px;
         }
 
         /* صندوق رابط PDF والتليجرام */
         .pdf-box {
             text-align: center;
-            margin: 20px 0 10px 0;
-            padding: 12px;
-            border: 1.5px dashed #F8ABE4;
-            border-radius: 16px;
-            background-color: #fffbfe;
+            padding: 16px;
+            border: 1px dashed var(--pink-3);
+            border-radius: 18px;
+            background-color: var(--surface);
         }
 
-        .pdf-box a {
-            color: #EE69B8;
-            font-weight: bold;
+        .pdf-box p {
+            margin: 0 0 8px;
+            font-size: 0.94rem;
+            color: var(--text-muted);
+        }
+
+        .telegram-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 18px;
+            background-color: var(--highlight-bg);
+            border: 1px solid var(--pink-3);
+            border-radius: 999px;
+            color: var(--accent-text);
+            font-weight: 700;
             text-decoration: none;
-            display: inline-block;
+            font-size: 0.95rem;
+            direction: ltr;
+            unicode-bidi: isolate;
+            transition: background-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .telegram-link:hover {
+            background-color: var(--pink-4);
+            transform: translateY(-1px);
+        }
+
+        /* أزرار التنقل */
+        .nav-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
             margin-top: 4px;
         }
 
-        /* أزرار العودة والتنقل */
-        .btn-container {
-            text-align: center;
-            margin-top: 15px;
+        .nav-btn {
             display: flex;
-            flex-direction: column;
+            align-items: center;
+            justify-content: center;
             gap: 8px;
-        }
-
-        .back-btn {
-            display: inline-block;
-            padding: 9px 20px;
-            background-color: #EE69B8;
-            border: 1.5px solid #545454;
-            border-radius: 20px;
-            color: #000000;
+            padding: 13px 20px;
+            border-radius: 999px;
             text-decoration: none;
-            font-size: 0.92rem;
-            font-weight: bold;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.08);
-            transition: 0.2s;
+            font-weight: 700;
+            font-size: 0.98rem;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
         }
 
-        .back-btn-secondary {
-            background-color: #FDBBE3;
+        .nav-btn:hover {
+            transform: translateY(-1px);
+        }
+
+        .nav-btn-primary {
+            background-color: var(--pink-1);
+            color: #FFFFFF;
+            box-shadow: 0 6px 18px rgba(241, 104, 188, 0.25);
+        }
+
+        .nav-btn-secondary {
+            background-color: var(--surface);
+            color: var(--accent-text);
+            border: 1px solid var(--pink-3);
+        }
+
+        @media (max-width: 420px) {
+            body {
+                padding: 20px 12px calc(32px + env(safe-area-inset-bottom));
+            }
+            h1 {
+                font-size: 1.65rem;
+            }
+            .custom-table td, .custom-table th {
+                padding: 10px 8px;
+                font-size: 0.88rem;
+            }
         }
     </style>
 </head>
 <body>
 
-    <div class="main-wrapper">
-        <div class="card-container">
-            
-            <h1>الدرس الرابع</h1>
-            <div class="subtitle">Capítulo 4: Los Verbos Ser y Estar</div>
+    <main class="page">
 
-            <!-- مقدمة الدرس -->
-            <div class="info-card">
-                <p>في اللغة الإسبانية يوجد فعلان يعادلان فعل الكينونة <strong>(يكون)</strong>، ويتم تصريفهما مع الضمائر الشخصية بشكل مختلف حسب سياق الجملة.</p>
-            </div>
+        <header class="lesson-header">
+            <div class="chapter-pill">Capítulo 4: Los Verbos Ser y Estar</div>
+            <h1>الدرس الرابع: أفعال الكينونة</h1>
+            <p class="header-subtitle">الفرق بين Ser و Estar وتصريفاتهما الكاملة</p>
+        </header>
 
-            <!-- 1. الفعل SER -->
-            <div class="section-badge">1. الفعل SER</div>
-            <div class="verb-desc">📌 يُستخدم للصفات الثابتة، الهوية، والدائمة.</div>
+        <section class="intro-card">
+            <p>في اللغة الإسبانية يوجد فعلان يعادلان فعل الكينونة <strong>(يكون)</strong>، ويتم تصريفهما مع الضمائر الشخصية بشكل مختلف حسب سياق الجملة.</p>
+        </section>
 
-            <table class="custom-table">
-                <thead>
-                    <tr>
-                        <th>الضمير والتصريف</th>
-                        <th>المعنى بالعربية</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td><span class="spanish-code">Yo soy</span></td>
-                        <td>أنا أكون</td>
-                    </tr>
-                    <tr>
-                        <td><span class="spanish-code">Tú eres</span></td>
-                        <td>أنتَ تكون / أنتِ تكونين</td>
-                    </tr>
-                    <tr>
-                        <td><span class="spanish-code">Él / Ella / Usted es</span></td>
-                        <td>هو يكون / هي تكون / حضرتك تكون</td>
-                    </tr>
-                    <tr>
-                        <td><span class="spanish-code">Nosotros / Nosotras somos</span></td>
-                        <td>نحن نكون</td>
-                    </tr>
-                    <tr>
-                        <td><span class="spanish-code">Vosotros / Vosotras sois</span></td>
-                        <td>أنتم تكونون</td>
-                    </tr>
-                    <tr>
-                        <td><span class="spanish-code">Ellos / Ellas / Ustedes son</span></td>
-                        <td>هم يكونون / هنّ يكنّ / أنتم تكونون</td>
-                    </tr>
-                </tbody>
-            </table>
-
-            <div style="text-align: right; font-weight: bold; margin-bottom: 10px; color: #EE69B8; font-size: 0.95rem;">
-                💡 أبراز استخدامات فعل SER:
-            </div>
-
-            <div class="rule-item">
-                <strong>1. الأصل والجنسية (Origen y Nacionalidad):</strong><br>
-                أنا من العراق.
-                <div class="usage-example">Yo soy de Irak.</div>
-            </div>
-
-            <div class="rule-item">
-                <strong>2. العلاقة بين الأشخاص (La relación):</strong><br>
-                هوَ جدي.
-                <div class="usage-example">Él es mi abuelo.</div>
-            </div>
-
-            <div class="rule-item">
-                <strong>3. المهنة أو العمل (La profesión):</strong><br>
-                أنا أستاذة / بروفيسورة.
-                <div class="usage-example">Yo soy profesora.</div>
-            </div>
-
-            <div class="rule-item">
-                <strong>4. الزمن أو الوقت (El tiempo):</strong><br>
-                اليوم هوَ الجمعة.
-                <div class="usage-example">Hoy es viernes.</div>
-            </div>
-
-            <div class="rule-item">
-                <strong>5. الصفات الثابتة (Las características fijas):</strong><br>
-                السيارة كبيرة.
-                <div class="usage-example">El coche es grande.</div>
-            </div>
-
-            <!-- 2. الفعل ESTAR -->
-            <div class="section-badge">2. الفعل ESTAR</div>
-            <div class="verb-desc">📌 يُستخدم للحالات المؤقتة والموقع الجغرافي.</div>
-
-            <table class="custom-table">
-                <thead>
-                    <tr>
-                        <th>الضمير والتصريف</th>
-                        <th>المعنى بالعربية</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td><span class="spanish-code">Yo estoy</span></td>
-                        <td>أنا أكون</td>
-                    </tr>
-                    <tr>
-                        <td><span class="spanish-code">Tú estás</span></td>
-                        <td>أنتَ تكون / أنتِ تكونين</td>
-                    </tr>
-                    <tr>
-                        <td><span class="spanish-code">Él / Ella / Usted está</span></td>
-                        <td>هو يكون / هي تكون / حضرتك تكون</td>
-                    </tr>
-                    <tr>
-                        <td><span class="spanish-code">Nosotros / Nosotras estamos</span></td>
-                        <td>نحن نكون</td>
-                    </tr>
-                    <tr>
-                        <td><span class="spanish-code">Vosotros / Vosotras estáis</span></td>
-                        <td>أنتم تكونون</td>
-                    </tr>
-                    <tr>
-                        <td><span class="spanish-code">Ellos / Ellas / Ustedes están</span></td>
-                        <td>هم يكونون / هن يكنّ / أنتم تكونون</td>
-                    </tr>
-                </tbody>
-            </table>
-
-            <div style="text-align: right; font-weight: bold; margin-bottom: 10px; color: #EE69B8; font-size: 0.95rem;">
-                💡 أبراز استخدامات فعل ESTAR:
-            </div>
-
-            <div class="rule-item">
-                <strong>1. المكان (El lugar):</strong><br>
-                وجود الشيء أو الشخص في مكان ما، مثل: (أنا في المدرسة).
-                <div class="usage-example">Yo estoy en la escuela.</div>
-            </div>
-
-            <div class="rule-item">
-                <strong>2. الحالة الصحية والمشاعر (El estado y La emoción):</strong><br>
-                حالة مؤقتة مثل: (أنا سعيد، أنا مريض).
-                <div class="usage-example">Yo estoy feliz / Yo estoy enfermo.</div>
-            </div>
-
-            <div class="rule-item">
-                <strong>3. الطقس المؤقت (El tiempo provisional):</strong><br>
-                مثل: (الجو حار).
-                <div class="usage-example">El clima está caluroso.</div>
-            </div>
-
-            <div class="rule-item">
-                <strong>4. النشاط الحالي (Acción):</strong><br>
-                مثل: (ماذا تفعل؟).
-                <div class="usage-example">¿Qué estás haciendo?</div>
-            </div>
-
-            <!-- قسم الملاحظات -->
-            <div class="notes-section">
-                <div class="notes-header">📝 Notas (ملاحظات مهمة)</div>
-                
-                <div class="note-card">
-                    عندما نسأل شخصاً <strong>"كيف حالك؟"</strong> أو <strong>"أين أنت؟"</strong>، يجب دائماً استخدام فعل <strong>Estar</strong> لأنها حالات مؤقتة وأماكن متغيرة:
-                    <div class="usage-example" style="margin-top:6px;">¿Cómo estás? ➔ Estoy bien.</div>
-                    <div class="usage-example">¿Dónde estás? ➔ Estoy en casa.</div>
-                </div>
-
-                <div style="font-weight: bold; margin: 12px 0 6px 0; color: #EE69B8; font-size: 0.92rem;">
-                    ⚠️ صفات يتغير معناها تماماً حسب الفعل:
-                </div>
-
-                <!-- Aburrido -->
-                <div class="note-card meaning-change">
-                    <strong>Aburrido:</strong>
-                    <div class="usage-example">Soy aburrido (مع Ser)</div>
-                    <div style="font-size: 0.85rem; color: #555;">أنا شخص ممل (طبع ثابت فيّ).</div>
-                    <div class="usage-example" style="margin-top:4px;">Estoy aburrido (مع Estar)</div>
-                    <div style="font-size: 0.85rem; color: #555;">أنا أشعر بالملل حالياً (حالة مؤقتة).</div>
-                </div>
-
-                <!-- Listo -->
-                <div class="note-card meaning-change">
-                    <strong>Listo:</strong>
-                    <div class="usage-example">Él es listo (مع Ser)</div>
-                    <div style="font-size: 0.85rem; color: #555;">هو شخص ذكي.</div>
-                    <div class="usage-example" style="margin-top:4px;">Él está listo (مع Estar)</div>
-                    <div style="font-size: 0.85rem; color: #555;">هو جاهز / مستعد.</div>
-                </div>
-
-                <!-- Verde -->
-                <div class="note-card meaning-change">
-                    <strong>Verde:</strong>
-                    <div class="usage-example">Es verde (مع Ser)</div>
-                    <div style="font-size: 0.85rem; color: #555;">الفاكهة لونها أخضر (لونها الطبيعي).</div>
-                    <div class="usage-example" style="margin-top:4px;">Está verde (مع Estar)</div>
-                    <div style="font-size: 0.85rem; color: #555;">الفاكهة غير ناضجة بعد (فجّة).</div>
+        <!-- 1. الفعل SER -->
+        <section class="rule-section">
+            <div class="rule-header">
+                <div class="rule-num">1</div>
+                <div class="rule-title-wrap">
+                    <h2 class="rule-title">الفعل <span class="es">SER</span></h2>
+                    <p class="rule-desc">يُستخدم للصفات الثابتة، الهوية، والأمور الدائمة.</p>
                 </div>
             </div>
 
-            <!-- رابط PDF والتليجرام -->
-            <div class="pdf-box">
-                <p style="margin:0; font-size:0.9rem; color:#444;">ملف الدرس على شكل PDF تجدوه في قناتي:</p>
-                <a href="https://t.me/espanoljourney" target="_blank">📲 Espanol journey ✨</a>
+            <div class="table-card">
+                <table class="custom-table">
+                    <thead>
+                        <tr>
+                            <th>الضمير والتصريف</th>
+                            <th>المعنى بالعربية</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="spanish-code">Yo soy</span></td>
+                            <td>أنا أكون</td>
+                        </tr>
+                        <tr>
+                            <td><span class="spanish-code">Tú eres</span></td>
+                            <td>أنتَ تكون / أنتِ تكونين</td>
+                        </tr>
+                        <tr>
+                            <td><span class="spanish-code">Él / Ella / Usted es</span></td>
+                            <td>هو يكون / هي تكون / حضرتك تكون</td>
+                        </tr>
+                        <tr>
+                            <td><span class="spanish-code">Nosotros / Nosotras somos</span></td>
+                            <td>نحن نكون</td>
+                        </tr>
+                        <tr>
+                            <td><span class="spanish-code">Vosotros / Vosotras sois</span></td>
+                            <td>أنتم تكونون / أنتنّ تكنّ</td>
+                        </tr>
+                        <tr>
+                            <td><span class="spanish-code">Ellos / Ellas / Ustedes son</span></td>
+                            <td>هم يكونون / هنّ يكنّ / أنتم تكونون</td>
+                        </tr>
+                    </tbody>
+                </table>
             </div>
 
-            <!-- أزرار التصفح -->
-            <div class="btn-container">
-                <a href="fundamentos.html" class="back-btn">🔄 العودة لقسم الأساسيات</a>
-                <a href="index.html" class="back-btn back-btn-secondary">🏠 الصفحة الرئيسية</a>
+            <h3 class="sub-heading">أبرز استخدامات الفعل <span class="spanish-code">SER</span>:</h3>
+
+            <div class="usage-list">
+                <div class="rule-item">
+                    <strong>1. الأصل والجنسية (<span class="spanish-code" style="font-size:0.9rem;">Origen y Nacionalidad</span>):</strong>
+                    <span class="usage-meta">أنا من العراق.</span>
+                    <div class="usage-example">Yo soy de Irak.</div>
+                </div>
+
+                <div class="rule-item">
+                    <strong>2. العلاقة بين الأشخاص (<span class="spanish-code" style="font-size:0.9rem;">La relación</span>):</strong>
+                    <span class="usage-meta">هو جدي.</span>
+                    <div class="usage-example">Él es mi abuelo.</div>
+                </div>
+
+                <div class="rule-item">
+                    <strong>3. المهنة أو العمل (<span class="spanish-code" style="font-size:0.9rem;">La profesión</span>):</strong>
+                    <span class="usage-meta">أنا أستاذة / بروفيسورة.</span>
+                    <div class="usage-example">Yo soy profesora.</div>
+                </div>
+
+                <div class="rule-item">
+                    <strong>4. الزمن أو الوقت (<span class="spanish-code" style="font-size:0.9rem;">El tiempo</span>):</strong>
+                    <span class="usage-meta">اليوم هو الجمعة.</span>
+                    <div class="usage-example">Hoy es viernes.</div>
+                </div>
+
+                <div class="rule-item">
+                    <strong>5. الصفات الثابتة (<span class="spanish-code" style="font-size:0.9rem;">Las características fijas</span>):</strong>
+                    <span class="usage-meta">السيارة كبيرة.</span>
+                    <div class="usage-example">El coche es grande.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. الفعل ESTAR -->
+        <section class="rule-section">
+            <div class="rule-header">
+                <div class="rule-num">2</div>
+                <div class="rule-title-wrap">
+                    <h2 class="rule-title">الفعل <span class="es">ESTAR</span></h2>
+                    <p class="rule-desc">يُستخدم للحالات المؤقتة والموقع الجغرافي.</p>
+                </div>
             </div>
 
-        </div>
-    </div>
+            <div class="table-card">
+                <table class="custom-table">
+                    <thead>
+                        <tr>
+                            <th>الضمير والتصريف</th>
+                            <th>المعنى بالعربية</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="spanish-code">Yo estoy</span></td>
+                            <td>أنا أكون</td>
+                        </tr>
+                        <tr>
+                            <td><span class="spanish-code">Tú estás</span></td>
+                            <td>أنتَ تكون / أنتِ تكونين</td>
+                        </tr>
+                        <tr>
+                            <td><span class="spanish-code">Él / Ella / Usted está</span></td>
+                            <td>هو يكون / هي تكون / حضرتك تكون</td>
+                        </tr>
+                        <tr>
+                            <td><span class="spanish-code">Nosotros / Nosotras estamos</span></td>
+                            <td>نحن نكون</td>
+                        </tr>
+                        <tr>
+                            <td><span class="spanish-code">Vosotros / Vosotras estáis</span></td>
+                            <td>أنتم تكونون / أنتنّ تكنّ</td>
+                        </tr>
+                        <tr>
+                            <td><span class="spanish-code">Ellos / Ellas / Ustedes están</span></td>
+                            <td>هم يكونون / هنّ يكنّ / أنتم تكونون</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3 class="sub-heading">أبرز استخدامات الفعل <span class="spanish-code">ESTAR</span>:</h3>
+
+            <div class="usage-list">
+                <div class="rule-item">
+                    <strong>1. المكان (<span class="spanish-code" style="font-size:0.9rem;">El lugar</span>):</strong>
+                    <span class="usage-meta">وجود الشيء أو الشخص في مكان ما، مثل: أنا في المدرسة.</span>
+                    <div class="usage-example">Yo estoy en la escuela.</div>
+                </div>
+
+                <div class="rule-item">
+                    <strong>2. الحالة الصحية والمشاعر (<span class="spanish-code" style="font-size:0.9rem;">El estado y la emoción</span>):</strong>
+                    <span class="usage-meta">حالة مؤقتة مثل: أنا سعيد، أنا مريض.</span>
+                    <div class="usage-example">Yo estoy feliz / Yo estoy enfermo.</div>
+                </div>
+
+                <div class="rule-item">
+                    <strong>3. الطقس المؤقت (<span class="spanish-code" style="font-size:0.9rem;">El tiempo provisional</span>):</strong>
+                    <span class="usage-meta">مثل: الجو حار.</span>
+                    <div class="usage-example">El clima está caluroso.</div>
+                    <span class="tiny-tip">(ومعلومة سريعة: بالحديث اليومي عن الحرارة غالباً تُقال <span class="es-inline">Hace calor</span>).</span>
+                </div>
+
+                <div class="rule-item">
+                    <strong>4. النشاط الحالي (<span class="spanish-code" style="font-size:0.9rem;">Acción</span>):</strong>
+                    <span class="usage-meta">مثل: ماذا تفعل؟</span>
+                    <div class="usage-example">¿Qué estás haciendo?</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الملاحظات -->
+        <section class="notes-section">
+            <div class="notes-header">ملاحظات مهمة (<span class="spanish-code">Notas</span>)</div>
+
+            <div class="note-card">
+                عندما نسأل شخصاً <strong>"كيف حالك؟"</strong> أو <strong>"أين أنت؟"</strong>، يجب دائماً استخدام فعل <strong>Estar</strong> لأنها حالات مؤقتة وأماكن متغيرة:
+                <div class="note-examples">
+                    <div class="usage-example">¿Cómo estás? → Estoy bien.</div>
+                    <div class="usage-example">¿Dónde estás? → Estoy en casa.</div>
+                </div>
+            </div>
+
+            <div class="change-title">صفات يتغير معناها تماماً حسب الفعل:</div>
+
+            <div class="meaning-card">
+                <div class="adj-name">Aburrido</div>
+                <div class="compare-row">
+                    <div class="compare-es">Soy aburrido</div>
+                    <div class="compare-ar"><span class="tag-verb">مع Ser</span> أنا شخص ممل (طبع ثابت فيّ).</div>
+                </div>
+                <div class="compare-row">
+                    <div class="compare-es">Estoy aburrido</div>
+                    <div class="compare-ar"><span class="tag-verb">مع Estar</span> أنا أشعر بالملل حالياً (حالة مؤقتة).</div>
+                </div>
+            </div>
+
+            <div class="meaning-card">
+                <div class="adj-name">Listo</div>
+                <div class="compare-row">
+                    <div class="compare-es">Él es listo</div>
+                    <div class="compare-ar"><span class="tag-verb">مع Ser</span> هو شخص ذكي.</div>
+                </div>
+                <div class="compare-row">
+                    <div class="compare-es">Él está listo</div>
+                    <div class="compare-ar"><span class="tag-verb">مع Estar</span> هو جاهز / مستعد.</div>
+                </div>
+            </div>
+
+            <div class="meaning-card">
+                <div class="adj-name">Verde</div>
+                <div class="compare-row">
+                    <div class="compare-es">Es verde</div>
+                    <div class="compare-ar"><span class="tag-verb">مع Ser</span> الفاكهة لونها أخضر (لونها الطبيعي).</div>
+                </div>
+                <div class="compare-row">
+                    <div class="compare-es">Está verde</div>
+                    <div class="compare-ar"><span class="tag-verb">مع Estar</span> الفاكهة غير ناضجة بعد (فجّة).</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- صندوق رابط PDF والتليجرام -->
+        <section class="pdf-box">
+            <p>ملف الدرس على شكل PDF تجدونه في قناتي:</p>
+            <a href="https://t.me/espanoljourney" target="_blank" rel="noopener noreferrer" class="telegram-link">Espanol journey</a>
+        </section>
+
+        <!-- أزرار التصفح -->
+        <nav class="nav-buttons">
+            <a href="fundamentos.html" class="nav-btn nav-btn-primary">العودة لقسم الأساسيات</a>
+            <a href="index.html" class="nav-btn nav-btn-secondary">الصفحة الرئيسية</a>
+        </nav>
+
+    </main>
 
 </body>
 </html>
