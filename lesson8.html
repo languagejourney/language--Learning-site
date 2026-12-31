@@ -12,440 +12,674 @@
     </script>
 
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
     <!-- تحسينات SEO لصفحة الدرس الثامن -->
     <title>الدرس الثامن: الأفعال الشاذة بالكامل (Verbos Totalmente Irregulares) | My Language Journal</title>
     <meta name="description" content="شرح شامل للأفعال الشاذة بالكامل في اللغة الإسبانية وتصريفاتها مع جميع الضمائر مع جدولة القواعد والتفاصيل.">
     <meta name="keywords" content="الأفعال الشاذة بالإسبانية, Verbos totalmente irregulares, قواعد الإسبانية, تعلم الإسبانية للمبتدئين, My Language Journal">
     <meta name="author" content="My Language Journal">
+    <link rel="canonical" href="https://languagejourney.github.io/lesson8.html">
 
     <!-- استدعاء الخطوط الموحدة -->
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&family=Amiri:ital@1&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
-    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400;1,600&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+
     <style>
-        body, html {
+        :root {
+            --bg-top: #FFF5FA;
+            --bg-bottom: #FFFFFF;
+            --surface: #FFFFFF;
+            --surface-soft: #FDF8FB;
+            --highlight-bg: #FBEBF4;
+            --border-soft: #F0DAE6;
+            --pink-1: #F168BC;
+            --pink-2: #EF8BC8;
+            --pink-3: #FDBBE3;
+            --pink-4: #F4CFE5;
+            --accent-text: #A83E7D;
+            --text-main: #2E2A2D;
+            --text-muted: #6C6268;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html, body {
             margin: 0;
             padding: 0;
             width: 100%;
             min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            background: linear-gradient(135deg, #fff0f5, #ffe4e9);
-            font-family: 'Tajawal', 'Playfair Display', serif;
-            color: #333333;
-        }
-
-        .main-wrapper {
-            width: 90%;
-            max-width: 450px;
-            padding: 20px 0;
-            display: flex;
-            justify-content: center;
-        }
-
-        /* الإطار الخارجي الموحد للموقع */
-        .card-container {
-            width: 100%;
-            background-color: #ffffff;
-            border: 1.5px solid #545454;
-            border-radius: 24px;
-            padding: 25px 18px;
-            box-sizing: border-box;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.03);
-            text-align: center;
-            max-height: 88vh;
-            overflow-y: auto;
-            scrollbar-width: none;
-        }
-
-        .card-container::-webkit-scrollbar {
-            display: none;
-        }
-
-        /* عنوان الدرس الرئيسي */
-        h1 {
+            min-height: 100svh;
+            min-height: 100dvh;
+            background: linear-gradient(180deg, var(--bg-top) 0%, #FFFBFD 48%, var(--bg-bottom) 100%);
             font-family: 'Tajawal', sans-serif;
-            font-size: 1.8rem;
-            color: #545454;
-            margin-top: 5px;
-            margin-bottom: 5px;
-            font-weight: 700;
-            line-height: 1.3;
+            color: var(--text-main);
+            -webkit-font-smoothing: antialiased;
         }
 
-        .subtitle {
+        body {
+            display: flex;
+            justify-content: center;
+            padding: 28px 16px calc(40px + env(safe-area-inset-bottom));
+        }
+
+        .page {
+            width: 100%;
+            max-width: 680px;
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        /* ترويسة الدرس */
+        .lesson-header {
+            text-align: center;
+            padding: 10px 8px 6px;
+        }
+
+        .chapter-pill {
+            display: inline-block;
+            background-color: var(--highlight-bg);
+            color: var(--accent-text);
+            border: 1px solid var(--pink-3);
+            border-radius: 999px;
+            padding: 5px 16px;
             font-family: 'Playfair Display', serif;
             font-style: italic;
-            font-size: 1.15rem;
-            color: #EE69B8;
-            margin-top: 0;
-            margin-bottom: 20px;
-            direction: ltr;
             font-weight: 600;
+            font-size: 0.88rem;
+            margin-bottom: 12px;
+            direction: ltr;
+            unicode-bidi: isolate;
         }
 
-        /* مقدمة الدرس والملاحظات */
+        h1 {
+            margin: 0;
+            font-size: 1.85rem;
+            font-weight: 700;
+            line-height: 1.35;
+            color: var(--text-main);
+        }
+
+        .header-subtitle {
+            margin: 6px 0 0;
+            font-size: 1rem;
+            color: var(--accent-text);
+            font-weight: 500;
+        }
+
+        .es-inline {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            color: var(--accent-text);
+            direction: ltr;
+            unicode-bidi: isolate;
+            display: inline-block;
+        }
+
+        /* المقدمة */
         .info-card {
-            background-color: #ffffff;
-            border: 1.5px solid #f6a0dd;
+            background-color: var(--surface);
+            border: 1px solid var(--border-soft);
+            border-right: 4px solid var(--pink-1);
             border-radius: 16px;
-            padding: 14px 16px;
-            margin-bottom: 20px;
-            text-align: right;
-            box-shadow: 0 2px 8px rgba(238, 105, 184, 0.08);
+            padding: 16px 18px;
+            box-shadow: 0 4px 16px rgba(241, 104, 188, 0.06);
         }
 
         .info-card p {
             margin: 0;
-            color: #444444;
-            font-size: 0.95rem;
-            line-height: 1.7;
+            font-size: 0.96rem;
+            line-height: 1.85;
+            color: var(--text-main);
         }
 
-        /* شارات العناوين بالمستطيل الوردي */
-        .section-badge {
-            display: inline-block;
-            background-color: #EE69B8;
-            color: #ffffff;
-            padding: 8px 18px;
-            border-radius: 12px;
-            font-size: 1rem;
-            font-weight: bold;
-            border: 1.5px solid #545454;
-            margin-top: 15px;
-            margin-bottom: 15px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        /* الجدول الشامل */
+        .table-hint {
+            margin: 0 4px -10px;
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            text-align: center;
         }
 
-        /* بطاقات القواعد */
-        .rule-item {
-            background-color: #fff8fc;
-            border-right: 4px solid #EE69B8;
-            border-top: 1px solid #eee;
-            border-left: 1px solid #eee;
-            border-bottom: 1px solid #eee;
-            border-radius: 10px;
-            padding: 12px 14px;
-            margin-bottom: 14px;
-            text-align: right;
-            font-size: 0.92rem;
-            line-height: 1.6;
-        }
-
-        /* تنسيق جدول الأفعال */
-        .table-wrapper {
+        .table-card {
+            background-color: var(--surface);
+            border: 1px solid var(--border-soft);
+            border-radius: 18px;
             overflow-x: auto;
-            margin-bottom: 20px;
-            border-radius: 12px;
-            border: 1px solid #f8abe4;
+            -webkit-overflow-scrolling: touch;
+            box-shadow: 0 4px 16px rgba(241, 104, 188, 0.05);
         }
 
         .verbs-table {
             width: 100%;
+            min-width: 580px;
             border-collapse: collapse;
-            font-size: 0.8rem;
             direction: ltr;
             text-align: center;
+            font-size: 0.88rem;
         }
 
         .verbs-table th {
-            background-color: #EE69B8;
-            color: #ffffff;
-            padding: 8px 4px;
+            background-color: var(--highlight-bg);
+            color: var(--accent-text);
+            padding: 11px 8px;
             font-family: 'Playfair Display', serif;
-            font-size: 0.78rem;
+            font-weight: 600;
+            font-size: 0.85rem;
+            border-bottom: 1px solid var(--pink-3);
+            white-space: nowrap;
         }
 
         .verbs-table td {
-            padding: 6px 4px;
-            border-bottom: 1px solid #ffe4e9;
-            color: #333;
+            padding: 10px 7px;
+            border-bottom: 1px solid #F7ECF2;
+            color: var(--text-main);
             font-family: 'Playfair Display', serif;
+            white-space: nowrap;
         }
 
-        .verbs-table tr:nth-child(even) {
-            background-color: #fff0f5;
+        .verbs-table tbody tr:nth-child(even) {
+            background-color: var(--surface-soft);
         }
 
-        .verbs-table .infinitive-cell {
-            direction: rtl;
+        .verbs-table tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        .verbs-table .sticky-col {
+            position: sticky;
+            left: 0;
+            z-index: 2;
+            background-color: var(--surface);
+            border-right: 1px solid var(--border-soft);
+            text-align: left;
+            padding-left: 12px;
+            padding-right: 10px;
             font-family: 'Tajawal', sans-serif;
-            font-weight: bold;
-            color: #d81b60;
-            text-align: right;
-            padding-right: 8px;
+            font-weight: 700;
+            color: var(--accent-text);
+            direction: rtl;
         }
 
-        /* صفوف تصريف الضمائر مع الفعل */
+        .verbs-table th.sticky-col {
+            background-color: var(--highlight-bg);
+            font-family: 'Playfair Display', serif;
+            direction: ltr;
+        }
+
+        .verbs-table tbody tr:nth-child(even) .sticky-col {
+            background-color: var(--surface-soft);
+        }
+
+        .haber-note-cell {
+            font-family: 'Tajawal', sans-serif !important;
+            color: var(--text-muted) !important;
+            font-size: 0.84rem;
+            direction: rtl;
+        }
+
+        /* أقسام القواعد */
+        .rule-section {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-top: 6px;
+        }
+
+        .rule-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background-color: var(--highlight-bg);
+            border: 1px solid var(--pink-3);
+            border-radius: 16px;
+            padding: 12px 16px;
+        }
+
+        .rule-num {
+            flex-shrink: 0;
+            width: 32px;
+            height: 32px;
+            border-radius: 10px;
+            background-color: var(--pink-1);
+            color: #FFFFFF;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 0.98rem;
+        }
+
+        .rule-title-wrap {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .rule-title {
+            margin: 0;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--text-main);
+        }
+
+        .rule-desc {
+            margin: 0;
+            font-size: 0.88rem;
+            color: var(--text-muted);
+        }
+
+        .content-card {
+            background-color: var(--surface);
+            border: 1px solid var(--border-soft);
+            border-radius: 18px;
+            padding: 16px 18px;
+            box-shadow: 0 4px 16px rgba(241, 104, 188, 0.05);
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            font-size: 0.94rem;
+            line-height: 1.8;
+            color: var(--text-main);
+        }
+
+        .content-card p {
+            margin: 0;
+        }
+
+        .example-chip {
+            display: inline-block;
+            background-color: var(--surface-soft);
+            border: 1px solid var(--border-soft);
+            border-radius: 10px;
+            padding: 6px 13px;
+            color: var(--accent-text);
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            font-size: 0.96rem;
+            direction: ltr;
+            unicode-bidi: isolate;
+            align-self: flex-start;
+        }
+
+        .conjugation-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 8px;
+            margin-top: 4px;
+        }
+
         .pronoun-row {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            background-color: #ffffff;
-            border: 1px solid #ffe4e9;
-            border-radius: 8px;
-            padding: 6px 12px;
-            margin-bottom: 6px;
-            font-size: 0.9rem;
+            gap: 8px;
+            background-color: var(--surface-soft);
+            border: 1px solid var(--border-soft);
+            border-radius: 12px;
+            padding: 8px 12px;
         }
 
         .pronoun-text {
-            color: #333;
-            font-weight: bold;
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--text-main);
             direction: ltr;
+            unicode-bidi: isolate;
         }
 
         .conjugated-tag {
-            background-color: #ffe4e9;
-            color: #d81b60;
-            padding: 3px 10px;
-            border-radius: 6px;
-            font-weight: bold;
-            direction: ltr;
+            background-color: var(--highlight-bg);
+            color: var(--accent-text);
+            border: 1px solid var(--pink-3);
+            padding: 2px 11px;
+            border-radius: 999px;
             font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            font-size: 0.92rem;
+            direction: ltr;
+            unicode-bidi: isolate;
         }
 
-        /* صندوق الإجراءات والروابط التفاعلية */
+        .tiny-tip {
+            font-size: 0.86rem;
+            color: var(--text-muted);
+            background-color: var(--surface-soft);
+            border-right: 3px solid var(--pink-2);
+            border-radius: 10px;
+            padding: 9px 12px;
+            line-height: 1.7;
+        }
+
+        /* صناديق الروابط */
         .action-box {
             text-align: center;
-            margin: 15px 0;
-            padding: 12px;
-            border: 1.5px dashed #F8ABE4;
-            border-radius: 16px;
-            background-color: #fffbfe;
-            transition: 0.2s;
+            padding: 16px;
+            border: 1px dashed var(--pink-3);
+            border-radius: 18px;
+            background-color: var(--surface);
         }
 
-        .action-box a {
-            color: #EE69B8;
-            font-weight: bold;
+        .action-box p {
+            margin: 0 0 8px;
+            font-size: 0.93rem;
+            color: var(--text-muted);
+        }
+
+        .pill-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 9px 20px;
+            background-color: var(--highlight-bg);
+            border: 1px solid var(--pink-3);
+            border-radius: 999px;
+            color: var(--accent-text);
+            font-weight: 700;
             text-decoration: none;
-            font-size: 0.95rem;
-            display: inline-block;
+            font-size: 0.94rem;
+            transition: background-color 0.2s ease, transform 0.2s ease;
         }
 
-        .action-box:hover {
-            background-color: #fff0f7;
-            border-color: #EE69B8;
+        .pill-link.ltr {
+            direction: ltr;
+            unicode-bidi: isolate;
         }
 
-        /* أزرار العودة والتنقل */
-        .btn-container {
-            text-align: center;
-            margin-top: 15px;
+        .pill-link:hover {
+            background-color: var(--pink-4);
+            transform: translateY(-1px);
+        }
+
+        /* أزرار التنقل */
+        .nav-buttons {
             display: flex;
             flex-direction: column;
+            gap: 10px;
+            margin-top: 4px;
+        }
+
+        .nav-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
             gap: 8px;
-        }
-
-        .back-btn {
-            display: inline-block;
-            padding: 9px 20px;
-            background-color: #EE69B8;
-            border: 1.5px solid #545454;
-            border-radius: 20px;
-            color: #000000;
+            padding: 13px 20px;
+            border-radius: 999px;
             text-decoration: none;
-            font-size: 0.92rem;
-            font-weight: bold;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.08);
-            transition: 0.2s;
+            font-weight: 700;
+            font-size: 0.98rem;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
         }
 
-        .back-btn-secondary {
-            background-color: #FDBBE3;
+        .nav-btn:hover {
+            transform: translateY(-1px);
+        }
+
+        .nav-btn-primary {
+            background-color: var(--pink-1);
+            color: #FFFFFF;
+            box-shadow: 0 6px 18px rgba(241, 104, 188, 0.25);
+        }
+
+        .nav-btn-secondary {
+            background-color: var(--surface);
+            color: var(--accent-text);
+            border: 1px solid var(--pink-3);
+        }
+
+        @media (max-width: 520px) {
+            body {
+                padding: 20px 12px calc(32px + env(safe-area-inset-bottom));
+            }
+            h1 {
+                font-size: 1.6rem;
+            }
+            .conjugation-grid {
+                grid-template-columns: 1fr;
+            }
         }
     </style>
 </head>
 <body>
 
-    <div class="main-wrapper">
-        <div class="card-container">
-            
-            <h1>الدرس الثامن</h1>
-            <div class="subtitle">Capítulo 8: Verbos Totalmente Irregulares</div>
-            
-            <!-- المقدمة -->
-            <div class="info-card">
-                <p>هذه الأفعال تتغير بشكل كامل ومباشر في جذرها ونهاياتها مع جميع الضمائر، ولا تلتزم بأي من القواعد المنتظمة، وتُحفظ كما هي لشدة أهميتها واستخدامها اليومي.</p>
-            </div>
+    <main class="page">
 
-            <!-- جدول التصريف الشامل للأفعال -->
-            <div class="table-wrapper">
-                <table class="verbs-table">
-                    <thead>
-                        <tr>
-                            <th>Infinitivo</th>
-                            <th>Yo</th>
-                            <th>Tú</th>
-                            <th>Él, Ella, Ud.</th>
-                            <th>Nosotros/as</th>
-                            <th>Vosotros/as</th>
-                            <th>Ellos, Ellas, Uds.</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td class="infinitive-cell">1. Ser (يكون)</td>
-                            <td>soy</td>
-                            <td>eres</td>
-                            <td>es</td>
-                            <td>somos</td>
-                            <td>sois</td>
-                            <td>son</td>
-                        </tr>
-                        <tr>
-                            <td class="infinitive-cell">2. Estar (يكون)</td>
-                            <td>estoy</td>
-                            <td>estás</td>
-                            <td>está</td>
-                            <td>estamos</td>
-                            <td>estáis</td>
-                            <td>están</td>
-                        </tr>
-                        <tr>
-                            <td class="infinitive-cell">3. Ir (يذهب)</td>
-                            <td>voy</td>
-                            <td>vas</td>
-                            <td>va</td>
-                            <td>vamos</td>
-                            <td>vais</td>
-                            <td>van</td>
-                        </tr>
-                        <tr>
-                            <td class="infinitive-cell">4. Venir (يأتي)</td>
-                            <td>vengo</td>
-                            <td>vienes</td>
-                            <td>viene</td>
-                            <td>venimos</td>
-                            <td>venís</td>
-                            <td>vienen</td>
-                        </tr>
-                        <tr>
-                            <td class="infinitive-cell">5. Decir (يقول)</td>
-                            <td>digo</td>
-                            <td>dices</td>
-                            <td>dice</td>
-                            <td>decimos</td>
-                            <td>decís</td>
-                            <td>dicen</td>
-                        </tr>
-                        <tr>
-                            <td class="infinitive-cell">6. Oír (يسمع)</td>
-                            <td>oigo</td>
-                            <td>oyes</td>
-                            <td>oye</td>
-                            <td>oímos</td>
-                            <td>oís</td>
-                            <td>oyen</td>
-                        </tr>
-                        <tr>
-                            <td class="infinitive-cell">7. Haber (يوجد)</td>
-                            <td>Hay</td>
-                            <td colspan="5" style="color: #888; font-size: 0.75rem;">— الصيغة الثابتة للتعبير عن الوجود —</td>
-                        </tr>
-                        <tr>
-                            <td class="infinitive-cell">8. Dar (يعطي)</td>
-                            <td>doy</td>
-                            <td>das</td>
-                            <td>da</td>
-                            <td>damos</td>
-                            <td>dais</td>
-                            <td>dan</td>
-                        </tr>
-                        <tr>
-                            <td class="infinitive-cell">9. Saber (يعرف)</td>
-                            <td>sé</td>
-                            <td>sabes</td>
-                            <td>sabe</td>
-                            <td>sabemos</td>
-                            <td>sabéis</td>
-                            <td>saben</td>
-                        </tr>
-                        <tr>
-                            <td class="infinitive-cell">10. Ver (يرى)</td>
-                            <td>veo</td>
-                            <td>ves</td>
-                            <td>ve</td>
-                            <td>vemos</td>
-                            <td>veis</td>
-                            <td>ven</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
+        <header class="lesson-header">
+            <div class="chapter-pill">Capítulo 8: Verbos Totalmente Irregulares</div>
+            <h1>الدرس الثامن: الأفعال الشاذة بالكامل</h1>
+            <p class="header-subtitle">أهم 10 أفعال يومية وتصريفاتها مع جميع الضمائر</p>
+        </header>
 
-            <!-- تفاصيل وشروح القواعد حسب المجموعات -->
+        <!-- المقدمة -->
+        <section class="info-card">
+            <p>هذه الأفعال تتغير بشكل كامل ومباشر في جذرها ونهاياتها مع جميع الضمائر، ولا تلتزم بأي من القواعد المنتظمة، وتُحفظ كما هي لشدة أهميتها واستخدامها اليومي.</p>
+        </section>
 
-            <!-- 1- فعل Haber -->
-            <div class="section-badge">1- Haber (فعل مساعد / والتعبير عن الوجود)</div>
-            <div class="rule-item">
-                <p>الشكل الأكثر استخداماً وشهرة للفعل <b>Haber</b> بمعنى (يوجد / هناك) هو الصيغة الثابتة <b>Hay</b> مع كل الضمائر والأسماء (مفرد أو جمع).</p>
-                <p style="margin-top: 6px; color: #d81b60;">مثال: <b>Hay una manzana / Hay muchas manzanas</b></p>
-                <p style="margin-top: 6px;">فلا نقول (habes أو habemos) للتعبير عن الوجود بل نستخدم <b>Hay</b> مباشرةً.</p>
-                <p style="margin-top: 6px;">أما بقية التصريفات (he, has, ha, hemos, habéis, han) فتستخدم فقط كأفعال مساعدة لتشكيل الزمن الماضي التام (Pretérito Perfecto Compuesto). مثل: (لقد فعلتُ، لقد ذهبوا... إلخ).</p>
+        <!-- الجدول الشامل -->
+        <p class="table-hint">اسحب الجدول يميناً ويساراً لعرض جميع الضمائر</p>
+        <section class="table-card">
+            <table class="verbs-table">
+                <thead>
+                    <tr>
+                        <th class="sticky-col">Infinitivo</th>
+                        <th>Yo</th>
+                        <th>Tú</th>
+                        <th>Él, Ella, Ud.</th>
+                        <th>Nosotros/as</th>
+                        <th>Vosotros/as</th>
+                        <th>Ellos, Ellas, Uds.</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="sticky-col">1. Ser (يكون)</td>
+                        <td>soy</td>
+                        <td>eres</td>
+                        <td>es</td>
+                        <td>somos</td>
+                        <td>sois</td>
+                        <td>son</td>
+                    </tr>
+                    <tr>
+                        <td class="sticky-col">2. Estar (يكون)</td>
+                        <td>estoy</td>
+                        <td>estás</td>
+                        <td>está</td>
+                        <td>estamos</td>
+                        <td>estáis</td>
+                        <td>están</td>
+                    </tr>
+                    <tr>
+                        <td class="sticky-col">3. Ir (يذهب)</td>
+                        <td>voy</td>
+                        <td>vas</td>
+                        <td>va</td>
+                        <td>vamos</td>
+                        <td>vais</td>
+                        <td>van</td>
+                    </tr>
+                    <tr>
+                        <td class="sticky-col">4. Venir (يأتي)</td>
+                        <td>vengo</td>
+                        <td>vienes</td>
+                        <td>viene</td>
+                        <td>venimos</td>
+                        <td>venís</td>
+                        <td>vienen</td>
+                    </tr>
+                    <tr>
+                        <td class="sticky-col">5. Decir (يقول)</td>
+                        <td>digo</td>
+                        <td>dices</td>
+                        <td>dice</td>
+                        <td>decimos</td>
+                        <td>decís</td>
+                        <td>dicen</td>
+                    </tr>
+                    <tr>
+                        <td class="sticky-col">6. Oír (يسمع)</td>
+                        <td>oigo</td>
+                        <td>oyes</td>
+                        <td>oye</td>
+                        <td>oímos</td>
+                        <td>oís</td>
+                        <td>oyen</td>
+                    </tr>
+                    <tr>
+                        <td class="sticky-col">7. Haber (يوجد)</td>
+                        <td><strong>Hay</strong></td>
+                        <td colspan="5" class="haber-note-cell">— الصيغة الثابتة للتعبير عن الوجود —</td>
+                    </tr>
+                    <tr>
+                        <td class="sticky-col">8. Dar (يعطي)</td>
+                        <td>doy</td>
+                        <td>das</td>
+                        <td>da</td>
+                        <td>damos</td>
+                        <td>dais</td>
+                        <td>dan</td>
+                    </tr>
+                    <tr>
+                        <td class="sticky-col">9. Saber (يعرف)</td>
+                        <td>sé</td>
+                        <td>sabes</td>
+                        <td>sabe</td>
+                        <td>sabemos</td>
+                        <td>sabéis</td>
+                        <td>saben</td>
+                    </tr>
+                    <tr>
+                        <td class="sticky-col">10. Ver (يرى)</td>
+                        <td>veo</td>
+                        <td>ves</td>
+                        <td>ve</td>
+                        <td>vemos</td>
+                        <td>veis</td>
+                        <td>ven</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
 
-                <div style="margin-top: 10px;">
-                    <div class="pronoun-row"><span class="pronoun-text">1. Yo</span><span class="conjugated-tag">he</span></div>
-                    <div class="pronoun-row"><span class="pronoun-text">2. Tú</span><span class="conjugated-tag">has</span></div>
-                    <div class="pronoun-row"><span class="pronoun-text">3. Él / Ella / Usted</span><span class="conjugated-tag">ha</span></div>
-                    <div class="pronoun-row"><span class="pronoun-text">4. Nosotros / Nosotras</span><span class="conjugated-tag">hemos</span></div>
-                    <div class="pronoun-row"><span class="pronoun-text">5. Vosotros / Vosotras</span><span class="conjugated-tag">habéis</span></div>
-                    <div class="pronoun-row"><span class="pronoun-text">6. Ellos / Ellas / Ustedes</span><span class="conjugated-tag">han</span></div>
+        <!-- 1. فعل Haber -->
+        <section class="rule-section">
+            <div class="rule-header">
+                <div class="rule-num">1</div>
+                <div class="rule-title-wrap">
+                    <h2 class="rule-title"><span class="es-inline">Haber</span></h2>
+                    <p class="rule-desc">فعل مساعد / والتعبير عن الوجود</p>
                 </div>
             </div>
 
-            <!-- 2- أفعال Venir, Decir -->
-            <div class="section-badge">2- Venir, Decir</div>
-            <div class="rule-item">
-                <p>أفعال جذورها متغيرة (Stem-changing verb).</p>
-                <p>حيث ينقلب حرف الـ <b>(e)</b> في أصل الفعل إلى <b>(ie)</b> أو <b>(i)</b> مع جميع الضمائر عدا (Nosotros و Vosotros).</p>
-                <p>كما أن صيغة المتكلم المفرد (Yo) تنتهي بحرف الـ <b>g</b> لتصبح: <b>vengo, digo</b>.</p>
+            <div class="content-card">
+                <p>الشكل الأكثر استخداماً وشهرة للفعل <strong class="es-inline">Haber</strong> بمعنى (يوجد / هناك) هو الصيغة الثابتة <strong class="es-inline">Hay</strong> مع كل الضمائر والأسماء (مفرد أو جمع).</p>
+                <div class="example-chip">Hay una manzana / Hay muchas manzanas</div>
+                <p>فلا نقول (<span class="es-inline">habes</span> أو <span class="es-inline">habemos</span>) للتعبير عن الوجود، بل نستخدم <strong class="es-inline">Hay</strong> مباشرةً.</p>
+                <p>أما بقية التصريفات فتُستخدم فقط كأفعال مساعدة لتشكيل الزمن الماضي التام (<span class="es-inline">Pretérito Perfecto Compuesto</span>)، مثل: (لقد فعلتُ، لقد ذهبوا... إلخ).</p>
+
+                <div class="conjugation-grid">
+                    <div class="pronoun-row"><span class="pronoun-text">Yo</span><span class="conjugated-tag">he</span></div>
+                    <div class="pronoun-row"><span class="pronoun-text">Tú</span><span class="conjugated-tag">has</span></div>
+                    <div class="pronoun-row"><span class="pronoun-text">Él / Ella / Usted</span><span class="conjugated-tag">ha</span></div>
+                    <div class="pronoun-row"><span class="pronoun-text">Nosotros / Nosotras</span><span class="conjugated-tag">hemos</span></div>
+                    <div class="pronoun-row"><span class="pronoun-text">Vosotros / Vosotras</span><span class="conjugated-tag">habéis</span></div>
+                    <div class="pronoun-row"><span class="pronoun-text">Ellos / Ellas / Ustedes</span><span class="conjugated-tag">han</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. أفعال Venir, Decir -->
+        <section class="rule-section">
+            <div class="rule-header">
+                <div class="rule-num">2</div>
+                <div class="rule-title-wrap">
+                    <h2 class="rule-title"><span class="es-inline">Venir, Decir</span></h2>
+                    <p class="rule-desc">أفعال ذات جذر متغير ونهاية <span class="es-inline">-go</span> مع <span class="es-inline">Yo</span></p>
+                </div>
             </div>
 
-            <!-- 3- فعل Oír -->
-            <div class="section-badge">3- Oír</div>
-            <div class="rule-item">
-                <p>ينقلب حرف الـ <b>(i)</b> في أصل الفعل إلى <b>(y)</b> مع جميع الضمائر عدا (Nosotros و Vosotros).</p>
-                <p>كما أن صيغة المتكلم المفرد (Yo) تنتهي بحرف الـ <b>g</b> وتصبح <b>oigo</b>.</p>
+            <div class="content-card">
+                <p>هي أفعال جذورها متغيرة (<span class="es-inline">Stem-changing verbs</span>)، حيث ينقلب حرف (<span class="es-inline">e</span>) في أصل الفعل إلى (<span class="es-inline">ie</span>) أو (<span class="es-inline">i</span>) مع جميع الضمائر عدا (<span class="es-inline">Nosotros</span> و <span class="es-inline">Vosotros</span>).</p>
+                <p>كما أن صيغة المتكلم المفرد (<span class="es-inline">Yo</span>) تنتهي بحرف (<span class="es-inline">g</span>) لتصبح: <strong class="es-inline">vengo, digo</strong>.</p>
+            </div>
+        </section>
+
+        <!-- 3. فعل Oír -->
+        <section class="rule-section">
+            <div class="rule-header">
+                <div class="rule-num">3</div>
+                <div class="rule-title-wrap">
+                    <h2 class="rule-title"><span class="es-inline">Oír</span></h2>
+                    <p class="rule-desc">يسمع — ينقلب حرف <span class="es-inline">i</span> إلى <span class="es-inline">y</span></p>
+                </div>
             </div>
 
-            <!-- 4- أفعال Dar, Estar -->
-            <div class="section-badge">4- Dar, Estar</div>
-            <div class="rule-item">
-                <p>تعتبر أفعال شاذة بشكل بسيط في صيغة المتكلم المفرد (Yo).</p>
-                <p>حيث ينتهي بـ <b>-oy</b> أي: <b>doy, estoy</b>.</p>
-                <p>بينما باقي الضمائر تتبع تصريف الأفعال المنتظمة التي تنتهي بـ (-ar).</p>
+            <div class="content-card">
+                <p>ينقلب حرف (<span class="es-inline">i</span>) في أصل الفعل إلى (<span class="es-inline">y</span>) مع جميع الضمائر عدا (<span class="es-inline">Nosotros</span> و <span class="es-inline">Vosotros</span>).</p>
+                <p>كما أن صيغة المتكلم المفرد (<span class="es-inline">Yo</span>) تنتهي بحرف (<span class="es-inline">g</span>) وتصبح <strong class="es-inline">oigo</strong>.</p>
+            </div>
+        </section>
+
+        <!-- 4. أفعال Dar, Estar -->
+        <section class="rule-section">
+            <div class="rule-header">
+                <div class="rule-num">4</div>
+                <div class="rule-title-wrap">
+                    <h2 class="rule-title"><span class="es-inline">Dar, Estar</span></h2>
+                    <p class="rule-desc">تنتهي بـ <span class="es-inline">-oy</span> مع الضمير <span class="es-inline">Yo</span></p>
+                </div>
             </div>
 
-            <!-- 5- أفعال Saber, Ver -->
-            <div class="section-badge">5- Saber, Ver</div>
-            <div class="rule-item">
-                <p>تعتبر أفعال شاذة بشكل بسيط في صيغة المتكلم المفرد (Yo).</p>
-                <p><b>فعل Saber:</b> تتحول في صيغة الـ (Yo) إلى <b>sé</b> (مع نبرة فوق الـ e للتمييز عن ضمير المفعول se).</p>
-                <p><b>بينما فعل Ver:</b> تصبح في صيغة الـ (Yo) <b>veo</b> (بإضافة e مع o)، بينما بقية الضمائر تتصرف بانتظام مع حذف حرف الـ e الزائد من أصل الفعل (ves, ve, vemos, veis, ven).</p>
+            <div class="content-card">
+                <p>تُعد أفعالاً شاذة بشكل بسيط في صيغة المتكلم المفرد (<span class="es-inline">Yo</span>)، حيث تنتهي بـ <strong class="es-inline">-oy</strong> فتصبح: <strong class="es-inline">doy, estoy</strong>.</p>
+                <p>بينما باقي الضمائر تتبع تصريف الأفعال المنتظمة المنتهية بـ (<span class="es-inline">-ar</span>).</p>
+                <div class="tiny-tip">
+                    ملاحظة على النبرات: في <span class="es-inline">estar</span> نضع نبرة على (<span class="es-inline">estás, está, están</span>)، أما <span class="es-inline">dais</span> فبدون نبرة لأنها مقطع صوتي واحد.
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. أفعال Saber, Ver -->
+        <section class="rule-section">
+            <div class="rule-header">
+                <div class="rule-num">5</div>
+                <div class="rule-title-wrap">
+                    <h2 class="rule-title"><span class="es-inline">Saber, Ver</span></h2>
+                    <p class="rule-desc">شذوذ خاص مع الضمير <span class="es-inline">Yo</span></p>
+                </div>
             </div>
 
-            <!-- اختبار تفاعلي وصندوق التليجرام -->
-            <div class="action-box">
-                <a href="https://share.gemini.google/GsLp9zSjkpGy" target="_blank">📝 الاختبارات على شكل مستند تفاعلي مولد بالذكاء الاصطناعي AI</a>
+            <div class="content-card">
+                <p>تُعد أفعالاً شاذة بشكل بسيط في صيغة المتكلم المفرد (<span class="es-inline">Yo</span>):</p>
+                <p><strong>فعل <span class="es-inline">Saber</span>:</strong> يتحول في صيغة (<span class="es-inline">Yo</span>) إلى <strong class="es-inline">sé</strong> (مع نبرة فوق الـ <span class="es-inline">e</span> للتمييز عن ضمير المفعول <span class="es-inline">se</span>).</p>
+                <p><strong>فعل <span class="es-inline">Ver</span>:</strong> يصبح في صيغة (<span class="es-inline">Yo</span>) <strong class="es-inline">veo</strong> (بإضافة <span class="es-inline">e</span> مع <span class="es-inline">o</span>)، بينما بقية الضمائر تتصرف بانتظام بدون حرف الـ <span class="es-inline">e</span> الزائد (<span class="es-inline">ves, ve, vemos, veis, ven</span>)، وبدون نبرة على <span class="es-inline">veis</span> لأنها مقطع واحد.</p>
             </div>
+        </section>
 
-            <div class="action-box" style="margin-top: 10px;">
-                <p style="margin:0; font-size:0.9rem; color:#444;">ملف الدرس على شكل PDF تجدوه في قناتي:</p>
-                <a href="https://t.me/espanoljourney" target="_blank">📲 Espanol journey ✨</a>
-            </div>
+        <!-- الاختبار التفاعلي وصندوق التليجرام -->
+        <section class="action-box">
+            <p>اختبري فهمج للدرس:</p>
+            <a href="https://share.gemini.google/GsLp9zSjkpGy" target="_blank" rel="noopener noreferrer" class="pill-link">الاختبارات على شكل مستند تفاعلي مولد بالـ AI</a>
+        </section>
 
-            <!-- أزرار التصفح -->
-            <div class="btn-container">
-                <a href="fundamentos.html" class="back-btn">🔄 العودة لقسم الأساسيات</a>
-                <a href="index.html" class="back-btn back-btn-secondary">🏠 الصفحة الرئيسية</a>
-            </div>
+        <section class="action-box">
+            <p>ملف الدرس على شكل PDF تجدونه في قناتي:</p>
+            <a href="https://t.me/espanoljourney" target="_blank" rel="noopener noreferrer" class="pill-link ltr">Espanol journey</a>
+        </section>
 
-        </div>
-    </div>
+        <!-- أزرار التصفح -->
+        <nav class="nav-buttons">
+            <a href="fundamentos.html" class="nav-btn nav-btn-primary">العودة لقسم الأساسيات</a>
+            <a href="index.html" class="nav-btn nav-btn-secondary">الصفحة الرئيسية</a>
+        </nav>
+
+    </main>
 
 </body>
 </html>
